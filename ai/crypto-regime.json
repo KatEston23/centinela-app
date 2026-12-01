@@ -1,17 +1,17 @@
 {
- "at": "2026-11-30T06:11:24.228893+00:00",
+ "at": "2026-12-01T06:11:22.321537+00:00",
  "score": 29.3,
  "zone": "RISK_OFF",
  "guidance": "Defensive market conditions observed; review existing risk controls",
  "components": {
   "btc_trend": {
    "score": 45,
-   "signal": "STACK INTACT, PRICE BELOW (deep pullback / early break); 200DMA falling",
+   "signal": "STACK INTACT, PRICE BELOW (deep pullback / early break); 200DMA falling; 50/200DMA within 1.5% (cross watch)",
    "ok": true
   },
   "alt_breadth": {
    "score": 10,
-   "signal": "5% of 19 tracked alts above 200DMA (0% above 50DMA)",
+   "signal": "11% of 19 tracked alts above 200DMA (5% above 50DMA)",
    "ok": true
   },
   "dominance": {
@@ -26,7 +26,7 @@
   },
   "drawdown_vol": {
    "score": 25,
-   "signal": "Drawdown 38.1% from 1y high; volatility elevated (top third of 1y range)",
+   "signal": "Drawdown 37.7% from 1y high; volatility elevated (top third of 1y range)",
    "ok": true
   },
   "momentum_thrust": {
