@@ -1,17 +1,17 @@
 {
- "at": "2026-12-03T06:10:31.261515+00:00",
- "score": 31.4,
+ "at": "2026-12-04T06:10:29.388846+00:00",
+ "score": 15.0,
  "zone": "RISK_OFF",
  "guidance": "Defensive market conditions observed; review existing risk controls",
  "components": {
   "btc_trend": {
-   "score": 45,
-   "signal": "STACK INTACT, PRICE BELOW (deep pullback / early break); 200DMA falling; 50/200DMA within 1.5% (cross watch)",
+   "score": 5,
+   "signal": "BEAR STACK (price < 50DMA < 200DMA); 200DMA falling; 50/200DMA within 1.5% (cross watch)",
    "ok": true
   },
   "alt_breadth": {
    "score": 10,
-   "signal": "5% of 19 tracked alts above 200DMA (5% above 50DMA)",
+   "signal": "11% of 19 tracked alts above 200DMA (0% above 50DMA)",
    "ok": true
   },
   "dominance": {
@@ -25,13 +25,13 @@
    "ok": false
   },
   "drawdown_vol": {
-   "score": 35,
-   "signal": "Drawdown 41.3% from 1y high",
+   "score": 25,
+   "signal": "Drawdown 46.7% from 1y high; volatility elevated (top third of 1y range)",
    "ok": true
   },
   "momentum_thrust": {
    "score": 35,
-   "signal": "WASHOUT (contrarian: near-total negative momentum): 5% of 20 coins positive over 30d",
+   "signal": "WASHOUT (contrarian: near-total negative momentum): 0% of 20 coins positive over 30d",
    "ok": true
   }
  }
