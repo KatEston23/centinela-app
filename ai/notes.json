@@ -1,20 +1,20 @@
 {
- "at": "2026-12-05T07:42:32.580Z",
+ "at": "2026-12-05T13:40:38.897Z",
  "market": {
   "regime": "risk-off",
-  "summary": "El Nasdaq cayó más de un 2 % y el Dow casi 400 puntos el viernes con Nvidia −7,8 % por el informe de que OpenAI queda un 20 % por debajo de su objetivo de ingresos y por el retraso del 10-Q de Nvidia mientras se investiga a Jensen Huang; Anthropic, en cambio, sube y entrará en el Nasdaq-100. Bitcoin cae por debajo de 45.000 $ (41.455 € hoy) por el temor cuántico, con una llamada de margen a Trump Media por un préstamo de 200 M$ y Strategy −9 %. Las bolsas europeas tropiezan por las dudas del empleo en EE. UU. La Fed decide el 9-dic con el mercado frágil.",
+  "summary": "Bitcoin se hunde otro 20 % en el día hasta unos 38.700 € (−29 % en tres sesiones, mínimo de dos años) por el temor cuántico, con liquidaciones de 3.620 M$ (Cointribune), una llamada de margen a Trump Media y la venta del 80 % de sus bitcoins por Willy Woo; arrastra a Strategy (−9 %) y a Ethereum (−19 %). En bolsa, el viernes el Nasdaq cayó un 2,4 % con Nvidia −8 % por el retraso de su 10-Q, y las bolsas europeas aguantan mejor que Wall Street en lo que va de año. La Fed decide el 9-dic con el mercado frágil y el empleo de EE. UU. en duda.",
   "events": [
+   {
+    "t": "Bitcoin pierde los 50.000 $ y marca su mínimo en dos años; liquidaciones de 3.620 M$ (Valencia Plaza, Cointribune)",
+    "impact": "alto",
+    "affects": "Bitcoin, Ethereum, Strategy, mineras y tesorerías cripto",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTmRCVmZpWGd3ZWY2OWduMjJLdEtJamZZMC1KS0JMU05TVGVMS3hQdWlyS3FPUHk4V29KRDB2M29STjJPWmtMcWN2el84V2ttel9ackI5aC1pekZUd0JyenQwUWlOMlA3WENLNDlFYjBxSnpBY1A3WGktLUlZUW9VUFFGc1owZUlZM05yT2k3RTRvY0JZeWJBa0VUbGxZWi1BYXRZeXZxWEVLMklXSXRtX0dpdkhRc25neUl0MGJvWG9IWFFVd2lPSnFBWQ?oc=5"
+   },
    {
     "t": "Informe de ingresos de OpenAI y 10-Q retrasado de Nvidia hunden a la IA: Nasdaq −2 %, Nvidia −7,8 %",
     "impact": "alto",
     "affects": "Semiconductores de IA, nube, óptica y centros de datos",
     "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRzBpVGoyZUFqa0hON3hVRzhnLXAxZzlyOTVfdEF6VmxTMWdFbHlycWl0bmlzaGVMd292dl9vS0dkVk54cVJ5ZWNoMEsxV0ZLWEZjYkNyci1KUmNtb1hROEpCMGZiWXQ1QTZydVQzcXc0WWM0ZVpZUzZmeUNrdlBtTmdyQ0dsT2dsa2lrT3Q3X2JTUXYySkNpU3FkNFVoNDEyR0VOLXV1dlF6ZU9BM0pGaVNrSVp4aVNJSHRwUEVJOHdEclVQbEM2c3ZGbFExZDQ4WjNLSDlWSzl5VWZtdFRxSmpGMmxzbjRWdWtrWS1EMWlrMkpYM0hHYW5WTXpUdndoWmNyVzJ5UnN6VjZrbFlUcFZ3?oc=5"
-   },
-   {
-    "t": "Bitcoin cae por debajo de 45.000 $ por el temor cuántico y arrastra a las cripto",
-    "impact": "alto",
-    "affects": "Bitcoin, Ethereum, Strategy, mineras y ciberseguridad",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTlHLVZZUDRSYkZkQm85bDdCTWZTcmRCbDdfb2I4RVg3LUtlOXJ3azEyTkpnZU5UZk5paEJTOTlpM0ZTLWk5MW5OalJOT0xGQlEwVUdOQXZiR0ZtRVJYWERIREV0RUpNbldMemxYVWVSSDZnNTVwTlRzeUpDakdSUEZPaTBtdUxUaFJjVVllM0FXVVVTamE3ekRwLTZrejJNZ3hMQ0toekJFTnFZQjhxTGEzMWpBMHl5QlIw0gHPAUFVX3lxTE5qMk9PRWlPM0ltVk1UY29QWlhiOTJqSjFMQlhJYkF5b3gtbjg0SmhGc056d3dRVmZ4dDliWTl1cVRBS3QxR2NhZUpLV2g5UmM0d3RnN3lXMUJEcl9LSi1Tam1JNHpJRGVfenFkS0x1Umx4VG4yeEFjLXI5cVpZck5nNUgyWEphdEFjamNKOEhsLWNmQ3E4Z1BDaGw3aUFCUEE2TjNwQWt4YjFWa3VkUVllQ0I2RUcxdDA1X2lDN0JzVWwtcmFtdmpMWk01cjJvcw?oc=5"
    },
    {
     "t": "Trump Media habría recibido una llamada de margen por un préstamo de 200 M$ garantizado con bitcoin (CoinDesk)",
@@ -44,18 +44,18 @@
   "scenarios": [
    {
     "name": "Rebote técnico tras la Fed",
-    "prob": 35,
-    "effect": "La Fed del 9-dic no sorprende y la tecnología y bitcoin rebotan desde sobreventa (RSI de MSFT 26, BTC 14)."
+    "prob": 30,
+    "effect": "La Fed del 9-dic no sorprende y tecnología y bitcoin rebotan desde sobreventa extrema (RSI de BTC 12, MSFT 26)."
    },
    {
     "name": "Continuación de la venta en IA y cripto",
-    "prob": 40,
-    "effect": "Más recortes de pedidos de OpenAI o ventas forzadas de tesorerías cripto prolongan las caídas del Nasdaq y bitcoin."
+    "prob": 45,
+    "effect": "Más ventas forzadas de tesorerías cripto (Trump Media, Strategy) y dudas sobre OpenAI prolongan las caídas del Nasdaq y bitcoin."
    },
    {
     "name": "Fed más dura de lo esperado",
     "prob": 25,
-    "effect": "Un tono restrictivo con empleo EE. UU. fuerte golpea a los valores de crecimiento caros y a las cripto."
+    "effect": "Un tono restrictivo con empleo fuerte golpea a los valores de crecimiento caros y a las cripto."
    }
   ],
   "catalysts": [
@@ -88,7 +88,7 @@
   ]
  },
  "crypto": {
-  "summary": "Régimen cripto 11,8/100 (RISK_OFF): pesan la tendencia de bitcoin (5, pila bajista con SMA200 cayendo), la amplitud de altcoins (10, solo 11 % de 19 sobre su SMA200) y un drawdown del 54,2 %; el momentum marca «lavado» (35, contrarian) y dominancia y funding no tienen datos. Noticias: temor cuántico, llamada de margen a Trump Media y venta del 80 % de Willy Woo; prudencia aunque haya sobreventa."
+  "summary": "Régimen cripto 11,8/100 (RISK_OFF): pesan la tendencia de bitcoin (5, pila bajista), la amplitud de altcoins (10, solo 11 % de 19 sobre su SMA200) y un drawdown del 54 %; el momentum marca «lavado» (35, contrarian) y dominancia y funding no tienen datos. Hoy bitcoin cae otro 20 % (mínimo de dos años, liquidaciones de 3.620 M$) y Ethereum un 19 %: prudencia, la sobreventa extrema aún no es señal de suelo."
  },
  "notes": {
   "NVDA": {
@@ -342,14 +342,14 @@
    "confidence": 55,
    "entry": "evitar",
    "entryConfidence": 60,
-   "watchFor": "Recuperar 46.357 € (38 % de Fibonacci) y que el régimen cripto suba de 40 puntos.",
-   "title": "Bitcoin: −24 % en 3 sesiones, régimen cripto 11,8",
-   "reason": "Fase débil bajo su SMA200 (62.257 €): cae un 12,6 % hoy hasta 41.455 € por el miedo cuántico, y rompe el umbral de 45.000 € de la tesis. El régimen cripto es de 11,8/100 (risk-off), así que prudencia. Tras caídas así en BTC (n=8, 4 peores a 10 sesiones, pRevert 0,52, mediana 20 sesiones −3 %) no es concluyente: recortar una parte, no liquidar en pánico.",
-   "news": "Bloomberg Línea: bitcoin cae bajo 45.000 $ por temores cuánticos; CoinDesk: Trump Media habría recibido una llamada de margen por un préstamo de 200 M$ garantizado con bitcoin; BeInCrypto: Willy Woo vende el 80 % de sus holdings.",
+   "watchFor": "Recuperar 44.657 € (38 % de Fibonacci) y que el régimen cripto suba de 40 puntos.",
+   "title": "Bitcoin: −29 % en 3 sesiones, mínimo de dos años",
+   "reason": "Fase débil bajo su SMA200: cae un 20 % hoy hasta 38.704 €, −33 % en 30 días y RSI 12,4 (sobreventa extrema, 8,3 desviaciones). Tras caídas así en BTC (n=8, 4 peores a 10 sesiones, pRevert 0,52, mediana a 20 sesiones −3 %) no hay señal clara de rebote y el régimen cripto es 11,8/100 (risk-off): recortar una parte, no liquidar en pánico.",
+   "news": "Cointribune: liquidaciones por 3.620 M$ en la caída; BeInCrypto: Willy Woo vende el 80 % de sus bitcoins; TradingView: Trump Media evalúa vender bitcoin tras cubrir con 25 M$ una llamada de margen.",
    "risk": "Más ventas forzadas de tesorerías corporativas (Trump Media, Strategy) podrían empujarlo a nuevos mínimos.",
    "thesis": "Reserva de valor escasa con demanda institucional; exige resolver el riesgo cuántico con una actualización criptográfica.",
-   "breaks": "Cierre semanal bajo 45.000 € (ya roto: 41.455 €) o ventas forzadas confirmadas de tesorerías corporativas mayores.",
-   "valuation": "Sin PER: drawdown del 50 % desde máximos, 11 % de 19 altcoins sobre su SMA200 y componente de momentum en «lavado» (contrarian).",
+   "breaks": "Cierre semanal bajo 38.000 € sin rebote o ventas forzadas confirmadas de tesorerías corporativas mayores (la tesis ya perdió los 45.000 €).",
+   "valuation": "Sin PER: drawdown del 53 % desde máximos, solo 11 % de 19 altcoins sobre su SMA200 y momentum en «lavado» (contrarian).",
    "catalysts": [
     {
      "d": "2026-12-09",
@@ -359,12 +359,12 @@
    ],
    "sources": [
     {
-     "t": "Bitcoin sigue hundiéndose: cae a 44.859 $ y agrava el desplome cripto (Bloomberg Línea)",
-     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTlHLVZZUDRSYkZkQm85bDdCTWZTcmRCbDdfb2I4RVg3LUtlOXJ3azEyTkpnZU5UZk5paEJTOTlpM0ZTLWk5MW5OalJOT0xGQlEwVUdOQXZiR0ZtRVJYWERIREV0RUpNbldMemxYVWVSSDZnNTVwTlRzeUpDakdSUEZPaTBtdUxUaFJjVVllM0FXVVVTamE3ekRwLTZrejJNZ3hMQ0toekJFTnFZQjhxTGEzMWpBMHl5QlIw0gHPAUFVX3lxTE5qMk9PRWlPM0ltVk1UY29QWlhiOTJqSjFMQlhJYkF5b3gtbjg0SmhGc056d3dRVmZ4dDliWTl1cVRBS3QxR2NhZUpLV2g5UmM0d3RnN3lXMUJEcl9LSi1Tam1JNHpJRGVfenFkS0x1Umx4VG4yeEFjLXI5cVpZck5nNUgyWEphdEFjamNKOEhsLWNmQ3E4Z1BDaGw3aUFCUEE2TjNwQWt4YjFWa3VkUVllQ0I2RUcxdDA1X2lDN0JzVWwtcmFtdmpMWk01cjJvcw?oc=5"
+     "t": "El bitcoin pierde los 50.000 dólares, su nivel más bajo desde hace dos años (Valencia Plaza)",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTmRCVmZpWGd3ZWY2OWduMjJLdEtJamZZMC1KS0JMU05TVGVMS3hQdWlyS3FPUHk4V29KRDB2M29STjJPWmtMcWN2el84V2ttel9ackI5aC1pekZUd0JyenQwUWlOMlA3WENLNDlFYjBxSnpBY1A3WGktLUlZUW9VUFFGc1owZUlZM05yT2k3RTRvY0JZeWJBa0VUbGxZWi1BYXRZeXZxWEVLMklXSXRtX0dpdkhRc25neUl0MGJvWG9IWFFVd2lPSnFBWQ?oc=5"
     },
     {
-     "t": "Trump Media habría recibido una llamada de margen por un préstamo de 200 M$ garantizado con bitcoin (CoinDesk)",
-     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVmNYakVKOUZsMHdMY1NWZlBMQnpHTEhxVDk1Z2ZmdVdZUXA2NHBVcktlcko5aXBIQTFYR09YcWJuSUlGMk1na1g2TDJDQ0xLQWdhT0dOVWd2cF83UVllNWNEVXZoYVU5VmpOZUxaNkRYZEhTcmRlT1BDZnZjY2VRdW5GVEl1bzg1cTV6dDJlaTV6a0ZLVG1PYlZHaGMtcXNXWnFnZHVFWUZRYkdmUGFYbnlManFkNW5tSlY5SmtSWGNyaXJzVmRTN2VR?oc=5"
+     "t": "Bitcoin cae un 32 % y desata liquidaciones por 3.620 millones de dólares (Cointribune)",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ3NMSktzTGZnWXd6MWs5NU1STWQwLVVWQmNDMmQ5MFhaN2ZFSnZ2Q040b0ZyVUpibk1iUnZIYUstQTMyWGpIbDhDbU8tU2pCb1FjWVVmVmhCNEZIWDE4VlB0UkViWnZFb2NnRzg5Q1pwcjl5dWp3ZXNwVWxFTTV6MzVpc2Vkc1hWN1hYancxSDAxTllpTFAxMkQ4TkJZQjRZRGhaRQ?oc=5"
     },
     {
      "t": "El alcista Willy Woo vende el 80 % de sus holdings meses después de declarar el suelo (BeInCrypto)",
@@ -377,13 +377,13 @@
    "confidence": 60,
    "entry": "evitar",
    "entryConfidence": 70,
-   "watchFor": "Recuperar 1.373 € (38 % de Fibonacci) y que el régimen cripto supere 40.",
-   "title": "Ethereum: en 1.301 €, sobre el límite de la tesis",
-   "reason": "Tendencia bajista (bajo SMA50 1.812 € y SMA200 1.829 €), −9,3 % hoy y −19 % en 30 días con RSI 19,7. En Ethereum las caídas así tienden a continuar (n=7, solo 1 mejor a 10 sesiones, pRevert 0,33, mediana a 20 sesiones −14 %): no tranquiliza. Régimen cripto 11,8/100. Límite concreto: cierre mensual bajo 1.300 €.",
-   "news": "FXStreet: Bitcoin, Ethereum y XRP amplían pérdidas por el temor cuántico; Bitcoin News: Starkware apuesta por una cadena resistente a ataques cuánticos en Ethereum.",
+   "watchFor": "Recuperar 1.302 € (38 % de Fibonacci) y que el régimen cripto supere 40.",
+   "title": "Ethereum: −19 % en un día, bajo el límite de 1.300 €",
+   "reason": "Tendencia bajista: cae un 19 % hoy hasta 1.186 €, −26 % en 30 días y RSI 16,2, y pierde el umbral de 1.300 € de la tesis. En Ethereum las caídas así tienden a continuar (n=7, solo 1 mejor a 10 sesiones, pRevert 0,33, mediana a 20 sesiones −14 %): no tranquiliza. Régimen cripto 11,8/100.",
+   "news": "Cryptonews: el USDT supera a Ethereum en capitalización tras la caída de bitcoin a 41.690 $; FXStreet: pérdidas por el temor cuántico.",
    "risk": "Pérdida de los 1.300 € con ventas forzadas en cadena.",
    "thesis": "Plataforma líder en contratos inteligentes y tokenización de activos reales.",
-   "breaks": "Pérdida de liderazgo en tokenización frente a otras cadenas o cierre mensual bajo 1.300 € (hoy 1.301 €).",
+   "breaks": "Cierre mensual bajo 1.300 € (ya roto: 1.186 €) o pérdida de liderazgo en tokenización.",
    "valuation": "Sin PER: −55 % desde máximos, bajo ambas medias y en zona de sobreventa extrema; sin flujos de ETF que la respalden hoy.",
    "catalysts": [
     {
@@ -410,7 +410,7 @@
    "entryConfidence": 70,
    "watchFor": "Que bitcoin recupere 46.357 € y la acción vuelva a cotizar sobre su valor contable (hoy precio/valor contable 0,95).",
    "title": "Strategy: −55 % en 30 días, bajo su valor contable",
-   "reason": "Tendencia bajista (64,4 $, −9,2 % hoy y −55 % en 30 días, muy bajo sus medias de 126–129 $). Cotiza con precio/valor contable de 0,95, lo que rompe el mecanismo de emisión de acciones para comprar bitcoin, y se informa de que vendió bitcoin. Con bitcoin bajo 45.000 €, dos de los umbrales de la tesis ya se han cruzado.",
+   "reason": "Tendencia bajista (64,4 $, −9,2 % hoy, −55 % en 30 días, RSI 25, muy bajo sus medias). Cotiza con precio/valor contable de 0,95, lo que rompe el mecanismo de emisión de acciones para comprar bitcoin, y bitcoin ha caído otro 20 % hoy hasta 38.700 €. Dos umbrales de la tesis ya se han cruzado.",
    "news": "Invezz: Strategy cae un 9 % por venta de bitcoin ante temores cuánticos; TIKR: Saylor dice que no hay un ordenador cuántico creíble.",
    "risk": "Una espiral de ventas si el descuento sobre el valor contable se prolonga; mínimo de 52 semanas en 70,4 $ ya perforado.",
    "thesis": "Acumulación de bitcoin con capital financiado por emisión de acciones; funciona solo si bitcoin se aprecia.",
@@ -537,8 +537,8 @@
    "entryConfidence": 60,
    "watchFor": "Cierre sobre la SMA50 (32,5 $) y recuperar la SMA200 (40,6 $) con ventas sobre +150 %.",
    "title": "IonQ: sube previsión de ventas pero cae un 10,5 %",
-   "reason": "Tendencia bajista (31 $, −10,5 % hoy, bajo SMA50 32,5 y SMA200 40,6): el sector cuántico devuelve el rally de la NSA, aunque IonQ elevó su previsión de ventas 2026 tras disparar ingresos un 336 %. Valoración extrema (precio/ventas 35,2, beta 3,5): sin confirmación técnica, no entrar.",
-   "news": "DiarioBitcoin: IonQ eleva su pronóstico de ventas para 2026 tras disparar sus ingresos un 336 %; TIKR: las cuánticas devuelven el rally por el cifrado de la NSA.",
+   "reason": "Tendencia bajista (31 $, −10,5 % hoy, bajo SMA50 32,5 y SMA200 40,6): el sector cuántico devuelve el rally y arrastra a RGTI (−11 %) y QBTS (−11 %), aunque IonQ elevó su previsión de ventas 2026 y fue elegida para el programa británico ProQure. Valoración extrema (precio/ventas 35,2, beta 3,5): sin confirmación técnica, no entrar.",
+   "news": "DiarioBitcoin: IonQ eleva su previsión de ventas 2026 tras disparar sus ingresos un 336 %; MarketScreener: seleccionada para el programa británico de computación cuántica ProQure con Innovate UK.",
    "risk": "Ampliación de capital a precios bajos; cierre bajo 20,3 $ (mínimo de 52 semanas).",
    "thesis": "Ventas +377 % interanual y avance en ordenadores cuánticos de iones atrapados; previsión 2026 elevada.",
    "breaks": "Ventas creciendo menos del +150 % o ampliación de capital sustancial a precios bajos.",
