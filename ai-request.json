@@ -1,0 +1,2104 @@
+{
+ "at": "2026-12-05T21:41:02.127Z",
+ "symbols": [
+  {
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "kind": "stock",
+   "price": 441.1,
+   "currency": "USD",
+   "change1d": -0.0801,
+   "change30d": -0.0975,
+   "rsi14": 44.4,
+   "drawdown": -0.3208,
+   "sma50": 530.6952,
+   "sma200": 440.3193,
+   "phase": "Corrección en tendencia alcista",
+   "technicalScore": null,
+   "quant": {
+    "state": "panico",
+    "event": {
+     "day": "2026-11-20",
+     "daysAgo": 9,
+     "sessions": 2,
+     "move": -0.2341,
+     "sigma": 3,
+     "givenBack": 0.283
+    },
+    "stats": {
+     "n": 5,
+     "k": 3,
+     "pRevert": 0.573,
+     "kHalf": 2,
+     "pHalf": 0.455,
+     "context": "alcista",
+     "sameContext": true,
+     "median10": 0.0159,
+     "median20": -0.0832,
+     "giveBack20": 0.377
+    },
+    "levels": {
+     "pre": 530.14,
+     "half": 468.085,
+     "fib38": 453.44,
+     "peak": 406.03
+    },
+    "z20": -0.75
+   }
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista Networks, Inc.",
+   "kind": "stock",
+   "price": 193.5,
+   "currency": "USD",
+   "change1d": -0.0254,
+   "change30d": 0.0842,
+   "rsi14": 53.6,
+   "drawdown": -0.1072,
+   "sma50": 189.2144,
+   "sma200": 170.565,
+   "phase": "Tendencia alcista",
+   "technicalScore": 77,
+   "quant": {
+    "state": "panico",
+    "event": {
+     "day": "2026-11-20",
+     "daysAgo": 9,
+     "sessions": 1,
+     "move": -0.135,
+     "sigma": 3.2,
+     "givenBack": 1.153
+    },
+    "stats": {
+     "n": 8,
+     "k": 4,
+     "pRevert": 0.521,
+     "kHalf": 7,
+     "pHalf": 0.714,
+     "context": "alcista",
+     "sameContext": true,
+     "median10": -0.0077,
+     "median20": 0.1434,
+     "giveBack20": 1.393
+    },
+    "levels": {
+     "pre": 189.59,
+     "half": 176.79,
+     "fib38": 173.7692,
+     "peak": 163.99
+    },
+    "z20": 0.6
+   }
+  },
+  {
+   "symbol": "ANT",
+   "name": "Anthropic, PBC Class A Common Stock",
+   "kind": "stock",
+   "price": 125.0448,
+   "currency": "USD",
+   "change1d": 0.041,
+   "change30d": null,
+   "rsi14": null,
+   "drawdown": 0,
+   "sma50": null,
+   "sma200": null,
+   "phase": "Sin historia suficiente",
+   "technicalScore": null
+  },
+  {
+   "symbol": "AZN",
+   "name": "AstraZeneca PLC",
+   "kind": "stock",
+   "price": 189.13,
+   "currency": "USD",
+   "change1d": 0.0154,
+   "change30d": 0.0006,
+   "rsi14": 64.3,
+   "drawdown": -0.0971,
+   "sma50": 174.0808,
+   "sma200": 179.1803,
+   "phase": "Recuperación (posible suelo superado)",
+   "technicalScore": null,
+   "quant": {
+    "state": "normal",
+    "z20": 1.41
+   }
+  },
+  {
+   "symbol": "BTC-EUR",
+   "name": "Bitcoin EUR",
+   "kind": "crypto",
+   "price": 40369.16,
+   "currency": "EUR",
+   "change1d": -0.0921,
+   "change30d": -0.3028,
+   "rsi14": 13.3,
+   "drawdown": -0.5127,
+   "sma50": 62980.3848,
+   "sma200": 62252.4347,
+   "phase": "Débil, bajo su media de 200",
+   "technicalScore": null,
+   "quant": {
+    "state": "panico",
+    "event": {
+     "day": "2026-12-05",
+     "daysAgo": 0,
+     "sessions": 3,
+     "move": -0.2564,
+     "sigma": 7.2,
+     "givenBack": 0
+    },
+    "stats": {
+     "n": 8,
+     "k": 4,
+     "pRevert": 0.521,
+     "kHalf": 2,
+     "pHalf": 0.357,
+     "context": "bajista",
+     "sameContext": false,
+     "median10": -0.0048,
+     "median20": -0.0305,
+     "giveBack20": 0.277
+    },
+    "levels": {
+     "pre": 54288.7109,
+     "half": 47328.9355,
+     "fib38": 45686.4285,
+     "peak": 40369.16
+    },
+    "z20": -2.79
+   }
+  },
+  {
+   "symbol": "CIFR",
+   "name": "Cipher Digital Inc.",
+   "kind": "stock",
+   "price": 7,
+   "currency": "USD",
+   "change1d": -0.0528,
+   "change30d": 0.0769,
+   "rsi14": 47.4,
+   "drawdown": -0.7601,
+   "sma50": 9.2901,
+   "sma200": 16.542,
+   "phase": "Tendencia bajista",
+   "technicalScore": null
+  },
+  {
+   "symbol": "COST",
+   "name": "Costco Wholesale Corporation",
+   "kind": "stock",
+   "price": 1105.04,
+   "currency": "USD",
+   "change1d": 0.0089,
+   "change30d": 0.056,
+   "rsi14": 64.4,
+   "drawdown": -0.0078,
+   "sma50": 1021.1174,
+   "sma200": 983.2968,
+   "phase": "Tendencia alcista",
+   "technicalScore": 78
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike Holdings, Inc.",
+   "kind": "stock",
+   "price": 263.25,
+   "currency": "USD",
+   "change1d": -0.0159,
+   "change30d": 0.0923,
+   "rsi14": 61.1,
+   "drawdown": -0.056,
+   "sma50": 244.335,
+   "sma200": 181.9773,
+   "phase": "Tendencia alcista",
+   "technicalScore": null,
+   "quant": {
+    "state": "euforia",
+    "event": {
+     "day": "2026-12-03",
+     "daysAgo": 1,
+     "sessions": 1,
+     "move": 0.1353,
+     "sigma": 3.1,
+     "givenBack": 0.259
+    },
+    "stats": {
+     "n": 11,
+     "k": 5,
+     "pRevert": 0.488,
+     "kHalf": 6,
+     "pHalf": 0.529,
+     "context": "alcista",
+     "sameContext": true,
+     "median10": 0.0148,
+     "median20": 0.053,
+     "giveBack20": 0.517
+    },
+    "levels": {
+     "pre": 239.25,
+     "half": 255.435,
+     "fib38": 259.2547,
+     "peak": 271.62
+    },
+    "z20": 2.07
+   }
+  },
+  {
+   "symbol": "CVX",
+   "name": "Chevron Corporation",
+   "kind": "stock",
+   "price": 212.38,
+   "currency": "USD",
+   "change1d": -0.0001,
+   "change30d": -0.0211,
+   "rsi14": 47.4,
+   "drawdown": -0.0983,
+   "sma50": 215.8708,
+   "sma200": 197.9055,
+   "phase": "Corrección en tendencia alcista",
+   "technicalScore": null,
+   "quant": {
+    "state": "normal",
+    "z20": 0.07
+   }
+  },
+  {
+   "symbol": "DIS",
+   "name": "The Walt Disney Company",
+   "kind": "stock",
+   "price": 130.03,
+   "currency": "USD",
+   "change1d": 0.0006,
+   "change30d": 0.0931,
+   "rsi14": 71.1,
+   "drawdown": -0.01,
+   "sma50": 114.5752,
+   "sma200": 105.0008,
+   "phase": "Tendencia alcista",
+   "technicalScore": 80
+  },
+  {
+   "symbol": "ETH-EUR",
+   "name": "Ethereum EUR",
+   "kind": "crypto",
+   "price": 1237.5,
+   "currency": "EUR",
+   "change1d": -0.1126,
+   "change30d": -0.2256,
+   "rsi14": 17.7,
+   "drawdown": -0.5686,
+   "sma50": 1811.1784,
+   "sma200": 1828.3147,
+   "phase": "Tendencia bajista",
+   "technicalScore": null,
+   "quant": {
+    "state": "panico",
+    "event": {
+     "day": "2026-12-05",
+     "daysAgo": 0,
+     "sessions": 2,
+     "move": -0.1694,
+     "sigma": 4.8,
+     "givenBack": 0
+    },
+    "stats": {
+     "n": 7,
+     "k": 1,
+     "pRevert": 0.331,
+     "kHalf": 2,
+     "pHalf": 0.385,
+     "context": "bajista",
+     "sameContext": true,
+     "median10": -0.0464,
+     "median20": -0.1444,
+     "giveBack20": 0.272
+    },
+    "levels": {
+     "pre": 1489.8756,
+     "half": 1363.6878,
+     "fib38": 1333.9075,
+     "peak": 1237.5
+    },
+    "z20": -2.85
+   }
+  },
+  {
+   "symbol": "HDB",
+   "name": "HDFC Bank Limited",
+   "kind": "stock",
+   "price": 28.63,
+   "currency": "USD",
+   "change1d": 0.0236,
+   "change30d": 0.1767,
+   "rsi14": 71.5,
+   "drawdown": -0.2165,
+   "sma50": 24.3856,
+   "sma200": 25.0314,
+   "phase": "Recuperación (posible suelo superado)",
+   "technicalScore": 84
+  },
+  {
+   "symbol": "IBM",
+   "name": "International Business Machines Corporation",
+   "kind": "stock",
+   "price": 270.61,
+   "currency": "USD",
+   "change1d": -0.0148,
+   "change30d": 0.0641,
+   "rsi14": 68.2,
+   "drawdown": -0.1781,
+   "sma50": 239.8368,
+   "sma200": 243.9367,
+   "phase": "Recuperación (posible suelo superado)",
+   "technicalScore": 79
+  },
+  {
+   "symbol": "IREN",
+   "name": "IREN Limited",
+   "kind": "stock",
+   "price": 14.48,
+   "currency": "USD",
+   "change1d": -0.1117,
+   "change30d": -0.333,
+   "rsi14": 37.7,
+   "drawdown": -0.7866,
+   "sma50": 25.5367,
+   "sma200": 40.4757,
+   "phase": "Tendencia bajista",
+   "technicalScore": null
+  },
+  {
+   "symbol": "KLAR",
+   "name": "Klarna Group plc",
+   "kind": "stock",
+   "price": 14.03,
+   "currency": "USD",
+   "change1d": -0.0385,
+   "change30d": 0.0101,
+   "rsi14": 53.4,
+   "drawdown": -0.566,
+   "sma50": 13.3084,
+   "sma200": 15.2338,
+   "phase": "Rebote en tendencia bajista",
+   "technicalScore": null,
+   "quant": {
+    "state": "panico",
+    "event": {
+     "day": "2026-11-20",
+     "daysAgo": 9,
+     "sessions": 2,
+     "move": -0.1689,
+     "sigma": 5.1,
+     "givenBack": 0.828
+    },
+    "stats": {
+     "n": 2,
+     "k": 0,
+     "pRevert": 0.413,
+     "kHalf": 0,
+     "pHalf": 0.375,
+     "context": "bajista",
+     "sameContext": false,
+     "median10": -0.146,
+     "median20": -0.0883,
+     "giveBack20": 0.204
+    },
+    "levels": {
+     "pre": 14.45,
+     "half": 13.23,
+     "fib38": 12.9421,
+     "peak": 12.01
+    },
+    "z20": 0.64
+   }
+  },
+  {
+   "symbol": "LLY",
+   "name": "Eli Lilly and Company",
+   "kind": "stock",
+   "price": 1424.07,
+   "currency": "USD",
+   "change1d": 0.0238,
+   "change30d": 0.0043,
+   "rsi14": 59.6,
+   "drawdown": -0.0135,
+   "sma50": 1310.2814,
+   "sma200": 1134.164,
+   "phase": "Tendencia alcista",
+   "technicalScore": 80
+  },
+  {
+   "symbol": "MON-EUR",
+   "name": "Monad USD",
+   "kind": "crypto",
+   "price": 0.0076,
+   "currency": "USD",
+   "change1d": -0.0793,
+   "change30d": -0.5026,
+   "rsi14": 23.3,
+   "drawdown": -0.7901,
+   "sma50": 0.0158,
+   "sma200": 0.0217,
+   "phase": "Tendencia bajista",
+   "technicalScore": null,
+   "quant": {
+    "state": "normal",
+    "z20": -1.35
+   }
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft Corporation",
+   "kind": "stock",
+   "price": 446.4939,
+   "currency": "USD",
+   "change1d": -0.0366,
+   "change30d": -0.1967,
+   "rsi14": 26.3,
+   "drawdown": -0.1967,
+   "sma50": 516.6711,
+   "sma200": 447.1012,
+   "phase": "Corrección en tendencia alcista",
+   "technicalScore": null,
+   "quant": {
+    "state": "normal",
+    "z20": -2.18
+   }
+  },
+  {
+   "symbol": "MSTR",
+   "name": "Strategy Inc",
+   "kind": "stock",
+   "price": 64.4,
+   "currency": "USD",
+   "change1d": -0.0924,
+   "change30d": -0.5482,
+   "rsi14": 25,
+   "drawdown": -0.6713,
+   "sma50": 126.2944,
+   "sma200": 129.4348,
+   "phase": "Tendencia bajista",
+   "technicalScore": null
+  },
+  {
+   "symbol": "NET",
+   "name": "Cloudflare, Inc.",
+   "kind": "stock",
+   "price": 278.52,
+   "currency": "USD",
+   "change1d": -0.0829,
+   "change30d": -0.0826,
+   "rsi14": 43.2,
+   "drawdown": -0.2283,
+   "sma50": 319.3646,
+   "sma200": 256.2766,
+   "phase": "Corrección en tendencia alcista",
+   "technicalScore": 81
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA Corporation",
+   "kind": "stock",
+   "price": 133.63,
+   "currency": "USD",
+   "change1d": -0.0781,
+   "change30d": -0.3323,
+   "rsi14": 32.8,
+   "drawdown": -0.4414,
+   "sma50": 194.608,
+   "sma200": 201.749,
+   "phase": "Tendencia bajista",
+   "technicalScore": null,
+   "quant": {
+    "state": "euforia",
+    "event": {
+     "day": "2026-11-24",
+     "daysAgo": 7,
+     "sessions": 2,
+     "move": 0.2481,
+     "sigma": 4.8,
+     "givenBack": 0.74
+    },
+    "stats": {
+     "n": 12,
+     "k": 4,
+     "pRevert": 0.406,
+     "kHalf": 6,
+     "pHalf": 0.5,
+     "context": "bajista",
+     "sameContext": false,
+     "median10": 0.0119,
+     "median20": 0.0716,
+     "giveBack20": 0.52
+    },
+    "levels": {
+     "pre": 125.53,
+     "half": 141.1,
+     "fib38": 144.7745,
+     "peak": 156.67
+    },
+    "z20": -1.63
+   }
+  },
+  {
+   "symbol": "OPEN",
+   "name": "Opendoor Technologies Inc.",
+   "kind": "stock",
+   "price": 1.1016,
+   "currency": "USD",
+   "change1d": -0.0513,
+   "change30d": -0.4436,
+   "rsi14": 33.4,
+   "drawdown": -0.8513,
+   "sma50": 1.7686,
+   "sma200": 3.7303,
+   "phase": "Tendencia bajista",
+   "technicalScore": null,
+   "quant": {
+    "state": "normal",
+    "z20": -1.52
+   }
+  },
+  {
+   "symbol": "PANW",
+   "name": "Palo Alto Networks, Inc.",
+   "kind": "stock",
+   "price": 465.94,
+   "currency": "USD",
+   "change1d": 0.0102,
+   "change30d": 0.3388,
+   "rsi14": 74.5,
+   "drawdown": 0,
+   "sma50": 370.8298,
+   "sma200": 291.937,
+   "phase": "Distribución (posible techo)",
+   "technicalScore": 81,
+   "quant": {
+    "state": "euforia",
+    "event": {
+     "day": "2026-12-03",
+     "daysAgo": 1,
+     "sessions": 1,
+     "move": 0.1517,
+     "sigma": 3.3,
+     "givenBack": 0
+    },
+    "stats": {
+     "n": 6,
+     "k": 2,
+     "pRevert": 0.442,
+     "kHalf": 2,
+     "pHalf": 0.417,
+     "context": "alcista",
+     "sameContext": true,
+     "median10": 0.0105,
+     "median20": 0.0483,
+     "giveBack20": 0.334
+    },
+    "levels": {
+     "pre": 404.58,
+     "half": 435.26,
+     "fib38": 442.5005,
+     "peak": 465.94
+    },
+    "z20": 2.33
+   }
+  },
+  {
+   "symbol": "QBTS",
+   "name": "D-Wave Quantum Inc.",
+   "kind": "stock",
+   "price": 9.51,
+   "currency": "USD",
+   "change1d": -0.1062,
+   "change30d": -0.0838,
+   "rsi14": 49.9,
+   "drawdown": -0.7046,
+   "sma50": 11.4331,
+   "sma200": 17.6763,
+   "phase": "Tendencia bajista",
+   "technicalScore": null
+  },
+  {
+   "symbol": "RGTI",
+   "name": "Rigetti Computing, Inc.",
+   "kind": "stock",
+   "price": 10.675,
+   "currency": "USD",
+   "change1d": -0.1126,
+   "change30d": -0.0477,
+   "rsi14": 52.4,
+   "drawdown": -0.6223,
+   "sma50": 11.6787,
+   "sma200": 16.015,
+   "phase": "Tendencia bajista",
+   "technicalScore": null
+  },
+  {
+   "symbol": "SHEL",
+   "name": "Shell plc",
+   "kind": "stock",
+   "price": 97.87,
+   "currency": "USD",
+   "change1d": 0.0014,
+   "change30d": -0.0392,
+   "rsi14": 50.1,
+   "drawdown": -0.0995,
+   "sma50": 99.7902,
+   "sma200": 90.8735,
+   "phase": "Corrección en tendencia alcista",
+   "technicalScore": null,
+   "quant": {
+    "state": "normal",
+    "z20": 0.61
+   }
+  },
+  {
+   "symbol": "SND.DE",
+   "name": "Schneider Electric S.E.",
+   "kind": "stock",
+   "price": 231.2,
+   "currency": "EUR",
+   "change1d": -0.0288,
+   "change30d": 0.0131,
+   "rsi14": 46.6,
+   "drawdown": -0.2562,
+   "sma50": 246.846,
+   "sma200": 266.706,
+   "phase": "Tendencia bajista",
+   "technicalScore": null,
+   "quant": {
+    "state": "normal",
+    "z20": -0.19
+   }
+  },
+  {
+   "symbol": "TPG0.DE",
+   "name": "The Platform Group SE & Co. KGaA",
+   "kind": "stock",
+   "price": 0.51,
+   "currency": "EUR",
+   "change1d": 0.8345,
+   "change30d": -0.1879,
+   "rsi14": 55.3,
+   "drawdown": -0.9193,
+   "sma50": 0.6428,
+   "sma200": 1.6601,
+   "phase": "Tendencia bajista",
+   "technicalScore": null,
+   "quant": {
+    "state": "euforia",
+    "event": {
+     "day": "2026-12-04",
+     "daysAgo": 0,
+     "sessions": 1,
+     "move": 0.8345,
+     "sigma": 6.3,
+     "givenBack": 0
+    },
+    "stats": {
+     "n": 7,
+     "k": 4,
+     "pRevert": 0.562,
+     "kHalf": 6,
+     "pHalf": 0.692,
+     "context": "bajista",
+     "sameContext": true,
+     "median10": -0.038,
+     "median20": -0.0937,
+     "giveBack20": 0.853
+    },
+    "levels": {
+     "pre": 0.278,
+     "half": 0.394,
+     "fib38": 0.4214,
+     "peak": 0.51
+    },
+    "z20": 0.76
+   }
+  },
+  {
+   "symbol": "TSLA",
+   "name": "Tesla, Inc.",
+   "kind": "stock",
+   "price": 410.65,
+   "currency": "USD",
+   "change1d": -0.0332,
+   "change30d": 0.0661,
+   "rsi14": 56.6,
+   "drawdown": -0.1617,
+   "sma50": 382.2778,
+   "sma200": 381.1548,
+   "phase": "Lateral",
+   "technicalScore": 86
+  },
+  {
+   "symbol": "TXN",
+   "name": "Texas Instruments Incorporated",
+   "kind": "stock",
+   "price": 280.0165,
+   "currency": "USD",
+   "change1d": -0.0422,
+   "change30d": -0.101,
+   "rsi14": 47.3,
+   "drawdown": -0.1573,
+   "sma50": 289.2365,
+   "sma200": 269.0532,
+   "phase": "Corrección en tendencia alcista",
+   "technicalScore": 82,
+   "quant": {
+    "state": "panico",
+    "event": {
+     "day": "2026-11-24",
+     "daysAgo": 7,
+     "sessions": 1,
+     "move": -0.1125,
+     "sigma": 4.3,
+     "givenBack": 0.659
+    },
+    "stats": {
+     "n": 3,
+     "k": 1,
+     "pRevert": 0.478,
+     "kHalf": 3,
+     "pHalf": 0.667,
+     "context": "alcista",
+     "sameContext": false,
+     "median10": -0.0018,
+     "median20": 0.078,
+     "giveBack20": 0.676
+    },
+    "levels": {
+     "pre": 291.19,
+     "half": 274.815,
+     "fib38": 270.9505,
+     "peak": 258.44
+    },
+    "z20": -0.61
+   }
+  },
+  {
+   "symbol": "VVV-EUR",
+   "name": "VVV",
+   "kind": "crypto",
+   "price": 22.16,
+   "currency": "EUR",
+   "change1d": 0.0614,
+   "technicalScore": null
+  }
+ ],
+ "cryptoRegime": {
+  "at": "2026-12-05T06:12:16.873656+00:00",
+  "score": 11.8,
+  "zone": "RISK_OFF",
+  "guidance": "Defensive market conditions observed; review existing risk controls",
+  "components": {
+   "btc_trend": {
+    "score": 5,
+    "signal": "BEAR STACK (price < 50DMA < 200DMA); 200DMA falling; 50/200DMA within 1.5% (cross watch)",
+    "ok": true
+   },
+   "alt_breadth": {
+    "score": 10,
+    "signal": "11% of 19 tracked alts above 200DMA (5% above 50DMA)",
+    "ok": true
+   },
+   "dominance": {
+    "score": 50,
+    "signal": "NO DATA: Need >= 31 daily dominance points",
+    "ok": false
+   },
+   "funding": {
+    "score": 50,
+    "signal": "NO DATA: Need funding for >= 2 symbols",
+    "ok": false
+   },
+   "drawdown_vol": {
+    "score": 10,
+    "signal": "Drawdown 54.2% from 1y high; volatility elevated (top third of 1y range)",
+    "ok": true
+   },
+   "momentum_thrust": {
+    "score": 35,
+    "signal": "WASHOUT (contrarian: near-total negative momentum): 5% of 20 coins positive over 30d",
+    "ok": true
+   }
+  }
+ },
+ "prevThesis": {
+  "NVDA": {
+   "thesis": "Centros de datos con ventas +93 % y BPA +130 %, margen neto del 62,5 % y foso de software CUDA; cotiza a PER 16 frente a máximos de 243 $.",
+   "breaks": "Que el 10-Q no se presente antes del cierre de diciembre, o un cierre mensual bajo 124,5 $ (mínimo de 52 semanas)."
+  },
+  "SHEL": {
+   "thesis": "Caja, dividendo 3,9 %, recompras y gas natural licuado.",
+   "breaks": "Recorte del dividendo o de recompras, o Brent bajo 80 $ sostenido."
+  },
+  "TPG0.DE": {
+   "thesis": "Plataforma de comercio electrónico alemana, hoy sin datos fundamentales disponibles.",
+   "breaks": "Cierre bajo 0,278 € (nivel previo al salto) o pérdida de un cliente clave."
+  },
+  "KLAR": {
+   "thesis": "«Compre ahora, pague después» con ventas +70,8 % y precio/ventas de 1,4, más acuerdos con grandes comercios como Nintendo.",
+   "breaks": "Cierre bajo 11,97 $ o ventas creciendo por debajo del +40 % en el próximo trimestre."
+  },
+  "AZN": {
+   "thesis": "Cartera oncológica (Imfinzi, Enhertu) con aprobaciones frecuentes y BPA +17,4 %.",
+   "breaks": "BPA creciendo menos del 10 % en próximos resultados o pérdida de los 174 $ de la SMA50."
+  },
+  "CVX": {
+   "thesis": "Flujo de caja con dividendo del 4,17 % y crecimiento exterior.",
+   "breaks": "Dividendo recortado o beneficio por acción cayendo más de un 20 %."
+  },
+  "ANT": {
+   "thesis": "Ingresos anualizados superiores a OpenAI según informes de abril (30.000 M$) y demanda empresarial de Claude.",
+   "breaks": "Desaceleración del crecimiento de ingresos o salida de grandes clientes empresariales."
+  },
+  "MSFT": {
+   "thesis": "Nube Azure e IA con ventas +17,9 % y margen neto del 41 %; dividendo del 0,8 % y PER 24 muy inferior al de sus pares de IA.",
+   "breaks": "Ventas creciendo menos del +14 % en los próximos resultados o cierre bajo 349 $ (mínimo de 52 semanas)."
+  },
+  "AMD": {
+   "thesis": "Aceleradores de IA con ventas +41,9 % y BPA +127 %; guía de crecimiento del +80 % en 2027 apoyada en el plan MI con OpenAI.",
+   "breaks": "Pérdida de OpenAI como cliente del plan MI, ventas por debajo del +30 % o un cierre bajo 406 $."
+  },
+  "CRWD": {
+   "thesis": "Plataforma Falcon con ventas +24,3 % y demanda de seguridad ante IA; la acción casi triplicó desde 85,7 $.",
+   "breaks": "Ventas creciendo menos del +20 % en el próximo trimestre o cierre bajo 239 $."
+  },
+  "SND.DE": {
+   "thesis": "Electrificación de centros de datos con exposición a Europa.",
+   "breaks": "Cierre bajo 224 €."
+  },
+  "BTC-EUR": {
+   "thesis": "Reserva de valor escasa con demanda institucional; exige resolver el riesgo cuántico con una actualización criptográfica.",
+   "breaks": "Cierre semanal bajo 38.000 € sin rebote o ventas forzadas confirmadas de tesorerías corporativas mayores (la tesis ya perdió los 45.000 €)."
+  },
+  "ETH-EUR": {
+   "thesis": "Plataforma líder en contratos inteligentes y tokenización de activos reales.",
+   "breaks": "Cierre mensual bajo 1.300 € (ya roto: 1.186 €) o pérdida de liderazgo en tokenización."
+  },
+  "VVV-EUR": {
+   "thesis": "IA privada descentralizada con tokenomics de recompra y apoyo de su fundador, aún sin datos suficientes de flujos o adopción.",
+   "breaks": "Venta confirmada de las carteras ligadas a Voorhees o régimen cripto bajo 25."
+  },
+  "MON-EUR": {
+   "thesis": "Cadena de alto rendimiento con adopción de desarrolladores, hoy sin flujos que la respalden.",
+   "breaks": "Régimen cripto bajo 25 o un nuevo mínimo histórico bajo 0,0095 $."
+  },
+  "TXN": {
+   "thesis": "Analógicos con margen neto del 34 %, ventas +20,3 % y dividendo del 3,4 %.",
+   "breaks": "Ventas creciendo menos del +10 % o cierre bajo 258 $."
+  },
+  "OPEN": {
+   "thesis": "Compraventa digital de viviendas, hoy con ventas en caída.",
+   "breaks": "Ventas cayendo más del 40 % o pérdida del mínimo de 52 semanas (1,09 $)."
+  },
+  "PANW": {
+   "thesis": "Plataformas de seguridad con ventas +30,3 % y demanda por criptografía poscuántica.",
+   "breaks": "Ventas creciendo menos del +25 % o un cierre bajo 404 $."
+  },
+  "ANET": {
+   "thesis": "Redes para centros de datos de IA con ventas +40,7 %, BPA +41,7 % y margen neto del 40 %.",
+   "breaks": "Ventas creciendo menos del +30 % o pérdida de la SMA200 (171 $)."
+  },
+  "LLY": {
+   "thesis": "Ventas +45 % con los fármacos de obesidad y margen neto del 32 %; beta de 0,3 que la hace defensiva.",
+   "breaks": "Ventas creciendo menos del +30 % o un cierre bajo 1.200 $."
+  },
+  "NET": {
+   "thesis": "Red global y seguridad con ventas +35,7 % y demanda de protección ante IA; base de clientes diversificada.",
+   "breaks": "Confirmación de que Gemini migra a otro proveedor, o ventas creciendo menos del +30 % en el próximo trimestre."
+  },
+  "COST": {
+   "thesis": "Membresías recurrentes con ventas +10,1 % y BPA +14 %.",
+   "breaks": "Ventas creciendo por debajo del +7 % o cierre bajo 983 $ (SMA200)."
+  },
+  "IBM": {
+   "thesis": "Software, consultoría y computación cuántica con dividendo del 4,3 % y BPA +40 %.",
+   "breaks": "Ventas por debajo de +4 % o recorte del dividendo; cierre bajo 230 $."
+  },
+  "TSLA": {
+   "thesis": "Vehículos, energía y robótica con una prima por Optimus y la conducción autónoma.",
+   "breaks": "Cierre bajo 381 $ (SMA200) o una fusión con SpaceX en condiciones dilutivas."
+  },
+  "DIS": {
+   "thesis": "Streaming y parques con ventas +8 %.",
+   "breaks": "Un cierre bajo 92 $ (mínimo anual) o más caída del BPA."
+  },
+  "CIFR": {
+   "thesis": "Minería de bitcoin y centros de datos de alto rendimiento con acceso a energía.",
+   "breaks": "Cierre bajo el mínimo de 52 semanas (4,9 $) o una ampliación de capital grande."
+  },
+  "RGTI": {
+   "thesis": "Ventas +71 % y ordenadores cuánticos como apuesta de largo plazo.",
+   "breaks": "Cierre bajo 6,87 $ (mínimo de 52 semanas)."
+  },
+  "MSTR": {
+   "thesis": "Acumulación de bitcoin con capital financiado por emisión de acciones; funciona solo si bitcoin se aprecia.",
+   "breaks": "Bitcoin cierra el mes bajo 45.000 € (ya cumplido) o descuento prolongado sobre valor contable (precio/valor contable 0,95)."
+  }
+ },
+ "news": {
+  "NVDA": [
+   {
+    "t": "CNN: CEO de Nvidia dispuso de una autorización de seguridad nuclear en EEUU",
+    "src": "سانا",
+    "at": "2026-12-05T17:44:44.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JTDBjNkN2RlJtcjlnZlRYMXVDY0FhTVBsWDlIekR5Y0VQaUdzbHJPeU1teDA1UnRWODFiYkE2dHRydVpoYjh6dA?oc=5"
+   },
+   {
+    "t": "Nvidia: el apoyo total de Trump al CEO del gigante tecnológico, Jensen Huang, conlleva un riesgo políticoc onsiderable",
+    "src": "BBC",
+    "at": "2026-12-05T16:31:57.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxYlVjeXl0U05vaFA0cEViTWtFTmJHV3pQNm1CNkxmYWJrOEdLb0tjZ2ROSWwwVTdONGw0eHRKZlZUYlJMdHljQlB6MnBSZ05nTy0tWE9KN1ptNnN10gFiQVVfeXFMTWNRcmQwdHY0bWY0WVlqbjJLR0pxOFhLRmNPWDN6SjB2dnMwUGFRT1NSRHNKVlhndERvNkpJX21TczJ2V2NGeFUyNmozRTVySGZ5WXZkOEpzZWRCUXpKQjVETnc?oc=5"
+   },
+   {
+    "t": "Esto es lo que recibirán los inversores de Nvidia en el dividendo de diciembre",
+    "src": "BitFinanzas",
+    "at": "2026-12-05T15:30:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLURhSzJqWEthcDdCV3hUUm5CWTQzeDJVZ2x4aHdqS3VQdmhsM21TNUc5UDh4MUE2NXZQYnpqWWlUUng0RGZJTmdHazdySzZodkE3dzIzQUtjdE8xb3dkT1g5dDV1c1IxNU4zV3NRU21naXZ1SVNVN2otZmlMaldzOEFuX3J2UU5XcHVIR2FKUnNLTUNaYlhvcFR3SVlZTjdtME5KZ2FB?oc=5"
+   },
+   {
+    "t": "Nvidia se desploma en bosla tras retrasar la entrega de resultados por debilidades en su control financiero",
+    "src": "El Imparcial - Diario liberal e independiente",
+    "at": "2026-12-05T14:32:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYnhGSm5IWHptM1FBd1VPYXp4RWpMb2pwT3A5QU1oeHJ0YVB0dTRZZUh0OWRwY0NLNWU4MWQyZ2drSk5qWVJkVWo2RVBJZEtvSS1Cbkk5NE1Wa25ibTdwMnF5TjVLcGNHZVJnOW5uTlB6ZUM5R0lQLW5PeUdWb0x5LUEzU2VyVnotMkdKelRJaWh1eUdPOVFteXJWZkwwNlU3X1VzcXhKejZhVDdodmVBQ2gxbDN3MVZvbENac3hWd21IcGFVSjFQMWpoQnpMSjlyR0pIQm15RFRYYTEwMGdaVlVDWmNPTm5FYXlLU1RYWDI?oc=5"
+   },
+   {
+    "t": "Una Semana en el Mundo - ¿Nvidia es realmente un peligro para EE. UU.?",
+    "src": "France 24",
+    "at": "2026-12-05T12:32:18.000Z",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmliY3BSbHRVSHB6U0FmOVpXbjVzQWw0NjdwdGV0MjdSQ0tUM2t2bHhjZmQ3cE95MWc3Yklyby1oS2xWeWljMDZ1YmhORlV1R0FvWmdvS0tPbmhyRGRrLXh5aXV0ajhreGVFVU1lWlZzX0Rad3ZxcWV6Rl9PRTEzTU1UczFLaFdBN2t2SUNSOWJ3YWdnMzlWT1VLQ01GNXg4Q2JQei1SM25TSnJVRERydA?oc=5"
+   },
+   {
+    "t": "¿Es Nvidia el próximo Enron? La acción se desploma tras su primer informe fallido en 20 años",
+    "src": "Yahoo",
+    "at": "2026-12-05T11:32:36.000Z",
+    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODN0bmhFcEFPQlgzRU9lOU9OSWM2UGhOLVRHa0lSMjNGNTZ1VkpaY1lHdDZvWktEVzFCbHVsS3pVVWJSeGxEODFqcVFnWTdET2hoOUJ1MGhBc2xIQnN1TnBhenVON29ocy1qSExkUnNsX2RtLTVqYzRoTHNudzdldUdpVTV1NWVuLUIwY2VqeDRSOVBHeFFCTWNB?oc=5"
+   },
+   {
+    "t": "Datos clave: Los ingresos de NVIDIA alcanzan $115.84 mil millones en el tercer trimestre; deja de ser válida la conclusión sobre controles del 10-K",
+    "src": "TradingView",
+    "at": "2026-12-05T08:00:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HdjBtbWZJWDBWVHdHOEJ1YXN2aTMwcUdocThYUDhFaXpCRzBWSU41YUFMX1dXc1lDemxsQUZQLTBIVjJlN2pHUGY5ODhGQmduM0QwcDlzQ0xURFJ0Znc0NV9tN3RPRF9TYXJsbQ?oc=5"
+   },
+   {
+    "t": "NVIDIA Corporation: precio objetivo a 12 meses baja a $238.32; potencial subida del 72%",
+    "src": "TradingView",
+    "at": "2026-12-05T07:20:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZM0dUdEk1dkRfQk1QZWRLSWR5aTl3b3V5eTg4QXdmdWtmbXp3dXNzV191WjZsWWdMaHFZU3U0bVhjTV9LTllySlFCUjJNdXdMWThneTJyQmpDMm5iX3h0U1I2TDhGdml5OVU0bQ?oc=5"
+   }
+  ],
+  "SHEL": [
+   {
+    "t": "Jamaica vs Canadá: Dónde y a qué hora ver EN VIVO | Minuto a minuto de la Final de Concacaf W Championship",
+    "src": "MILENIO",
+    "at": "2026-12-05T20:34:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeTV3bV8yV095eTE5bVd5LWdYUF9ZdlBmenR0ZVFPN2tWNk5KVkctdDRvcGFmbGJfTGVPRm1kZUthbjRwamFGVUtqNkNEOUFaQUVGVUJSWVdvSklZdEw1VnE1WEF0eERCWldTOFJjQW8xdTJPdFdvNU1QSXpLUG5hRU83TllEZ2JuVUdpOWZ2d0NKUzdCOWlGc3F6SmMydjFfWWFMNkM2UjNRc2hqU19QMk9wekQwLWI4RkdfMG01NDDSAcABQVVfeXFMT21FV3JCQ1Z4a3hwaUNkMVh3T0xSblNwcWlIYmhrcW5oMWtVMHFPM1k5T0hNazgtcGFBMWxEcndJTzdvZU9vdXdZbUZOMTZHbEVZc3lRTHgzaXZ5ZkZMcnZWcExrbjFfdGRYWFk4ZmNwbDI0blpwVnVsT2E5VmpfNFNyWlpmN3RyLXJSMWFVbjVxT2YxVXFFSEc4UUM2anJBQ2hpNUtySk84bU5LQXhTU3k1eERMeGRsVFUxbjNnX1Y2?oc=5"
+   },
+   {
+    "t": "Sigue en vivo el México vs Estados Unidos por el tercer lugar del Premundial",
+    "src": "OnceDiario",
+    "at": "2026-12-05T18:22:50.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVFRGX25UbWZxa0tWSzZaeXlzWi1Xcm1teE8zYThmaTk4d1NISFVRMWRsa0NuMmZGUTB2NnZRVEJuQjJKR2xtdXJ5REhCUnlGWVo2cUN2Rmtsd2ZlYnpzMzdxS2FFVTRBMjRXR3lYWk8tY3Q3WDl6Ym94Y180Mk5pRHZrNUdwT09ma1ItanBFS2xwSkVsVmJWWl9SYnhpTWhPS0RST1l5cXJRdGVOb3FldkpMd3lSMDNiY3pCTXZvclppaEVNOW9YMDB1SkI5QXkwNjJWcFpPNXpSN1NCYmRtUnF1U09COVRzSXVBUG1GOGthNnFlOFRv?oc=5"
+   },
+   {
+    "t": "Directora de First Community, Shell Knox Berry, compra acciones por 20.351 dólares",
+    "src": "Investing.com España",
+    "at": "2026-12-05T13:16:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaEhEc0t3RGVZWFlVOV9LOEMxX0tUa3ZzSUl1VHFfN0h3TW11SVoyVW9sbzVFQVVBczRWZTBCRXFjSjVHcjBvcU1nOHNpaVE4YUFoVGhrV041Q3Y1b3ItdkE5QnJSOFNuRUhwM3RKbm1Yb2M0VE55OTJCS01HMlozUlhQNVJhRnhucFBKdkwwMUhyeFc2ZHZqUmJTZWtQWTExSDdjTHZDR3o5c3ByNVdlelg1ekdROGtyeXk1a01GNE44X3NNd0tiYVNGU292aEhPU1FsY0JKenJCZFU?oc=5"
+   },
+   {
+    "t": "¿Qué pasa si cargás nafta súper en un auto que necesita premium? Los problemas que pueden aparecer en el motor y qué conviene revisar antes de elegir combustible",
+    "src": "El Cronista",
+    "at": "2026-12-05T11:14:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPS29Cb2NzUnh6c01jV25PR1BOMGxjRDVBVlBFZExUUW5qaG5UeE5UWVVSRTdWWHlwczZadVFYeGRFOHhJUHoyMDBBNGpncFJXV0o5ME9sbnlWcmp1b25VeDdCa2dsY0xPUzVTcndNbzdHeWxZQkhBTmhSZ2E0RVkyV3lLOWJDd2ZpaG9VTk5rYkVYYmE4SkF2cXVQeTRzOVk4eXlPZDB6ZWx5OURUbUhaMkhPLVh6TnlPbWc4Z0gySHNmRWxYZVRfMHZQZnRBT1BFZFVzS2Q5cTZ6WFl2ZlB0LTNfMTBJWndhN3FzSjJJcE9lR1JoRzNSMDJsWGpFR2N4NHdETHczWEpBTkp6SVh0YVEwNWhPaF9tQ2NnSDdhYVhIeTBTTk5fOVBKNEphVlhUMEtpcHNpZ3J2WUtWaUhIWmNWRHXSAcQCQVVfeXFMT0tvQm9jc1J4enNNY1duT0dQTjBsY0Q1QVZQRWRMVFFuamhuVHhOVFlVUkU3Vlh5cHM2WnVRWHhkRTh4SVB6MjAwQTRqZ3BSV1dKOTBPbG55VnJqdW9uVXg3QmtnbGNMT1M1U3J3TW83R3lsWUJIQU5oUmdhNEVZMld5SzliQ3dmaWhvVU5Oa2JFWGJhOEpBdnF1UHk0czlZOHl5T2QwemVseTlEVG1IWjJITy1Yek55T21nOGdIMkhzZkVsWGVUXzB2UGZ0QU9QRWRVc0tkOXE2elhZdmZQdC0zXzEwSVp3YTdxc0oySXBPZUdSaEczUjAybFhqRUdjeDR3REx3M1hKQU5KeklYdGFRMDVoT2hfbUNjZ0g3YWFYSHkwU05OXzlQSjRKYVZYVDBLaXBzaWdydllLVmlISFpjVkR1?oc=5"
+   },
+   {
+    "t": "Analizan 118 estaciones de recarga de coches eléctricos y descubren que su mayor problema no está en los cargadores",
+    "src": "Híbridos y Eléctricos",
+    "at": "2026-12-05T09:30:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNbTdaV2UzaTFyS2staVRfRTV1aHFOME1ocF9Qb0xBNG92YzM1Sk5RZ3BNNV92Y2NtdFByMFhjdlBucEZPVHRJZEtfUFRIaXNqLXlPX1RaX2tpSUFNQmNDeXcxVXgxelJxR0plaHIxaDZWc3B1Ym55SUN1VXpuOGhTaGJaS2w2djdoZWxrRWhtbWxuSk1URTJsdjI4TWhLMGktemJHc1hMalZYOUM3Qmg3Y2VpZVZyb3ZtYXN5X3Z1OEFDdmFSNHdkSm9nUUJuWnpEcFZVNUxKUFJxUzg3V0lZRlB6OGNnODAwTFBzRzdEUk90bEJsdlJmdDZQQUN1Q1pBdWZF?oc=5"
+   },
+   {
+    "t": "Estados Unidos vs. México (5 de Dic., 2026) Resultados en Vivo",
+    "src": "ESPN Argentina",
+    "at": "2026-12-05T03:15:40.000Z",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHMybzZTZERvY2xVYTJEU1JPWl92THRteHR5ZnVSSlVmMjlkLUFPLVB2U1V1cWozc3FISVhlcks4WHhVTWp4UlIyeThXd2UybkpPV0NJNmhvOFkxWG9LWUpTRnQxYm90NnBQd09UaFR2WWJRdXQxdnhqa081VXBiMElpM3VaaDA?oc=5"
+   },
+   {
+    "t": "La pastelería de Damián Betular llega a más de 400 tiendas Shell Select",
+    "src": "Infobae",
+    "at": "2026-12-05T03:01:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMmZaTWEtcTJNb1NFQ094Z1ZRakZjSEpXNHAzRGNNaldna0FQbVFWYlNQekpkQTRINC1jNFFMZWxERjJzSmNGNTVaaFp2RFo1ZjkwbVFnQ2p5TGhFMlhuYTFWNzhEdnNFS3FIRVJ1dDNWVVhNeEJRRG5mOWI4LWZaaGFUYmc0SkVPR25QTWMxZHJYZXIzSGlBaldWMzFQd004SkUtX3JueU1waG00LVZJaW9rdFJNUdIB0AFBVV95cUxOUFVEZEtOMGVEdGY4NUJ6MHFiRWNlVzlmTFBCcEF4aVVmWDY0S19NR0o0aFVYTnRhRGlFbEtXc0pzZlFSZ2J4dFc3ZUZkTlFKRzhQeC1oUUtMeGZkWDBKa0hoanF2Q21sN0Y5aFMzTXVDMklRbmc1UGFfTjhKc2RCWkc2SXJXT2pHX1B2aFBFVGtKTDdxYld3NEJ6cVp5YXE1XzRNMkd4V0JCT2d5UXhVYUp3MGNqUlREaURyQWJNNHAtNERCLWpvVkRHbEdQZmpu?oc=5"
+   }
+  ],
+  "KLAR": [
+   {
+    "t": "Switch 2: Nintendo suma planes de pago con Klarna en EE. UU. y Canadá",
+    "src": "games.gg",
+    "at": "2026-12-05T15:25:08.000Z",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaWZqMWo4ZExFampmb1d5aFZHOGtUelgzeFRSYXVfTjVxWXhraXNaSllLNFVEYndBLTJHdXVQd0htQkdRa2JtSElhbm9LTm83QUlSVFJKUUVMR09sNk1fSVBueVRRTElMQy1IWllyY2FIdGp1SFFYSXQ3TkxPNXN4VVRXai1BeG1Nd0Z4SGEtdnQ1NEdDaDVYQ2dVVmtUdw?oc=5"
+   }
+  ],
+  "AZN": [
+   {
+    "t": "¿AstraZeneca hackeada? Inception reclama datos de 751.000 pacientes",
+    "src": "Pasquale Pillitteri",
+    "at": "2026-12-05T13:36:07.000Z",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUVZGT003bjVCd01aWjNWa25XYjVWSWpYZ1R0TXRKMVBrZ1hRbVRKRXpUN3drZXdsaUNsR2xURFJNazV4ci1feGNjSTR3VXJUUEVFNkllanExZ0MzN3RSQzc4RUJidFpzbnZ1YmZVZWFBNVVPUWJQa1NpZWd2RHhTaHJnWEx1MFBxY2Utbm5XamdRbFpaY3FYSUNzZVNRTUhY?oc=5"
+   },
+   {
+    "t": "Precio de acciones, noticias, cotización e historial de Summit Therapeutics Inc. (SMMT)",
+    "src": "Yahoo",
+    "at": "2026-12-05T10:52:20.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzVXB5ME4xZmpyb1dVeDhHR2JsMk9SMFZvVkpLZ0V5M25GX1ZrUkFzUy0wVllWek9WNjZFeFZYbWFDQmt6cmt6Rk02bExXV05IbUE?oc=5"
+   },
+   {
+    "t": "Un consejero de Gen Digital vendió acciones por más de $7.9 millones",
+    "src": "TradingView",
+    "at": "2026-12-05T02:00:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWExzNEZvZkFBRUFMY2MyOE1Tek9KQzR6T3NmTlBwbXk1WWloZTRyaVpNQWg0d0FXbEp3dmxSZGFGeXh4RnJOY3U0VUJWWk1wTXpwdDBQY2E5UUZXNnJXRkxYQ0hxcFhCQWR0aXRCTmx0cjg1OWJESE5xaEZzbklFaGRIakdDM1k?oc=5"
+   }
+  ],
+  "CVX": [
+   {
+    "t": "How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?",
+    "src": "TIKR.com",
+    "at": "2026-12-05T17:10:41.000Z",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa0pnX0RsaXdnVHl2X0N4UlhqMzhmM0MtbWlLdHZTTVB1YnlGYUJHYVNmY3htMDVVVWRkS20tRVNfRUEzcWNhX1pYUzNkdzhjR3pNNkJmSU9lSnFRZFktWjlfWkNRTHJlMnNiNGs4WkY5MExKMFlzZkgySWhnMDk5QndmQjRHem5iZF9DMWJjSlh4MEp0RUVNdV9YY3NmYm00aGtSYzZ5bFdDM3B5NktZVkpB?oc=5"
+   }
+  ],
+  "ANT": [
+   {
+    "t": "Anthropic: la IA obliga a rediseñar la empresa, no tareas",
+    "src": "El Ecosistema Startup",
+    "at": "2026-12-05T18:33:35.000Z",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMjdzUXFhTDhrQUNUYnA4Q2F1TVBJaDBUSUtNY05yVEZxbjlyWkpkSU5TQVlSR3ZXTVotdmpDbG1kVWVobmdzQjZhTVpXMEdhdklUMFE5Ym9qakhPT0wxclE1RTVSQXVULUkxcVlYNUZwNVdrNXlNb05FLTJNWDZJUHVhdWs3SllMQmdQRDBWMA?oc=5"
+   },
+   {
+    "t": "Anthropic informó a EE. UU. sobre acciones no autorizadas de agentes de IA",
+    "src": "DiarioBitcoin",
+    "at": "2026-12-05T17:55:57.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUzdqenZPTGZfLWtTRlhvNWI0MHFKSm12T2t0d3dOU2p3WE81OUpIX1diZXVKSjFRNGNfVm1BU1Z1VFd3ak1rNk5udTlIRGtLckNvbjhXYnNrdzhHX0xyUlJVQTV2X0EwRFZBVVMyb2wyQmotdHRLY1c4NHd4ZnpGMHlSLWpmeFVEamV0bmUya3dZaF9TblladWZGU3hSeGxOVE9oQkNyMTRsdk5OM1VKNEtySUtfNy1xUmc?oc=5"
+   },
+   {
+    "t": "Anthropic afronta casi un año de desbloqueos tras las ventas de los Amodei",
+    "src": "Benzinga España",
+    "at": "2026-12-05T16:00:07.000Z",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmdQeGc1M05DYkJfWG1odmRYMzdUY0VFMHd3dUFIUlhER2tSbklIWGdGMHZYUlc1Mkp0SVZ0MGtha1FsWVNMcm5oRnc3R3ZSOUpqZjR6NnNUS2NiRVh4Mk40YTFadnFEdXFELWpMblJnUUdMdmhzSnpybXI5N3otVVJVR0lkaTdhei1oQzhR?oc=5"
+   },
+   {
+    "t": "Anthropic y OpenAI: medición del progreso y riesgos de IA",
+    "src": "KarloBag.eu",
+    "at": "2026-12-05T14:09:40.000Z",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM0JXb3I1ZnkweXVDTUN0ZFdqZXhrOHBMMF94MEVHeDJFUndVOS1ZOWYzZUV0SGJfc3RSXzNmVDVsTEREc3NQVEZVNHBGU0ZBbmdMNzlBWGNtbVFaaFJtSFlkNGROdk05MzJOU0Q1Vjlpa1dZeUI0TjZVRDh1ZWZvcU52akxtYWZ3bHBrSVlvSVNLYlY1OWpfazBKWU9TbVVESjJGQVVIUHZqcGNla24tLVdCX3Z6YzZtSC1BcGFn?oc=5"
+   },
+   {
+    "t": "Anthropic se unirá al índice Nasdaq 100 el 21 de diciembre, dijo Nasdaq.",
+    "src": "es.qz.com",
+    "at": "2026-12-05T05:54:28.000Z",
+    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JcnNnaTNhTUxSdGlkQ1pOY01DSmljNURudDN5R01qZElEbWsxUlB5UDZIeENTV1BZQkROVmExZWZ3aTRydDl0SlJ4QlNMRTJzS2VkNWlJakxGSFFac0xJWFdjeUJ3UlloWVU2RE83ZzBCRlFENXpr?oc=5"
+   },
+   {
+    "t": "El futuro incierto de OpenAI tras la 'pasada' en bolsa de Anthropic: ¿quién ganará el duelo?",
+    "src": "Vozpopuli",
+    "at": "2026-12-05T03:45:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeDBCWVZXcUV2elRWT0czRWtpQ01tNU1GekQxdU9aNDk2UE5mc2RFTEx6X2JzUkV5eTJ3SXNpRlg0TGpwVkpLRHdtZEUySWE4aWRuR1NTQ1ZqRXhsSDlobG55VVpyNWhjY1p3VE1NaW8tNk1FMnpHR3lHM3EteWtsdTFIREY1YW93WDdReHNlMXIxQUoyVDBvcGpJY1ZSOFFqWVpURkswOUpuX29Gc2hjTnBpUWFtR29JS25INDJxMUNpT2x4ZWVhQnhDMjRfNVR2aDR2TlBENNIB1wFBVV95cUxNeDBCWVZXcUV2elRWT0czRWtpQ01tNU1GekQxdU9aNDk2UE5mc2RFTEx6X2JzUkV5eTJ3SXNpRlg0TGpwVkpLRHdtZEUySWE4aWRuR1NTQ1ZqRXhsSDlobG55VVpyNWhjY1p3VE1NaW8tNk1FMnpHR3lHM3EteWtsdTFIREY1YW93WDdReHNlMXIxQUoyVDBvcGpJY1ZSOFFqWVpURkswOUpuX29Gc2hjTnBpUWFtR29JS25INDJxMUNpT2x4ZWVhQnhDMjRfNVR2aDR2TlBENA?oc=5"
+   }
+  ],
+  "MSFT": [
+   {
+    "t": "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
+    "src": "TIKR.com",
+    "at": "2026-12-05T20:08:41.000Z",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPck0ta3JLUndPQjBGMWxjUkZTanJxSXB0UVg1c095SlZhYnhCSVNGdVE5TVVzODRUZkNnQllZWk5VcVBTdnA3S1RrV2E1WmhZMmhlNzZNZUxhNTNibzNGLWlVejZybWJaNDM1STEyNjBtcktYXzdOU29VTXF5SXU0SzJESElDM0t1SUtjeWh4ekZKd2R2STBBVDR0NGk4X2RXVkR4R2xYOTZnQXc0d2xXa2w2aEx0X1VaNmxnZkl1cFJWTVpFM1o0?oc=5"
+   },
+   {
+    "t": "Microsoft cierra la oferta de salida voluntaria a 60.000 empleados en Estados Unidos",
+    "src": "Infobae",
+    "at": "2026-12-05T14:00:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLTg0UDV5RjNLRXlHQlRUSV9NS3h1aE93VFh2SGdOTm1LeHFVWWdFNTBVWEF4QUJRaTRfSktndjU4d0V5d0lpZWVXU1NSMUgxNXYtMi11cU9rejZNdmhLcXAyZVU5Y2drdWRzbzg5bF83UFd1dXhGRjR6bFdXeUZwVXF0dWFySVAzSWd3UUhlZDV0X3dkblZhYUtqbGVkT1Jmc2trNW5vQnd6ZGZobWFESVJ0c2l6Y1g5NTNnakpuSzllRTN3cmNTUmV4SU4tUmvSAeoBQVVfeXFMTUswcTQzOEFQM2ZKVC1WUmhSeC1fUTlHVWswVHozUXpra0dwWXBvUnl5MUZUMm1qNnhrdjkzWWw3RXpWWWZNVGx6RjBuZ3NHamlOZ01jRjJ5WnV3VnN5U2JZaW5MMWo2dEFTdzNtay1pc3BfLTR1RUN5NWp2aTc2WjF0SWl2NWJMUEVmTXpKSXRNYXZrb0cyXzhuVDczdHpDUEQ5TjVDOGM4YTgzZ0JacldvQXNGWTVnZFcxcG4wS1NiTm00Z3Jydl9uLXg2dHhGcGFaTEFUNGl4ZkhTV1ZWaXFBUHZFczBHMUF3?oc=5"
+   },
+   {
+    "t": "Gráfico de acciones interactivo de Netflix, Inc.(NFLX)",
+    "src": "Yahoo",
+    "at": "2026-12-05T11:13:19.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5naUtvODNLMzFqYm1lOGNNcEU1TjZEQUduQnNWRDg2ai15X1cwNVplcmZSZHNrWGdqLW1nVlFlVTh6WWVWZmxLTEwzcWRVZWw2UFdZM2FQTGVJQQ?oc=5"
+   },
+   {
+    "t": "FPT recibe la certificación de Microsoft como socio pionero avanzado en inteligencia artificial autónoma.",
+    "src": "شبكة تواصل الإخبارية",
+    "at": "2026-12-05T10:13:48.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyZGRtLUdLX3A5UjZIenF6bzZfYV9PQVVoa3ZFajhta2VvVldJaEdqWTJSZVdGZWJ1djNoeUk0bXoxR3ExUHktMkNNdW5fT1oxbFFR?oc=5"
+   },
+   {
+    "t": "Colaboración: IBM y Microsoft hacen realidad la transformación en toda la empresa",
+    "src": "IBM",
+    "at": "2026-12-05T05:20:47.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVHZ3ajBLWEJ1US04UDFWUVAyUk0yUXJIblg2eVVmVFEyOG1DUl8zS0pMMUZoN2FxMUk5V0U1ZkxOdHdRdmhwYXNGVGljQXRBYmhqZXpwbUN2VTc5cnFvRFJjWk1TOWptS2xwMnQxZFp4S2M1dnlaTVdEbm1Nc1M1U1VVRkYwWS1faFhfNlVPSVJLQnJ4XzRIRmtfZDdKVGtjZDVoUURtcVFoUUltRnhiamctaS04YzFacFpyVzBNRVI?oc=5"
+   }
+  ],
+  "CRWD": [
+   {
+    "t": "CrowdStrike Is Up 11% in a Month While Palo Alto Is Up 34%: Which Is the Better Buy?",
+    "src": "TIKR.com",
+    "at": "2026-12-05T17:10:41.000Z",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGV2WUVVaEI0eGdFcTljY0ZXWUpFSzVZdDNOVFR6Wm1Zd1V5V1JuOTljNWxlTHZFRlNKZ0syRVNSX1JtcWlOTHBYcGdkLXdFdm1OVWJETjNoWktLSVc3ZXdsRnp1c3pTc0cwTEEzMU9PckJHQmxONU11eVFpQmdBSXl3V2trM2JKdk5Bd25Ld2FNVzRIM3g4UzNRSGJTZmowVy0tT2FGcXNaNFJLQkE?oc=5"
+   },
+   {
+    "t": "Hackers vinculados a China están detrás de intrusiones potenciadas por IA en agencias de Estados Unidos: NYT",
+    "src": "El Economista",
+    "at": "2026-12-05T14:48:03.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMFhrVGVPUG1uLUM0VGxpY0ZTUEpwYXJnYnd1Q1lNQlBOTTVRQVh2aXpWR0hEamFkOGVZbTcyNE04UE9ldkVEVFdBSXFtQy1ta29TSXhzYXZmdktLekxDZXZoeV9TSmVGeHlOaDdpV1YtaDRMcHYyYjJyQXFNamVaV3JIOURpdkx5WGVSTXZhaEFuRVlGMVBwWkNvYlh6VDVQTk9RRHR1bzZPVlh0TktqUzRIY2FvT0ZFc1I3Uy1fazhkVkNzRTYzcGFYbEpTSXZMQzdkSXRnNS1pUC1TVzVhZnBseWdPN0dnT3dv0gHwAUFVX3lxTFBjNmhTZlR0b1ZLV3hMWE9pbmU4aG5pMVhoWWF1VFNVTzZMRWcxUlplcXU3TnJpRkVWWE53bjFCaEdGM3RWOWdmUDl1SmxTUlB4cGs5cDg4ZUpFOG5xc0U5Y1pBVHJmcTZpX3drSWpQNXRDSDlXdEZVR254RElYSEN0bDQwV01wOVBSLWVHVTkxZlYwN2tvWF9UNk5ldmwzbk5TbzFpUXVNbW9JQnBTTnVfSTdRMTBXbVBkNUx5WlltZUY3aGwyTlVLOFFfR2toQVVSM3JadndoNG1jNC1sQm1RNDl5bEMtRXdfbmx6ZXVSZw?oc=5"
+   },
+   {
+    "t": "Baird Just Downgraded Zscaler With a $285 Target, and It’s Not About the Business",
+    "src": "TIKR.com",
+    "at": "2026-12-05T13:08:54.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjhOWG9JN3dkLTRzaThfQWUxUEpNSFdnaXh0V1Jpa2JwNlNHQ3pOeUtHQ0ZqV0Q1YTFVcHVzckwwMlFfSFJRUTZ2c0ZtUzNaR2NnV3c2VXZKa3VNTmtlV2FORnc4NmcyVXFMZGYzX0E0S3kzZS1NaDBKdmtmUUNGeFJyTVNIMnpGV0hJMEtuMU9qUngyMVF5cHRWWkZZdGQtcXFVT05yc3lWaVU?oc=5"
+   },
+   {
+    "t": "Cómo las advertencias sobre la era poscuántica en las acciones de CrowdStrike Holdings han cambiado su perspectiva de inversión",
+    "src": "Simply Wall St",
+    "at": "2026-12-05T10:12:40.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX3UtSGVBRW1zdmVWZi1sdWFaZ09kQi1saXlCZnhyR1FsSXdXamhLOURnUWZCUmpiNTBTQU5kWFFQSFRaU1MzUU5FMUNBQy1ZZmtXZXBBN0dpcTYxZk1JSmpwTDRSNXBEeVdIejJhOFgweXFlSkRib3I2MmhieEw0NlpGVjVFS0FXRmRka3N2WVRpeS1GNG84VXNlODE1V0taUW9hakI4YWNmSEhCMW9haE9HeW9xNnU4WmMzT2ZKR3ZacmhOcjQwcFJJcnNlTWhEQ19UbTU1Mk1KRmFqRU930gHfAUFVX3lxTFBfdS1IZUFFbXN2ZVZmLWx1YVpnT2RCLWxpeUJmeHJHUWxJd1dqaEs5RGdRZkJSamI1MFNBTmRYUVBIVFpTUzNRTkUxQ0FDLVlma1dlcEE3R2lxNjFmTUlKanBMNFI1cER5V0h6MmE4WDB5cWVKRGJvcjYyaGJ4TDQ2WkZWNUVLQVdGZGRrc3ZZVGl5LUY0bzhVc2U4MTVXS1pRb2FqQjhhY2ZISEIxb2FoT0d5b3E2dThaYzNPZkpHdlpyaE5yNDBwUklyc2VNaERDX1RtNTUyTUpGYWpFT3c?oc=5"
+   },
+   {
+    "t": "El director ejecutivo de CrowdStrike vende acciones por 83.397 dólares",
+    "src": "Investing.com España",
+    "at": "2026-12-05T01:31:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOejE5UUtGRkFZckQ5ZUx3a3hYbUJ4VVk1dkFmekxyamo2bE1UQ25zQ2FjRk9Qd0ROZ19ldXpZSDEwc2NmbWoxRW5nX1pfSFoyZjNUSUhXMTU1TXFQcDhhUThFUGE2VzQ1NEpqTTFwMWliVmZtY2t1Y2VnWFZseEdrSWhoWmdjbGRFTUJuZzhFdmhhTzdOdFFpb0JLa1J3dFZraVV1MVlYY2dmeEV2U0k0dnZsRkxRNEptZXM4d2hDSzhldGRYX2hoYlZzaTJuQQ?oc=5"
+   }
+  ],
+  "BTC-EUR": [
+   {
+    "t": "Bitcoin heads for its worst weekly drop since FTX collapse in 2022",
+    "src": "TradingView",
+    "at": "2026-12-05T14:24:10.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPenBXbWh2U0dKRjhWSG5ON0JsVU56R19JNnZnSllzYmlPQmhKZFBMRkcwX3FTUHVndlpMeGRwemprdTZNa0stYXM0NGMtclg1VTZlaGhhREVLZlZPYk5mYXpraUF5VDBSMUNDT1pmcjJrUFo1TWltZHRQdkMwR0RnYVozOHNfUV9qalU2YS1scElPUTZTTWM4Z2h6T0tybmtZck5nSXVzN29TRWJlS0JsdHZxcTM5X0ZxckZaY1VjejJUUnZsZmRaejF3?oc=5"
+   },
+   {
+    "t": "Bitcoin ETFs bleed $535M in a day as five-day outflows hit $1.8B",
+    "src": "TradingView",
+    "at": "2026-12-05T14:23:29.000Z",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGpUYjROdm5kV3NmNVN0ZGhjekhUTDF4X3ZwUmlvZlFmQzVvYUVDVmtldW5ORXdfNTFGMU5oNmxoX3NTV2QzYjlKTVQ0S1o5akFKRktXem9NMkZoUmc2QzZUcnpIZnFqZHBLWHA0bnpOaDd4cUFBMEdfMkhCTUoyaHNJc0JuUW9mLWhTOWNraGxrcWYzanZocDJWTTk1T0NETVdnVXFLMVgzVjJtbXZKaW8wdUVQdDZ6Z0w0RVFXX1NoWno3?oc=5"
+   },
+   {
+    "t": "Bitdeer mines 258.6 Bitcoin in a week, sells every last coin",
+    "src": "TradingView",
+    "at": "2026-12-05T14:06:29.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE5LWGVibFBpc0lvRkpxUmZjM1dWZ01ieHRoTXRueHEzUzJtNTVSVGNQUVIzbmFwbVo4dC1xaHNBc3hNdmpkTjBuam90MTFfZWxXdFRzUUZyeXJTT19ISVZod01FQkV6djNqZjZ3TnJSMGQ4TnBMMVpRMkduX0M0Yk5pd0RaNUxoYzFvbUVoY3V5WWU3REtUQm4zd2FIdTllOS1MdWI0ZGJkWDNxZDJFbUdqNzdjeTdubHRMZzd6eWZGRmNTbGMtVldrSjAxRlF3YUhOWmlyblRLdw?oc=5"
+   },
+   {
+    "t": "Cripto-colapso: bitcoin cayó 20% en las últimas 24 horas y 30% en la última semana",
+    "src": "Infobae",
+    "at": "2026-12-05T13:54:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSkF2QkpKVW4waG1Yd093MEI3MUlPMFFuTWVWUy1Lcm0xNXU3ajBJMndiQkJKdWhfV1dDMEJ5RU1TSUhQQzdPRDdhVEY2czZVbG5mQkZ0Y0ZZMm92eVlqU3RnLWdTUUtWYjlYMU4tc1NlSEQ1MGt6QWhLQ24wcDJuN0hHN0NTbEdPMGxpYjZuMUpMbXQycHBSckw5end3dnR3WmQ2QVNjblZYQXM4MThjMEJTcXVKdVhVZXdxVjBNLVV4QdIB3AFBVV95cUxOSVVhZDcxRktVemRWbjVHN2tsY2RSYks5UU4yMDlsTU1SQTJrbDhkRHJENU5BLWhERDJjZmswSzhlc0RJVEk5TWZSRzQxSGlEaGJNXzNOTVJEQmJaYjBGMXBFaWNuZmR1MFg1ZXQ3TjVTWk1mYUctNWozRW9iSlRHNlYxSTBpMU5KOHdCX1ZEUnN5ajB5TDB4ZUF1VDNlbHpwTThkYjRUanh5N1psa0JpSEQ2ZnRYRnlJbWJuRzRZckE4Tk5DX00tZjR3ay1MRF9tVE1Vc1lMMnNxSldt?oc=5"
+   },
+   {
+    "t": "Bitcoin holders face 20% unrealized losses as price drops to $42K",
+    "src": "TradingView",
+    "at": "2026-12-05T13:51:14.000Z",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdXE1cm5CWGxJd2FBSUlSRmFxMW82VDhzNVNRY1Bxb3V2NjNyR0IzemprUksxZDNKeENtYlFTMF9NSlU1cWJ3UWJlTDdndnVoNW5MZnczQ1pENFpJY0hvckdXcVdoSnl0TlJIMFczRVlkSFU3dVI0aDhsWHkwNnRZRUxmZV8yU3JrZW96UV92MTQ2YXlzY2JVWnBQX3hCdTBtemhEbGZod0lSTmIwYzBFMktfek45a2FEYXNvQkV3c2I4elM5MVE?oc=5"
+   },
+   {
+    "t": "Peter Schiff advierte de Bitcoin a USD $19.000 mientras Polymarket mira los USD $40.000",
+    "src": "DiarioBitcoin",
+    "at": "2026-12-05T13:25:03.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOVVzUW1UM1M2VVl2Z0ZmWm5oR21QeURaeE5aQUVhWThxTnplbHdBQmt0c2FlcFB5TW1kLVl4NTdRdHpPUTVfZURib05iVE5ST3FSRnpqYUZ6TlZoSWo2T0tsbHdUdmpiYVhreWJZalVBUmJGdlRZWFVCWnJMUmN4azMzbU5uU1R0emJtYWZXdTZQYmFub1BKUjlCLUxORGpmNUZTUXV0RlE3b1hVNVI0ZDR1TVVKNFVoYVlF?oc=5"
+   },
+   {
+    "t": "El bitcoin pierde los 50.000 dólares, su nivel más bajo desde hace dos años",
+    "src": "Valencia Plaza",
+    "at": "2026-12-05T12:57:40.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTmRCVmZpWGd3ZWY2OWduMjJLdEtJamZZMC1KS0JMU05TVGVMS3hQdWlyS3FPUHk4V29KRDB2M29STjJPWmtMcWN2el84V2ttel9ackI5aC1pekZUd0JyenQwUWlOMlA3WENLNDlFYjBxSnpBY1A3WGktLUlZUW9VUFFGc1owZUlZM05yT2k3RTRvY0JZeWJBa0VUbGxZWi1BYXRZeXZxWEVLMklXSXRtX0dpdkhRc25neUl0MGJvWG9IWFFVd2lPSnFBWQ?oc=5"
+   },
+   {
+    "t": "Trump Media aporta USD $25 millones para evitar la liquidación de Bitcoin",
+    "src": "DiarioBitcoin",
+    "at": "2026-12-05T12:21:09.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMXpQdEh6SUttQTVWcTA5aWNwWWtIQ1lJUzRmaDhzOWVYQjktdnNiNzU0OUtScFRFbGlWVUJYQU9TZVI2cEZuV3dUZmFBMEJsSHlMdGRuaTBJOW9Qa0s2cjd5bE4yTTRwcVJKUE5rTDF5LVE4VUIwTnctMFlwRF9oSkNtRXJOMU5DMFp2V1pTNE5hanpUZHBpNHZIZ3EtRUM3MFdYaEpUakNOTXZmYkFCaGZSN19WQnZhVnc?oc=5"
+   }
+  ],
+  "ETH-EUR": [
+   {
+    "t": "Binance responde al miedo cuántico que amenaza a Bitcoin: «No hay pruebas»",
+    "src": "Negocios.com",
+    "at": "2026-12-05T17:19:59.000Z",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd1hyeHlqQmltOGliQ080T0dfZnktdXk2b0NfeGRjaDZmR2pYdXlhMW1IUC1HTk5lZ2lZYW9QTmxZTGdpSDFpUU03ekpmb3Q2eUh5Vm9KSEZnaUdMalVEemNvSGVJa1o1UzM2ZXBmNUJQRVhaQ05RQmFkel9xT1IyQnJUSzRrTVA5SjBjUV9tRlNSY3NzUXFZWmgwWTg1Tk5SaldwblJ4YkVLOENxNkV5X1hqUTh0ZFhXdEhHd0NxVzJ1U2pEeEHSAcsBQVVfeXFMUEVCUkIyd2N1dldIXzBIMmsxaWpNWUxVNFZqY3RzZ0VrZW9GZ21oa0xPS0JSUjVReDc2LWZ1V3NRV3J3cS1UUEZzc1VCSV9MNmw1VW80WkYyXy1mbm9Yd2Vqa0phQWhUYUlVdmFOb1RETmk4aDdQaU9uZ050c0JYRzNKNm4wWVNIb0FKVDBrQ1VpOHRrUy02Xzd0S2JLZkd0RzhERDRXN1NsSmxCQ2dhejJ6RWo5RklUTGtYZG8wRzFHSWNDTVJPNnh6TUk?oc=5"
+   },
+   {
+    "t": "Ethereum: cuál es el precio de esta criptomoneda este sábado",
+    "src": "Infobae",
+    "at": "2026-12-05T14:16:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOUxuX1Fyem0zNTkycnFYSXNPajBRMkNoNXVSSy1MTndkY0RfaE52LVJWbkZMaDhuajNpMExxWXFndnhwVDFHMk9obzd2Y0JLVzZGZjhiUUZpLUtRczhVd0RYRVNoWHRQWG82UUJOckRDY2lzajdjeFBHc2hpVGRoSG5waFBGcTNCZkZyZ1A1VHV1WDh4SUdaT0xQMHFKQ0RYeUM00gG-AUFVX3lxTE4yWEItN0V5R0M2eE9LMC1wTllJSXlaNlk4N0hxdWhJdjhfbU1zNDN5N0V1aXFGSWhUNm81NzA1Vkh4ZHM2WTBmdUk3NzZBQjRlQUkyMnltS3VTSnRYRktyQXZzZEJiUlRBejRaejRNQ2ttaGI1N1hqWWVHMkJDLWhpTzRVb0VFV3ZvVUFvYkxDNEFtYk5mMzRjVHItSFRxYlV4Xy1SQUNlWExWREdxVTJqaU5rOWZLRTJPNWtHdWc?oc=5"
+   },
+   {
+    "t": "Ethereum criptografía cuántica: segundo devnet el 8 de diciembre y la EIP-8288 de Vitalik",
+    "src": "Merca2.es",
+    "at": "2026-12-05T13:27:15.000Z",
+    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRS13ZU9rN3Roc0w0VlZONnhsSnltdUs1RDM0NWo0cjR2a1IyTEl4T2FNLXBMMV8yMzFmczlfOWg2bUNSQk5BS2w3OGRCWTdJampIZ2tLamVWbEZRMnEwUndUeFlBM1IxcEJpLW5wU3oyNy1IMTk3Z1NvekwwS1REZUY4UTFVZw?oc=5"
+   },
+   {
+    "t": "Vitalik Buterin alerta por los avances de Anthropic y pide reforzar la seguridad cripto",
+    "src": "iProUP",
+    "at": "2026-12-05T11:30:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb0hTTGI4NURIWEFTamJickttVTV3ODJlWWh2WUplOEpWakZjUmpzY2hYUldRX3RYZXY3VkhvVHN0ZmhsekJYdWJkbUVULUNVdnNhckY1RjZ1cWxQNk9kZEptV3NVbWVEMHgwZXRqUnNna0YtYzUxZGZaTTNBNnhsTy03d2xFUVZhaERMWmlyOHhTV3g3MDI2X3l5SFloSElVZVEwSUJCekoyWjJBRjI3a1Fn?oc=5"
+   },
+   {
+    "t": "Anoche, el Bitcoin cayó a 41.690 dólares: el USDT superó al Ethereum en capitalización de mercado",
+    "src": "Cryptonews.net",
+    "at": "2026-12-05T10:19:27.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41NHEzcXFrSE9DU24yaEpqeFFxeVNtWUhKX21zSGQ5TnByYVRZdE1fRkFYanBlSWs4V21jeW5uVElVSC04c0Y2U3A4UVNXY2cyRTktX190X2I3Umty?oc=5"
+   },
+   {
+    "t": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse",
+    "src": "TradingView",
+    "at": "2026-12-05T06:57:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUVVFdGw5akl5OUJWM2o3X2ZFR3RzTHZoRkRfa0t6dktod2dBRktheFJwZEJQdzI5QU5HbFAzb180LTBIMHZmT2tfMUZJeDRzdnl2dEZNZFFLRmhOTkZPQnNQckc0ZUk5US1NRGRXeUloRzY3Tm9iRXdqZDg1cUZkckFhR0Y4Y3VhUnJldVBuWjQtVUZfUHZSMWFuRlBtdFVOTjBqdHFhb3lfZDh2QmRHcG0zUWx0TDJ4WGxNM1VnbmZ0LXFKVmRJTlE0eWdQYWJwSkhz?oc=5"
+   },
+   {
+    "t": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash?",
+    "src": "TradingView",
+    "at": "2026-12-05T04:26:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZXlYX3hkaWZhMXl4Ry1lYWtxYk9jVHg2NFhWNUdZSmNHQkJ6Um1HUERsNzY4UXJLZmwwSGR2bUZyZERDT0VPdUxEazZQdzViaDBfQ3ZtdzJCYmQwRG0tQjE0bEp4YVo1eGpPSW9rRDFoR0hQSXd1SlhYaHB6bWlrLWJTZy10Vl9sd3JvazJ5aHRQbm9vWjdyd0VEUTY0THkwNVlWWURBc3dsZmVQZUdIR25SRUowS0c2S3JUQ3lld3lES044R1dCQ0Rn?oc=5"
+   },
+   {
+    "t": "Ethereum: cotización actual, cuánto vale hoy y cómo cambia al 5 de diciembre",
+    "src": "La Nación",
+    "at": "2026-12-05T04:00:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSlYyVTc0dU1fcHczWVU4dFZsSmo2SjcycWt3dkhpUGgwTllMNXdweHNQOUxCeGdEWUVPQWRqanE5X2RDTEJrYnNfa1VPeXFxLUFfcmdCSGtGX2d3VGFraU1VckdfRFBIOGlvVGk5QjNPc0w0QVBwUkNaNGJGOU1leTBYTElvU0FiQmlVTzZGaDgtUEEteVJoRzV1UWs5dVNYSUdrY3VRbW96WmRTbTJwM3hPM1c4ci1vQ2dLdjRXOUVfaFZBNXc?oc=5"
+   }
+  ],
+  "VVV-EUR": [
+   {
+    "t": "Vitesse 2-3 VVV Venlo (4 de Dic., 2026) Estadísticas del equipo",
+    "src": "ESPN Venezuela",
+    "at": "2026-12-05T20:30:09.000Z",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UdDFJTmowQVFJcUk0T0FZRHJqMlVMaTJlRVYwVDM2MHVwU01aOWxlSEo0eFZkRVhoSl9RLWJfbUJ0alM3NzlVMWdnY2hySmVtcTdEdEk5MXNTVnprTFM1ZTVRU0VpWU83d3NnRmJvUmI4WlFTTlcybWNxQQ?oc=5"
+   },
+   {
+    "t": "Venice Token (VVV) gana 9,14% el 5 de diciembre de 2026, pero el impulso técnico sigue dividido",
+    "src": "DiarioBitcoin",
+    "at": "2026-12-05T17:30:22.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb05JRnhkbXRhbFcwS3JwYUdxY3VxZEhuXzJMZHZwUEFMeDFuVTRjenZ3VzRLSnozQzJ2czUzVVR6bi11d0dZRUd1Y2R4WUdTT0pfS3pNWGpseXVCZFdaWkhvOTJPZDZPNVZVc1hEeUxLaWhIam1lTXVfV0dLVUMydW1JYTkzZlZVa3FBUmhjSllkMHZ6ckw5ZHVzcUNfeXlZOFVlYUpBeVlxTlNxVzIzS0pneC1HXzNha2FOb2QzbEJUUENIVEl6dUtB?oc=5"
+   },
+   {
+    "t": "VVV al 5 de diciembre de 2026: rebote diario frente a señales técnicas mixtas",
+    "src": "DiarioBitcoin",
+    "at": "2026-12-05T11:30:15.000Z",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZW1aY1NpM1gyRnpxX3pzZG5iTnpBb1poak8wYXV4NXNFbnY0Ykh2Ul9CdjFYTndsVkt0UnBLUUZrNTcySExsaUFwQ0p6QTlmWW9WbHpMZ0UyUVBQZU5IYV84dkVMaEtsaDdQcmRuQjRWTjF1WWNHajdINUpuY21ybVMzTlpWLUtyM0dqdlFjSEJBc0tJcVEtNmctcmNDRHpGRGhjS3dvSzY4eXlnRWdJbU0xaEtBcTQ?oc=5"
+   },
+   {
+    "t": "Price to book forward de VVV Sports Limited – AQUIS:PADL",
+    "src": "TradingView",
+    "at": "2026-12-05T11:03:33.000Z",
+    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONXNUakRNNktyNl95djl1VXgtcXdUWWlxdjlORi1pTTJkZFlRQkhZd3EzZlIwNXBOMFdjanZXQTJPR0ZvX2ZyTUIyRkJ5Nkg0YnJqbkR6SktsYnJ5RUFySjMxR2ZxRXc3SWZyb0ZKWXRkMFExTGV6OUdzalhiZlVoVHZrcWdaNEg0bTNuSGQ2MWpMZ0pDTW5QQ0F3?oc=5"
+   }
+  ],
+  "OPEN": [
+   {
+    "t": "Texas vs Georgia | Mercados de predicción",
+    "src": "Coinbase",
+    "at": "2026-12-05T06:57:03.000Z",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TUDBOMXpWOF9WSFA0c0VpZGNSdDVLOHhtT1FoSUkzR2pGWHdoMWJwWWZyYU5fVHZST0dIcXJMNl81UjRPWFkxRjcxb2RZZUd4UUJOTmQ3VlI0RFEtMVl6b1p5SGV5V0dHQVowRzBVTkVhd2JnUGhrcHdueDZldzA?oc=5"
+   }
+  ],
+  "PANW": [
+   {
+    "t": "Las acciones de Palo Alto Networks (PANW) podrían cotizar por encima de su valor razonable tras las noticias sobre el parche para el cortafuegos",
+    "src": "Simply Wall St",
+    "at": "2026-12-05T18:09:13.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUl90Qjd5WHIxd09HNFNjVEt0b1YtZGplcktjOEZGNm1OYk5GYmpHOXFzRFh5dGZjbUdtWnVDWmdGYzZjQlNCTnNGTUkzUXBPNEhBaW9QTS1sa3Y4Tmd1TFFJQ3lmNnl3Y3JSWl9ZdFBvTWZhLWxCVXRMUjUzQUJSeG4yNnFTdzJoRjlXaERIVGctQll5UUZHZG1qUjJJa2oxckRXWXBBdEMtRUtrdlZHSTJxbWdZU1hZZG5BWjQwUm9sTXJwcVA4OGs1UnRyOTVFRGJxQlozT2Y2WTjSAdsBQVVfeXFMTlJfdEI3eVhyMXdPRzRTY1RLdG9WLWRqZXJLYzhGRjZtTmJORmJqRzlxc0RYeXRmY21HbVp1Q1pnRmM2Y0JTQk5zRk1JM1FwTzRIQWlvUE0tbGt2OE5ndUxRSUN5ZjZ5d2NyUlpfWXRQb01mYS1sQlV0TFI1M0FCUnhuMjZxU3cyaEY5V2hESFRnLUJZeVFGR2RtalIySWtqMXJEV1lwQXRDLUVLa3ZWR0kycW1nWVNYWWRuQVo0MFJvbE1ycHFQODhrNVJ0cjk1RURicUJaM09mNlk4?oc=5"
+   },
+   {
+    "t": "CrowdStrike Is Up 11% in a Month While Palo Alto Is Up 34%: Which Is the Better Buy?",
+    "src": "TIKR.com",
+    "at": "2026-12-05T17:10:41.000Z",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGV2WUVVaEI0eGdFcTljY0ZXWUpFSzVZdDNOVFR6Wm1Zd1V5V1JuOTljNWxlTHZFRlNKZ0syRVNSX1JtcWlOTHBYcGdkLXdFdm1OVWJETjNoWktLSVc3ZXdsRnp1c3pTc0cwTEEzMU9PckJHQmxONU11eVFpQmdBSXl3V2trM2JKdk5Bd25Ld2FNVzRIM3g4UzNRSGJTZmowVy0tT2FGcXNaNFJLQkE?oc=5"
+   },
+   {
+    "t": "Cisco Soars 13% in a Week on NSA’s Post-Quantum Warning: Jeetu Patel Calls Security “The Issue of Our Time”",
+    "src": "TIKR.com",
+    "at": "2026-12-05T15:09:19.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXZfc1d3NkgtSXpqVW9ldkNXeDRoQ0FVd2FkblRFN2FqRU9haXdQNmw4czBoRVRMYXpZVUhRTUtwN0J5YnY1VTdEWW1kbWNjbkhUMmVCZDRGd2xyVmpFWkxkTWF1NlI3NS05YzY1QUoxcmJOTnY5ekNTRVBfekpxNVcwaVF2SWJJUkY2MHhXT25lb2kzZ0hhYUE4Ym0xZEpOSFE4RThIcWRMNy1Ra3hjSzZMcFJPSkR4cDJVWmtTUEN5aE1qQ0RVU2R5Zw?oc=5"
+   },
+   {
+    "t": "Palo Alto Networks Is Up 139% in a Year. BTIG Still Sees More Upside",
+    "src": "TIKR.com",
+    "at": "2026-12-05T11:03:45.000Z",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU256d1J6eUpkQWJVQ3NkTHNJOHpsYnFQd3JjNlBKT1NjRlFnT1RMMkwxbThIemhkWVFfQVJoWDZRdnBGczNUWnN5RmFUTU5rOHR0eFlfbWZZOGxhNkg5aTFQNzlFU3F4VjFvUGQ1TEIxd1BEeGRqNGhzc29LeldWQ3BlVjRqQWZuc3pJNUJlSEhFSURVdXJKdlpxTUQ?oc=5"
+   }
+  ],
+  "ANET": [
+   {
+    "t": "Mark Zuckerberg’s Meta Stake Has Lost $52 Billion Since September. 12 Million of His Shares Are Pledged as Collateral",
+    "src": "TIKR.com",
+    "at": "2026-12-05T11:41:11.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQmpSQVQwZWgzOF9Fb0hfM0s4Q1RLZTNrdEdTajJ6bXlKVUd4N0NYTXI3M3ZnVXJhYlJIbDhDVUoyRmkwdnBoVW5FSGQyd3pGVmJUNjU1bktkX011T0NFbnBNYVdXU0F5TEo0OVFUVjJzX1BHdzI0b0N6NmNIZVRmN0l4M1RHRUo3aDQ2ZEV5SG5zU0hDS3N0dTlYOGpWSE5OdGlBVnlIWUhGaW4ycDlSWndhczYzS1BORk93RjJ0UW1jSlJyY3VxQWtJVmxEOTFnOUJwVGdrS0lhd2Q5?oc=5"
+   }
+  ],
+  "LLY": [
+   {
+    "t": "Se acerca el fin de año y estas son las acciones que prefiere JPMorgan rumbo a 2027",
+    "src": "BitFinanzas",
+    "at": "2026-12-05T14:30:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2NoWXMwSUJQTFd3MEM1blF4NGItQ3NtTXJ6aGN5bFFiejhBQS01Nllob3NscEdycGZwSFVKY1UxdzBCcGFiOVkwOW0zZTFkR045SExFZXJlblM3UHVNWmtZUVN2aHRzQlB1YnFQSnB0T21MUkJ0ZTlWaU1TSURMNW91ZnhWTTdDbHM1UjE4Z0FzR25uejZWTE05Sk8yQVhSRWp2T2dEc0otVnlx?oc=5"
+   }
+  ],
+  "NET": [
+   {
+    "t": "El CEO de Cloudflare: \"Llevamos años viviendo en una casa con monstruos mortales debajo de cada cama\"",
+    "src": "El Nacional.cat",
+    "at": "2026-12-05T18:00:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQXBkVXdTb1ZDLTVVQXRqNWlNeUE0OWdLOXdtZEM3djJsa0t2TjByWG1wNDZfTG1fWENpRkxMMVgxRUhUS1NVdGxTMVRLNHZQQmlNTTJrSEFxaXAxaVZkZGdteHVYY2xfQmtTemdBLXpqV3BKUWNWT1JPbzEzU29kRlhhc2lvSDBPcl95TTN4RTVyV2p6OXQ2U3pqaU5teTRnMlJUTFZFZWJ1SUs4YWY4NmxaZnY0bVZVeTRvcWRhcURxSjlGNkNKd3cxSGo0M3pzUUktRHJ4WE1oSEk?oc=5"
+   },
+   {
+    "t": "Bitcoin cayó tras las alertas del CEO de Cloudflare: qué pasó",
+    "src": "iProUP",
+    "at": "2026-12-05T14:35:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQl92NWFmazZFSExyRkJoRnRiX2NuZE1QYmZPZzNZNFNqNWRnMEZFRkZUWjJRODhSbTVOOUxDdlYyNkJibUd0V1BmZUd4UjdNS1V2MzVfLXVPVW1QdmlYeloyblBLMnJtaUJRUHpxV0xsZFd5OXlRM3Ywb1kza2UyZURmRmQyQ1NEdVV6WkJHZm9RNWhtbDB3ZVhON1IyT1JBS2hpSUZ4ZmR5Z9IBrwFBVV95cUxOODZlbkw1ekQtX1JiM0ZpX0lWcnM5b2lsdTF6aDNaTGxCWHNqcHVhZUZfQXVLMlBQUGZpZjVaVGVpZWsxMkZsWElZdkJSQjd6bDVlWkRremJ0RkZnNTFIVXlicEZ4YUE3UXUtd205QzBVN0VrQ1BRbkR1NWRjY2hvMXUwVUhRMENRWnRYdDYybXFvdnRPVTR6T2h1Z1NBZEktNHBIb2V0eWJTRlBKMFhz?oc=5"
+   },
+   {
+    "t": "Michael Saylor Calls the Encryption Scare “Guerrilla Marketing” for Cloudflare. Its Stock Jumped 12% Anyway",
+    "src": "TIKR.com",
+    "at": "2026-12-05T10:57:50.000Z",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOUV5dDNneDR6WGlQdmVWWFF6TzU0QXBjSFR5OTFuMDhnY05yX09PN0JTaklqaU5wbEpGRU14TUY5RUIzVkxvdmpDbFNxSW10OW4wYnpFcU80SU5ubTJzS0pxVHpndzBXQ0VlSW5hYk1jV3BheWpsN0VDblBBRmd5VHZ5dHJpNVItU2RuWDE3YlNzUGp1eDc4RkU1bEFucjhSWmVkbHhCbWNibHNTanR6UGhsU3drUDJLdTQwb1Rad3k4ZFFZdGYyT0VWbno?oc=5"
+   },
+   {
+    "t": "Director de Cloudflare Carl Ledbetter vende acciones por 1,87 millones de dólares",
+    "src": "Investing.com España",
+    "at": "2026-12-05T08:46:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMnpnckVkbHV2akwwNjhVbnAybjNOaDBuWFlfbXFVbUliaFFyRURUZF9kU1liWi1haDhZc2Z3djZMTzJHSUxYWmJkeXg5bjA2aE5CbGd0X1R5aVJlbEVwMzRxODlDblIyRzludURYNjBMMnotYk1vbnQzUUt1emVYMnUxbUx5bmY0aEZDdnBFUVpWemQyMFVqeXVmc0tHZVRJRVJ3aTRhV0xZNXFGRExJVGNWdDVkNHZqZXJJM3dzMUFLVEFiT1RoX0ZhZ3BqUzBOdnhVbXNnMUItMnNi?oc=5"
+   },
+   {
+    "t": "CEO de Cloudflare advierte que la inteligencia artificial, y no la computación cuántica, es la mayor amenaza para la seguridad",
+    "src": "Infobae",
+    "at": "2026-12-05T01:41:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcGtHNHVpdEZ3MUVZcjF1MWk3NlVNU1k3aDdOdUY2UmFuejVSOGNzc3djZ3NNb1lNQnhWZXJCZ3ByVHRuaHVVMVVsLTU0Ul9YYVg5NmY0aEF4blYtVk1GT1JFeXRDUlhXU3RCTE1sbGMxazhEVi1VdjJMc2VrWGN1V0tfUnI4YXJYWEZ4OEluOUZPMnNyUmExS2VTcDU2TzVVOFFYYk5xMEFqdzNoaTRHbF9FTW5KeElyNk1LWTRJQUo5N0k0Mk5vbGZPMjI3cHdrcF9QVGZPUTBuSGl2RFhNR3lrcmw4WUJ1UUNabEhVMFA3NEhBekhWd1V30gGUAkFVX3lxTE9tRmxERF9lbXl0UExPelhvZkIweXdWM0lWU081a1lndno1RnNydWEwWDV4RzZOR2k0T2VTc2Y4UzNqV2JmWnN3MnFQaHlZd3dKT2F6RE1qZGtmNmVnNTNjN2RadGxOVHU2S0kyY3NwSTh0bU1OM2Q3V2xVc0NZanBUQWVNVG9RdGxvTjRmYk9ycl9HeEw3c09FRXFucWF0U2p5VWVVTUQ4cXRLdnVOMWV2NTVQQTlHVnUwdk84VjFleS1OWkloeWFUZ0dFaWp5bzRxb2pSdHFQei04dWNWcG53QV94WTRiVUZZZ1B5N0hiaUhCMzU3LWNqbVpHOVBEMWpmNFo4VWZ3Q1JpajZZUDROU1VLdw?oc=5"
+   }
+  ],
+  "COST": [
+   {
+    "t": "Costco Just Paid a $30 Special Dividend. Its December 10 Report Has to Prove the Cash Keeps Coming",
+    "src": "TIKR.com",
+    "at": "2026-12-05T18:09:48.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHNJYTFqSGFMZ0ZUVGR5RzRNMlc4T0tPT2ZHODNTRFZ0SzVyWEVpYV9OR2Qyc3lvRWtRVU1fRmhXN3pHWGhZLV9McGg3cEN4S0YxRDQ2MVZFQWRLd252QXd2cGkxNjVVeU5sdUk2S1QyQktERVJwejB5Wmk0OV9Nem1OSFZMV29JTDVDR3E5RmItWjktUFMtbnZOQS1wZXZHc0txZXlnalI1S0pULTFZXzlZWlVGOGF5Y2VrNEQ0NGp0RG8?oc=5"
+   },
+   {
+    "t": "Las acciones de Costco Wholesale (COST) parecen estar por encima de su valor razonable tras una subida del 114 % en los últimos cinco años",
+    "src": "Simply Wall St",
+    "at": "2026-12-05T06:11:40.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaDF5alRVVWlZSHU5T19hb1M2c2dKczJ1MnIzSmRKcmYtY0FlOHpYWnlhWWVUcUpVZUlqc3F0QnJTRTlTbThOR0xleXJkcUpoQl9sdGQtVFpTOUxzN25EWXhpUlVRVGxYbUhDaDhaU2ozQnNPZDFzVGxwWlRaVDV5Z3U5NVN3MmxYMV9iUFltNGhLeEUyblVtU1p0VldaREtCSTBRTE5Ma3NpcnlqamZ0YmszR090anlXR1dneU1UdlJRRjF5XzhKVkY5WVJKalF2WVlZZGdpUWhCRGpqV2dMa1VFNndPMFXSAecBQVVfeXFMTmgxeWpUVVVpWUh1OU9fYW9TNnNnSnMydTJyM0pkSnJmLWNBZTh6WFp5YVllVHFKVWVJanNxdEJyU0U5U204TkdMZXlyZHFKaEJfbHRkLVRaUzlMczduRFl4aVJVUVRsWG1IQ2g4WlNqM0JzT2Qxc1RscFpUWlQ1eWd1OTVTdzJsWDFfYlBZbTRoS3hFMm5VbVNadFZXWkRLQkkwUUxOTGtzaXJ5ampmdGJrM0dPdGp5V0dXZ3lNVHZSUUYxeV84SlZGOVlSSmpRdllZWWRnaVFoQkRqaldnTGtVRTZ3TzBV?oc=5"
+   }
+  ],
+  "TSLA": [
+   {
+    "t": "Elon Musk perdió más de USD 36.000 millones en un día tras la caída de acciones de Tesla y SpaceX",
+    "src": "Infobae",
+    "at": "2026-12-05T12:32:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcUw4dkhsYUp6dVA5dzlmZzJtTVJYbmxVY0toTENmV1RkMkdDNlcxME5ic0VBZlNIRkVWdldYemJBTGhCWFl4ZFJYUjB2YTYtcVczckR2V0NRUnNSOUh0ejA3UWFab1JSUGdIMm5ubkVGc05SZkhKSzBvRmtnWU96blk5c3pmcU13ZHBvSEc1MDB5aUtfT210LVBDTzdpTVB5WDBNZG94TjlmTnA5ZVVYU280ZTlvMFJwdUxZSHJNTlpqY3pJZW5WNDVGbF80Y1lTVHROcNIB7wFBVV95cUxQM3lWeFpnQXBWMEJFY0N6RnZSVXQwcF9lTWVfaHZzeEp3SXl2TFFKTW01TmMtUFNmengyVF9RcDNmYWNtRWUyazd1a3EwUWtUclRtdWZxd29Rd3hYY2dfcXdvMmtIOF8tMzdnbnRFR196UTBpZ3JjbF9LUG9CcmlNb2FpTGtJZ1Z6bjVfTEpjX3ZPaUFuZFFEbE9teHI5OWpvQ2Y5Nk9rR2RQbWI2bGNSaWRrWE1wNlNQM0ZNTXhTSG9IZXhzLTJfcW9FLXBOWklDa0c2Q3RYWEZVMG1DdmhSZW5Rc284emVHSDBwcW5jTQ?oc=5"
+   },
+   {
+    "t": "Tesla Stayed Quiet on SpaceX at Its Annual Meeting. Reports Say a Merger Could Come by Christmas",
+    "src": "TIKR.com",
+    "at": "2026-12-05T11:10:44.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSEpCWjk4NjNYY2RuZVhhRXNBeGRPUndJb1MxcE5HVml6VnpCZS1PRy02QmtUYjd1aEcwXzlWMTBiWXpwUmVmcDFQRzN1U091b3RocWgzcjR0VzRwRHFiYWREU1RCcF9GZGJCa1l1V2FsTnF6NDNMc3FJVXNacGlZQXdrMmRpVVJjU2ZEU1M2UTRlM1JQTDloUFhxTTgtZDlsVGVOdmRwczlfVHVMeU5pMkNXNGhhNlYtclZGMVNjWXk3Zw?oc=5"
+   },
+   {
+    "t": "perspectivas de HS VOLIO3(@sabourmansuri3012)",
+    "src": "Binance",
+    "at": "2026-12-05T10:20:54.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuSHRNQVFKM004enN3cHRmV1pmZTJlZGlDODB5T2VVX2hnbF9wajlEeElaWmhvRFlYMmk3Y0pxN1piTWxCVXdkTUpJYnlid2JNYXRwNDc3eTZYdzh1eUIxbVhoelk?oc=5"
+   }
+  ],
+  "DIS": [
+   {
+    "t": "Disney Has Ripped 23% in a Year. Josh Brown Expects Avengers to Be “Gigantic.” Is It Too Late to Buy?",
+    "src": "TIKR.com",
+    "at": "2026-12-05T16:09:27.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcDYyWi1hUjFiZHU3THIzd3lHVVkyM0Zyd3dGQWRPWW5jRl91VEpvQnZMc010UjBBS3J0QVdzY3dRc1hEdndGbzlJcGt6VDlfQ056M19yZ0JVcElxbkdvb0VzWFBLMm9weWl6N0dIR1hNa1luTnVnNmRNWVBUdUd4YWhaTGtUUVdHM0Q0c0pSRDNELWZBaGxCUERiQmFFWC1fejdtZS1tc0FCendpNnRfVzFhSl9GaGpSWHlnSmJGUEJsQQ?oc=5"
+   },
+   {
+    "t": "Gráfico de acciones interactivo de Netflix, Inc.(NFLX)",
+    "src": "Yahoo",
+    "at": "2026-12-05T11:13:19.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5naUtvODNLMzFqYm1lOGNNcEU1TjZEQUduQnNWRDg2ai15X1cwNVplcmZSZHNrWGdqLW1nVlFlVTh6WWVWZmxLTEwzcWRVZWw2UFdZM2FQTGVJQQ?oc=5"
+   },
+   {
+    "t": "Walt Disney a 125 años de su nacimiento: el origen de un estudio y su lenguaje",
+    "src": "CineMedios",
+    "at": "2026-12-05T11:05:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQanFzY3J3MEtfNy1IeDlLSG93OEJ3ZlBndlBmaUd1bHZSZE1qUVpUMDFHUTlRNUJ4ZF9aMXhfbmpfQUhvWWFrUm1KV3l1UWp4R3ZaLWU1bzJ5Z01ySXdxOXJxRUVLUldLdkVuRHJuS2pod2phNkx5U0dYaDlzRFRWWkwtaWEtYzdmc0t0T3NXaDc?oc=5"
+   },
+   {
+    "t": "Rob Manfred prevé que la venta de los Angelinos a Kroenke por 4,000 millones cierre en enero",
+    "src": "América TeVé",
+    "at": "2026-12-05T03:22:51.000Z",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeV9Yc2xnX0Y5cjhsbXF5MHVaN2JCaTZqMWczcnBEWWFLM2twRnloek5VeHZQS2VSb0duZDhRRVVDNndVNmQtb2VieldPbFRrVEpRaG5IX2wzVS1zMGwxM19lMGxxeUUzWnNrWUFjdHl2M0F5c0kxRkNNX1V1a0ZlalBFbS1BUVhVanVwc3RlQ2xSRFY2V1VvQzdtYWtLbkN1aTlfUXFwRzNRVTNCMlcxMnVGOXNKbWVzRW90Q9IBvAFBVV95cUxQeV9Yc2xnX0Y5cjhsbXF5MHVaN2JCaTZqMWczcnBEWWFLM2twRnloek5VeHZQS2VSb0duZDhRRVVDNndVNmQtb2VieldPbFRrVEpRaG5IX2wzVS1zMGwxM19lMGxxeUUzWnNrWUFjdHl2M0F5c0kxRkNNX1V1a0ZlalBFbS1BUVhVanVwc3RlQ2xSRFY2V1VvQzdtYWtLbkN1aTlfUXFwRzNRVTNCMlcxMnVGOXNKbWVzRW90Qw?oc=5"
+   }
+  ],
+  "CIFR": [
+   {
+    "t": "Precio de acciones, noticias, cotización e historial de Keel Infrastructure Corp. (KEEL)",
+    "src": "Yahoo",
+    "at": "2026-12-05T02:27:53.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mN3ZJdHZjQXU0N01RUlF0UGN6WUFZMnBGNjRGZHVoenN3LUVyTVR4VVNPbkN0QVBVSHp6R1dUVzV1U2hPYmZOU2RaZnZXSl9QSUE?oc=5"
+   }
+  ],
+  "QBTS": [
+   {
+    "t": "Directivo de D-Wave Quantum vende acciones por 175.835 dólares",
+    "src": "Investing.com España",
+    "at": "2026-12-05T08:47:00.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTVplN0RBcnBCeV9lemRnN3RSQVR6LWZtdHQ4ajE1bnR4WS00Nl9QVVVYY203eHhOX3QtbnZMYlpXWVRIVlJzTVNVSFVZcUNvVWNGMzM2SUlNRGp1ZlFkejF4VER2dmRueTZJNm1VMVNTMU9ybEZkRGRGRmlST1M5LVNuUXlOakRuSjBCTTNtSl9od0pFdUxnbURxb3lzc2NTZFc4M3pCbmt4S0Z3M0o4TjVlc2pxTG96TkJuZF9UWFU2UQ?oc=5"
+   }
+  ],
+  "MSTR": [
+   {
+    "t": "Strategy acumula pérdidas de 26.8 mil millones en bitcoin; MSTR baja de 65$",
+    "src": "Bitcoin News",
+    "at": "2026-12-05T16:40:18.000Z",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaWZHM0dJWFh4UDJkNlpidk9OTzh5dzdJZTBWZ2JYazhOVDV4LWRISWkzTnRxcU1ieFpIY2JfWWdxMHYyYzhBeHU1RXBsTlhFVnJJWm04SU9jR3F6bkVfV1BqcTJmSDJxLVdVVzdGbFFidjNKSTQzVVBQeWNzOG16QlIyX0JxSlZGdG5tRllLSDFNeGhTTnRYNlUzQm9qOWpIN1ZESHFXNERrOUJadUNmMFdZdElYVVg2a2VR?oc=5"
+   },
+   {
+    "t": "Strategy de Saylor pierde sobre el papel 29.000 millones en bitcoin",
+    "src": "Pasquale Pillitteri",
+    "at": "2026-12-05T13:40:24.000Z",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR1FnUzhvRzVGRVYxT1F3ZzBERkxMdVIyRXZhY3RBai1LUmRNVkVsLXFfaU03a3Z1VFUwb0FCOXpHX2NCQVViTHozV0tYUGVaY1hMcUNmd3BSSGU4amc3bGVwQ0Fsd0NVWGhkTG1aQVNsVS1MWFo3QWNWeWI3NFJpV3NCd1c5aFQxSlR0Y1RYNlFtVkk?oc=5"
+   }
+  ]
+ },
+ "marketNews": [
+  {
+   "t": "Deuda chilena 2027: la advertencia de Wall Street",
+   "src": "El Ecosistema Startup",
+   "at": "2026-12-05T21:03:30.000Z",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeFpXaDRVNzh0bWx0Um9LRlEzRDlScGpZZW5rM1BBejByN0o1M0JCakQ0ZWVSMjBQb3J3bXp0OTc1aEs2S3pPazNxTW0wSFRHNE1fWEFURF9XbGhMLVR4OTl4dzk2Nk1CNzZEU2pXRXJCU0R5cXZialo4Q1FaeDJiNTFPdEJfdw?oc=5",
+   "cats": [
+    "mercado"
+   ]
+  },
+  {
+   "t": "Oro, bonos y chips: dónde invertir US$10.000 en medio de la volatilidad de Wall Street, según tres expertos",
+   "src": "Bloomberg Línea",
+   "at": "2026-12-05T20:00:06.000Z",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNc1ZvYjVMSzRCZGttVVNxWUp3UWtXaE04ejE0WEZBN2ZMeTFKdHNReHVCZEVQYUhHb0Q4M2V4VkUxalFTQjFnYi16YlVqQkY0YkZWYVd1QklmQVROaDN6dEpBU0JLMExFY2tOaXJjR2tWN1ZNVTdNUnFsNUM4RlZxVDR1bjRFRDlWejVwZHVvZFF2aDR3WTFPV2REVUlleDJ2Xzl3ZlZrRnduR3RWdVdqRmctT0c2cS1tTVlJbEI1dk9CUEx6TkNtX3FXNWRVcFhWenB2LTNmZVJvSFnSAe8BQVVfeXFMTXNRM0h6QzQwNnRnbC1qeGtUQ01iNVBuTEJVUkNtTnBRVXpvME9KdVpmdUk4czZBeWFTNGVtTF9tdGV5YVktcVhBZE9pVVJTeW4wVC1ST1p1UjYweFQ5cjVxejlTMDdSN0VLUlF6NlNZdUNUd3I0Y0p0ZEg3a0hkcTV6TEIxODc5M1NlaG1EX3Qyb01rMTJPNTFabGZodHRIWi15dGJ4cDgyZW5sTlNKd3M3VzZKSExzZ3FMRm1XdUFhTGpYdG1HeUltZU4yZURRQ0pydWszWXdBUl92ZmI5dUtNVVExdUpNOGVEMk5hOW8?oc=5",
+   "cats": [
+    "mercado"
+   ]
+  },
+  {
+   "t": "Dow Jones y Bitcoin tiemblan: «Hemos alimentado un monstruo como en Terminator»",
+   "src": "Negocios.com",
+   "at": "2026-12-05T19:45:33.000Z",
+   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWExyVkFzY18wNDIydUY1czlKWmpocC1HaUlkemM5aDNOTGttWjhneVBlVzQwLXJuYVBYeUlERXhHX0lDaXFDSHpWNHd5OTl6XzRDSnB4VnE5SVdFNy1vX0ZFN1B5Sk5WWU03TzdISXRWUndaQW03NzdQM3BrbTkwbWQ2M0IwYkhKREdTQ1UtWnRlLXppSHREeUZOVVdXXzBxYmZVUDJJOG93aThLZlFWM2ZOSTlLblQzZVA1TGFCaWpCeUt1bWVFUGpVTHZRaVpoc2kwYWdTbkF3bTYzeU9j0gHkAUFVX3lxTE9jV0trQ2pQV081SkZyUDNVTGVucGtyYVlTcS1PQXNjOW5NNGhfNjlKdEcxSzdZRWljYU82NlpqZExLVXozSUJCQ1NxbWFWc1lQdURYYXBMaWIta3RFSU5DTU5TdXlSem1JdmtwTkh5UmVjR2xhekRyV1A5bWZXZmFEZHhmdGxPSFFZY3g4alFHQU5ZRmQzZjFCWm9XQ0VTbVdqcWJIS1pPaXdZUjdhUklfOHRjUEV4YWs1VngxbmN3ejdRWmV0eUMwa3V0U053SDFnZVgtNmVnMkpPVFpsSEZXTE1OYg?oc=5",
+   "cats": [
+    "cripto"
+   ]
+  },
+  {
+   "t": "Analista Willy Woo vende 80% de su Bitcoin por temor a la IA y la computación cuántica",
+   "src": "DiarioBitcoin",
+   "at": "2026-12-05T18:50:10.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcW5pRld4MnlDSjRMaHZacWFuYy1ISUNfNTRiNGEwdXdHbkplWjhiRER5d3FmZ01kS3p2Y28yRHJYcHU4dzhYRlNaeFZSaFc2b2RZc1BQSHZDSEtVRU1Cd2hXSHY0VG9DWHItWGpjamF3el9FcWc0bmNicGV1QkVfang3UGJCTkN6aGo0XzRrUUxvMkt0TTloM0h6WDhiRlhCWDAybGg3ZXVvY0VkNFNfNEIzU0h0WlBBOWhnbVZNNHJDS1k?oc=5",
+   "cats": [
+    "cripto"
+   ]
+  },
+  {
+   "t": "Anthropic y OpenAI: fallos hallados por IA «no amenazan al público»",
+   "src": "Bitcoin News",
+   "at": "2026-12-05T18:40:01.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN2xYWGN0cmFrZXAyQXNUUGhNbWZHLVBPZG9lcXF2eVA1LW5jSVFITF9tVjJpUDVKajg2T2JoUnRjUFBaaEhFVXFmelUtNFcyZUlvLWNPVkowS3RWcXc1Vk9UZk5YUzczS1loeWdEdzZveFo4UjV5dkowNmItdWhKcWd1QVcxVVZMN3hLbUNVdVpvUnJLOG9nOUV0MVZWVVVtaFBoWDBaYks?oc=5",
+   "cats": [
+    "cripto"
+   ]
+  },
+  {
+   "t": "Las claves de la nueva detención del 'hacker' Alcasec",
+   "src": "RTVE.es",
+   "at": "2026-12-05T18:33:53.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaDhlQVYzZ1hRUVRHUkQ0Umt3RTFHc0lrM2N1ZVM0SUwtbHE5RkFFUVUtdDYyRHlJS1J4d0o3bWV2V3dyakY1SHU0NUp0bXozdUZYd1dDTWo4WURiZ2FlVkM5cUhLekR5emJJTlFNdG1GemVuSDRIenhqY0ZETFp1cVZtLXhkQXcyVlVfaExIeEVrRkMzR3hKcWtEVGIwYjM1cGw2S1BfeDlXZWZhX1oyNTlHUDdFOUNFRzM3OGkwREV6TE9nRzU5eENB?oc=5",
+   "cats": [
+    "cripto"
+   ]
+  },
+  {
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, oro, petróleo y resaca BCE",
+   "src": "Investing.com España",
+   "at": "2026-12-05T18:14:55.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWtuWmJnTGg2N3Fyck0zc1ZQZUliQ0NKckxZdHptSnVyQnI4cFJvY2lNQTZVZjB3bzc5SExHRXFGSjhjcUxPT0JJQVlYdWhobXhYZG13ZmNvcTNzS3J1VlBFaEZiWm9HdEphdWtzSlNvaHJNMGxVY2NxeWMtODc2VGFKZmstRFpSajhqcV9DUnMtMlFtMXcwVGlsUk9PUFZTTXFPdEFRQVg1MlkxZ1JpOENXSQ?oc=5",
+   "cats": [
+    "europa"
+   ]
+  },
+  {
+   "t": "Baile de sillas en las empresas participadas por el Estado",
+   "src": "Diari ARA",
+   "at": "2026-12-05T18:07:11.000Z",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbTlvMjlUSWpnQm1rR2FaZkdvaFItYWFicGVfM3o2WTJjRDhwVU9yQTd4anJ4Xy1QVFY4M3daVndEUXZnYmk1NktaZTJhV2YtWFZBbU1Ucks3aUs5aTZhclNpNUZVNEhPQXNfaEc3RER3QWxUaDdMUHdGaTgyZWxFQmxWYw?oc=5",
+   "cats": [
+    "europa"
+   ]
+  },
+  {
+   "t": "Andreas Antonopoulos despierta ante el pánico en el mercado de Bitcoin",
+   "src": "CriptoNoticias",
+   "at": "2026-12-05T17:53:28.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnNpMGFzMXpHTTJuZkVGUmpSQWdVX0hJbTdxVEtGRDhVZkk0UFNsbEoydURoWWJUcVJOSW9MTGJidFA0bjFtUXJPX1B4R3E5UVgzVDBJM2NTVDFLUVBBa0VXamVvS3ROa3dISHlMMlJETkNORW15OVpSUi15ZC05WFNUR3ptcW5IY2Y2V2ZzdXA2MDZ4c0JpbFNXNWtGaF8xRnc?oc=5",
+   "cats": [
+    "cripto"
+   ]
+  },
+  {
+   "t": "Precio de acciones, noticias, cotización e historial de Palantir Technologies Inc. (PLTR)",
+   "src": "Yahoo",
+   "at": "2026-12-05T17:52:04.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIR0lQTkNwVHhERWhRWl9UMzM0a2hia2NkZklhZ0RkVDBaNmN3N3hLX1g3aTlyeVJvUm0tcXdONk52OFlleGFpSXpSdjY3Y3Z3OHc?oc=5",
+   "cats": [
+    "mercado"
+   ]
+  },
+  {
+   "t": "Precio de acciones, noticias, cotización e historial de Zillow Group, Inc. (Z)",
+   "src": "Yahoo",
+   "at": "2026-12-05T17:20:07.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JZ25lYllEdk5hTGllMGJTbEVYbnJBUFVPWWhPckgzazZqaUlqajc0ZnhRWEZrTHM1TG5BMy1BTGhUVDNaOFJHaWNza09Qdw?oc=5",
+   "cats": [
+    "mercado"
+   ]
+  },
+  {
+   "t": "Binance responde al miedo cuántico que amenaza a Bitcoin: «No hay pruebas»",
+   "src": "Negocios.com",
+   "at": "2026-12-05T17:19:59.000Z",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd1hyeHlqQmltOGliQ080T0dfZnktdXk2b0NfeGRjaDZmR2pYdXlhMW1IUC1HTk5lZ2lZYW9QTmxZTGdpSDFpUU03ekpmb3Q2eUh5Vm9KSEZnaUdMalVEemNvSGVJa1o1UzM2ZXBmNUJQRVhaQ05RQmFkel9xT1IyQnJUSzRrTVA5SjBjUV9tRlNSY3NzUXFZWmgwWTg1Tk5SaldwblJ4YkVLOENxNkV5X1hqUTh0ZFhXdEhHd0NxVzJ1U2pEeEHSAcsBQVVfeXFMUEVCUkIyd2N1dldIXzBIMmsxaWpNWUxVNFZqY3RzZ0VrZW9GZ21oa0xPS0JSUjVReDc2LWZ1V3NRV3J3cS1UUEZzc1VCSV9MNmw1VW80WkYyXy1mbm9Yd2Vqa0phQWhUYUlVdmFOb1RETmk4aDdQaU9uZ050c0JYRzNKNm4wWVNIb0FKVDBrQ1VpOHRrUy02Xzd0S2JLZkd0RzhERDRXN1NsSmxCQ2dhejJ6RWo5RklUTGtYZG8wRzFHSWNDTVJPNnh6TUk?oc=5",
+   "cats": [
+    "cripto",
+    "valor"
+   ]
+  },
+  {
+   "t": "LINK pierde terreno el 5 de diciembre de 2026 en un contexto de presión sobre las criptomonedas",
+   "src": "DiarioBitcoin",
+   "at": "2026-12-05T17:15:00.000Z",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmN6Y09yY0N6STZzN0gtYUdDRWFpU3ItOExnc0xGWkNpelktellTWlpRNm5NcmJsdmJhaG9YU3dFWmRQRGw2MVpSSDdQUmczeG1HY0F6Ti1xNnJxRHZiU3Zld2lQN3Y5czlkQ2VfcGxDZTdIaXlqZlRya3B1VjJWaE5HTDBIZWZjbTlhWEFGT0dMQVFUQ1lIeVVvLTh1S2RMa001anFLYi1VZmRaVlp6djRCcDVNUmZVME4tNElJbDR1bjNVNjVLNmFSbXZBLXFu?oc=5",
+   "cats": [
+    "cripto"
+   ]
+  },
+  {
+   "t": "Precio de acciones, noticias, cotización e historial de Tempus AI, Inc. (TEM)",
+   "src": "Yahoo",
+   "at": "2026-12-05T17:07:08.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CZXpiYTRIemw5SmN4Tkw2amxyN3ltMlpEbDg3RW1keGwydjdQY3BpZWh4TGZNSzd6R2Z6N1ZQLThCNmFKejV6YWIzb3RUel9Z?oc=5",
+   "cats": [
+    "mercado"
+   ]
+  },
+  {
+   "t": "Nvidia cae 7,8% y arrastra al Nasdaq: el miedo a la IA",
+   "src": "El Ecosistema Startup",
+   "at": "2026-12-05T16:51:58.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX010dlFaV0RCbFFMNXc4QUs5M3RqUVVLN0ZGTWdiQ1VjTVI1NDlZVUdwd2ZDNFdua3kyMDctRzZXM1B3b1NNWUhZbzFxZnQ2aDM4a2tPMUtBcnZ6UEM2UTlnS3I2TDd4S3FwOW1MTktJSkkxQTRKU25RN2RtYVRqai1HUjh3SkpxWWc?oc=5",
+   "cats": [
+    "mercado"
+   ]
+  },
+  {
+   "t": "¿Por qué cae tanto el precio de bitcoin?",
+   "src": "CriptoNoticias",
+   "at": "2026-12-05T16:36:34.000Z",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15Tm9WWHhySnlJalg4cTJ5c0lWMl9ybkhaTkFja3BXWkRzaUUxbmpQUnYtckdvQnhWV1Y2YXN6dDNIZF9jQVhOTGZpUUJtTFVuNHo0ZURxaWtsRDhHbHFWRmNtcFJWNkN6M2NyMVJ1RFJ4bTQ?oc=5",
+   "cats": [
+    "cripto"
+   ]
+  },
+  {
+   "t": "Valor liquidativo actual por acción de CCH Holdings Ltd – NASDAQ:FDVS",
+   "src": "TradingView",
+   "at": "2026-12-05T16:13:30.000Z",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWTR6cFhtdWk2NlQyNG1tcjBoM0RNN3ZkeFRLdjdqLTNUeTFDMWRuYmJrd0dJMjlsdlM3N2tiOWRPNTJRTnpFMUR0RGJaWERPS19ENDlJNXFnZmhvZGZsSGF3VldCZVhoYzVtdjluSkJOTFZOMTg2d1hMblZoaU1scGVCdl9fR2lQLVBPbGFKdFJ6YjJQdExVSA?oc=5",
+   "cats": [
+    "mercado"
+   ]
+  },
+  {
+   "t": "Bitcoin enfrenta una nueva amenaza: el miedo a la computación cuántica pone en duda su atractivo",
+   "src": "Bloomberg Línea",
+   "at": "2026-12-05T16:00:37.000Z",
+   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLUpKc3pwLWJMM2EtdXB0amJVUGljdk4wVHlMRURNbUZpclZRRGxzc2h6eURrTHlsbVRlV3RrZ3RyOHBFSDB3dU5PQTNIRTZUVUtmVE16N1kyMnlOQTljS2pQMy01M2tPWlBPNS13OVJ4UEtKcHRYNVhCTm5nWDhYSzl3QTQzQlhqRzZCM29TV2ItZXZmaUQzUzJRcVRhX1dQVVk5UFE1UWhTYTFvV3ZJRXRKM0VtaTRUdHZSTTlaeHFIbktwSmZ0THRLdUFhRW_SAeMBQVVfeXFMTmZfNDFaRkJFVllMbTJSNGx6RzVDb0JwNlJwVmVMM21TQV9KMUhMbnY3WXVhNXhJX08wMUxrZjJ5c1lxWVh0WHpmQ1FQRjZFRHlnUXlBNkxPc252aXRMNlhodW1ma3NQLXZPRk1kb2ZhN1VtU1JtZmo3MVZQU2t1M0JXZDBVRWVTQmVxYlNhcWM4eE1sUFJxeFR1U3dhLUl1WUxMY256TklEM3VpQmFDZndTZlBFbzEwVkxRbGdwYWp0X0RRR1ZQT25ONjQ3VkszR25jc0RpQ3ZxWUNqM2ZBZ0FQbjQ?oc=5",
+   "cats": [
+    "cripto"
+   ]
+  },
+  {
+   "t": "Bitcoin cae por debajo de 42.000 $ mientras se intensifican las liquidaciones y los riesgos de tesorería",
+   "src": "FinanceFeeds",
+   "at": "2026-12-05T15:40:04.000Z",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWnJLd3NmV21SeVgycmVBYkNLb2NWOVNOX0xudnlkcUpmbUtTNnNLMjU0OVdfZ01POEhqaGU0YVNSa0pZaWJ2SDFxWlZ4YzRRMjdfQ1BaUi1WT2hjemlRSjk4UFREZmhPS29WWU5aR2doY2FuMC0yNWFSSDdUVkxLNUVZVW0wVlZWeGthWjVB?oc=5",
+   "cats": [
+    "cripto"
+   ]
+  },
+  {
+   "t": "CCH Holdings Ltd Flujo de efectivo – NASDAQ:FDVS",
+   "src": "TradingView",
+   "at": "2026-12-05T15:35:21.000Z",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11dFE5aTNHOGtDQ3AySGVHdWVZZkpNVHNOTF9KNmNYb1U2VmJ0YjhuSm5QRHVNU3RsY3VjTTk2YjBHMjhiNlVHMG5uTU1LRnNhY3lLNXdrZDROVGdzMFpzM1B6bE5tRUl2X2NPaC1oX1FWdDlKY2RF?oc=5",
+   "cats": [
+    "mercado"
+   ]
+  },
+  {
+   "t": "Enterprise value to revenue forward de Electra Therapeutics, Inc. – NASDAQ:ETRA",
+   "src": "TradingView",
+   "at": "2026-12-05T15:34:51.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanRXRlVYUWlCemlWN3NpYVpXSi1VZ0x1RDdzVmk4R0J5TGtnYlFHWVUtdzJZelk0T05FcEdNeEZlVU1pbExfSVpOTTh2X1Iza0twUW1mWDVBc2Q5elFFWDZvVGZZaXpKUE1mSmVRUFJXNE9LVHk0bUlkbllsU0NpLVNZWkx2aEozcDVmOE9xbFZqODZ0Q1YxdnBxcmluV1ItcGozMFhQXy1sUDQ?oc=5",
+   "cats": [
+    "mercado"
+   ]
+  },
+  {
+   "t": "#TeExplicamos: ¿qué ocurre con el precio de bitcoin y por qué la computación cuántica preocupa al mercado cripto?",
+   "src": "El Diario Venezuela",
+   "at": "2026-12-05T15:12:13.000Z",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oRU1BcnFUUmcxZUdsTGh0NE9aaVdteTNIbWdPTFpHaDMzVjh6V2RDSFFKWFhSLXFPVG40VC1Gby1ucm90b01zNjJmOWVJSDdvcE9SUUxQRVEtOVZEQTVlVnpRYmw0bFRhNXl2LXZ3?oc=5",
+   "cats": [
+    "cripto"
+   ]
+  },
+  {
+   "t": "OpenAI se estanca en US$50.000M y arrastra al Nasdaq",
+   "src": "El Ecosistema Startup",
+   "at": "2026-12-05T15:03:30.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd2dzQmk3NGRtV25PaVRoSGotLVZselJyLXVTQ0tsSjUwczFoOUpOUkYzdjB6QWNrTHdaTHVFXzZSMjlOZEQ5alBfZWhOVkVoRVZ0ck4zblE1VzY4QlZRRGs0TGJHNjc3aFIwWTg4WVFiZFNaNFI5d2IzYzg1dXZ2SGF1YkZJZW9DbHc?oc=5",
+   "cats": [
+    "mercado"
+   ]
+  },
+  {
+   "t": "Nasdaq y NYSE Arca abren este domingo a las 9 p. m.: las acciones se negociarán casi 23 horas al día",
+   "src": "Comercio TV",
+   "at": "2026-12-05T14:50:05.000Z",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84eHFlZ3otcjlGRHFWZ2UxUWQzUktZdDQtbWRxaTJHNk1Jb0lyMVY0NFhDTGhEeXM3NV9vMlBrQ1hwRDlsTmVrWEsxeE1qX2RSMTdPOEljay1qQlFWN0FCZGRIWjRuWkpHYWtzOU9VMG1ucncwdTQzaWxoc0M?oc=5",
+   "cats": [
+    "mercado"
+   ]
+  },
+  {
+   "t": "Ancaman Komputasi Kuantum Tambah Tekanan pada Harga Bitcoin",
+   "src": "TradingView",
+   "at": "2026-12-05T14:46:23.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sVFZVYlBfMVB0bk1ub3lzckhZWWg4TkRGZ2dTd252cUs4WUlXRFdaVDBPVlhEa0U3d21XZEM0MklNZExnUnJzaUE4clQ4TXR5OVlUTUd6US1SZTBLZWI1OXZjZ2NMdw?oc=5",
+   "cats": [
+    "cripto"
+   ]
+  },
+  {
+   "t": "Precio de acciones, noticias, cotización e historial de Evernorth Holdings, Inc. (XRPN)",
+   "src": "Yahoo",
+   "at": "2026-12-05T14:36:59.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBubXlBOC10SlZXOGo1X2FCakhZSnJtY2tBYlVoanlLZDFRTU5CTkJJWjFPX3dZNmVYdzBjU3drZU9aVWF3UEFDTVVPT1B3WWhrX2c?oc=5",
+   "cats": [
+    "mercado"
+   ]
+  },
+  {
+   "t": "Bitcoin heads for its worst weekly drop since FTX collapse in 2022",
+   "src": "TradingView",
+   "at": "2026-12-05T14:24:10.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPenBXbWh2U0dKRjhWSG5ON0JsVU56R19JNnZnSllzYmlPQmhKZFBMRkcwX3FTUHVndlpMeGRwemprdTZNa0stYXM0NGMtclg1VTZlaGhhREVLZlZPYk5mYXpraUF5VDBSMUNDT1pmcjJrUFo1TWltZHRQdkMwR0RnYVozOHNfUV9qalU2YS1scElPUTZTTWM4Z2h6T0tybmtZck5nSXVzN29TRWJlS0JsdHZxcTM5X0ZxckZaY1VjejJUUnZsZmRaejF3?oc=5",
+   "cats": [
+    "valor",
+    "cripto"
+   ]
+  },
+  {
+   "t": "Bitcoin ETFs bleed $535M in a day as five-day outflows hit $1.8B",
+   "src": "TradingView",
+   "at": "2026-12-05T14:23:29.000Z",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGpUYjROdm5kV3NmNVN0ZGhjekhUTDF4X3ZwUmlvZlFmQzVvYUVDVmtldW5ORXdfNTFGMU5oNmxoX3NTV2QzYjlKTVQ0S1o5akFKRktXem9NMkZoUmc2QzZUcnpIZnFqZHBLWHA0bnpOaDd4cUFBMEdfMkhCTUoyaHNJc0JuUW9mLWhTOWNraGxrcWYzanZocDJWTTk1T0NETVdnVXFLMVgzVjJtbXZKaW8wdUVQdDZ6Z0w0RVFXX1NoWno3?oc=5",
+   "cats": [
+    "cripto",
+    "valor"
+   ]
+  },
+  {
+   "t": "Deuda total de OceanLight Acquisition Corporation – NASDAQ:OCLTW",
+   "src": "TradingView",
+   "at": "2026-12-05T14:17:42.000Z",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFltR1N5cFo0SWMzbzQxNHdPZVVYSFc0aGJpYm03ZnlCR1dnRjZZcXNLMUgxcDJLUkdQZHdGUWVUbDBtamZ1anUwZWFiMGhOdEtZTUN2bFV3dndvcFIydERGSGJ3UWhUSjF2dXdZcFFmQmdrYWYzMGdjclJNT2JMN0pFLTNLb3EzWXctbA?oc=5",
+   "cats": [
+    "mercado"
+   ]
+  },
+  {
+   "t": "Bitcoin confirms death cross as price slides toward $50K",
+   "src": "TradingView",
+   "at": "2026-12-05T14:07:44.000Z",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMF9HajR0RGpPRVkyd2l3Q2VVUEt0ZDNqOERKMVBHMkY4SWlZUHc2MzlBRWllX3RuWkJkNm4wVjMtWXd1WlBsbUdVQlpkMEhWOEVzcDJqdTNxTkU3M2NQWVQ1cEtvWVBGSzZTY3FBOHhWX3dIdmRjb0JlNDdhTkU0cjNfRU5BZjJjMzFrUzA1UXlSZ0FURlNBckN0VDRGaFlSNXdyOGdSZlhqVkdlTTdzWkp6el92MVZITS13?oc=5",
+   "cats": [
+    "cripto"
+   ]
+  }
+ ],
+ "fundamentals": {
+  "NVDA": {
+   "at": "2026-12-05T16:37:42.481Z",
+   "pe": 16.04,
+   "ps": 10.03,
+   "pb": 19.52,
+   "revG": 93.33,
+   "epsG": 130.51,
+   "margin": 62.53,
+   "divY": 0.03,
+   "beta": 2.37,
+   "hi52": 243.37,
+   "lo52": 124.5
+  },
+  "SHEL": {
+   "at": "2026-12-05T16:37:42.481Z",
+   "pe": 8.38,
+   "ps": 0.85,
+   "pb": 1.33,
+   "revG": 19.41,
+   "epsG": 137.13,
+   "margin": 10.18,
+   "divY": 3.88,
+   "beta": 0.13,
+   "hi52": 4110,
+   "lo52": 2554
+  },
+  "TPG0.DE": {
+   "at": "2026-12-05T14:50:40.100Z",
+   "pe": null,
+   "ps": null,
+   "pb": null,
+   "revG": null,
+   "epsG": null,
+   "margin": null,
+   "divY": null,
+   "beta": null,
+   "hi52": null,
+   "lo52": null
+  },
+  "KLAR": {
+   "at": "2026-12-05T07:05:34.095Z",
+   "pe": null,
+   "ps": 1.36,
+   "pb": 8.13,
+   "revG": 70.79,
+   "epsG": null,
+   "margin": -2.9,
+   "divY": null,
+   "beta": 1.89,
+   "hi52": 33.1,
+   "lo52": 11.97
+  },
+  "AZN": {
+   "at": "2026-12-05T12:35:31.256Z",
+   "pe": 26.09,
+   "ps": 4.61,
+   "pb": 4.76,
+   "revG": 7.32,
+   "epsG": 17.38,
+   "margin": 17.68,
+   "divY": 2.3,
+   "beta": 1.28,
+   "hi52": 15730,
+   "lo52": 11404
+  },
+  "CVX": {
+   "at": "2026-12-05T07:35:38.942Z",
+   "pe": 15.36,
+   "ps": 1.84,
+   "pb": 2.08,
+   "revG": 20.75,
+   "epsG": 92.96,
+   "margin": 11.95,
+   "divY": 4.17,
+   "beta": 0.57,
+   "hi52": 236.48,
+   "lo52": 146.49
+  },
+  "ANT": {
+   "at": "2026-12-05T16:37:42.481Z",
+   "pe": null,
+   "ps": 45.86,
+   "pb": null,
+   "revG": null,
+   "epsG": null,
+   "margin": -342.66,
+   "divY": null,
+   "beta": null,
+   "hi52": 115.1,
+   "lo52": 73.85
+  },
+  "MSFT": {
+   "at": "2026-12-05T07:35:38.942Z",
+   "pe": 24.32,
+   "ps": 10.01,
+   "pb": 8.09,
+   "revG": 17.91,
+   "epsG": 36.24,
+   "margin": 41.17,
+   "divY": 0.79,
+   "beta": 1.06,
+   "hi52": 559.15,
+   "lo52": 349.2
+  },
+  "AMD": {
+   "at": "2026-12-05T02:05:42.502Z",
+   "pe": 97.91,
+   "ps": 16.42,
+   "pb": 14.51,
+   "revG": 41.87,
+   "epsG": 127.4,
+   "margin": 16.77,
+   "divY": null,
+   "beta": 2.62,
+   "hi52": 658.52,
+   "lo52": 188.22
+  },
+  "CRWD": {
+   "at": "2026-12-05T16:37:42.481Z",
+   "pe": 4683.52,
+   "ps": 50.74,
+   "pb": 38.1,
+   "revG": 24.3,
+   "epsG": null,
+   "margin": 1.08,
+   "divY": null,
+   "beta": 1.16,
+   "hi52": 286.99,
+   "lo52": 85.68
+  },
+  "SND.DE": {
+   "at": "2026-12-05T06:20:54.323Z",
+   "pe": null,
+   "ps": null,
+   "pb": null,
+   "revG": null,
+   "epsG": null,
+   "margin": null,
+   "divY": null,
+   "beta": null,
+   "hi52": null,
+   "lo52": null
+  },
+  "TXN": {
+   "at": "2026-12-05T16:37:42.481Z",
+   "pe": 37.85,
+   "ps": 12.96,
+   "pb": 13.33,
+   "revG": 20.27,
+   "epsG": 40.7,
+   "margin": 34.25,
+   "divY": 3.39,
+   "beta": 1.44,
+   "hi52": 334.03,
+   "lo52": 173.44
+  },
+  "OPEN": {
+   "at": "2026-12-05T14:50:40.100Z",
+   "pe": null,
+   "ps": 0.31,
+   "pb": 3.89,
+   "revG": -28.78,
+   "epsG": null,
+   "margin": -49.06,
+   "divY": null,
+   "beta": 3.93,
+   "hi52": 7.92,
+   "lo52": 1.09
+  },
+  "PANW": {
+   "at": "2026-12-05T14:50:40.100Z",
+   "pe": 833.47,
+   "ps": 30.46,
+   "pb": 10.04,
+   "revG": 30.29,
+   "epsG": -61.08,
+   "margin": 3.65,
+   "divY": null,
+   "beta": 0.93,
+   "hi52": 474.29,
+   "lo52": 139.57
+  },
+  "ANET": {
+   "at": "2026-12-05T14:50:40.100Z",
+   "pe": 53.48,
+   "ps": 21.37,
+   "pb": 15.61,
+   "revG": 40.74,
+   "epsG": 41.7,
+   "margin": 39.97,
+   "divY": null,
+   "beta": 1.54,
+   "hi52": 217.41,
+   "lo52": 115.42
+  },
+  "LLY": {
+   "at": "2026-12-05T16:37:42.481Z",
+   "pe": 47.45,
+   "ps": 15.13,
+   "pb": 27.05,
+   "revG": 45.51,
+   "epsG": 50.65,
+   "margin": 31.9,
+   "divY": 0.75,
+   "beta": 0.32,
+   "hi52": 1475.25,
+   "lo52": 850.51
+  },
+  "NET": {
+   "at": "2026-12-05T11:35:32.418Z",
+   "pe": null,
+   "ps": 48.49,
+   "pb": 84.42,
+   "revG": 35.73,
+   "epsG": null,
+   "margin": -8.75,
+   "divY": null,
+   "beta": 1.31,
+   "hi52": 389,
+   "lo52": 158.83
+  },
+  "COST": {
+   "at": "2026-12-05T18:35:33.203Z",
+   "pe": 52.61,
+   "ps": 1.6,
+   "pb": 11.69,
+   "revG": 10.14,
+   "epsG": 14.01,
+   "margin": 3.04,
+   "divY": 0.69,
+   "beta": 0.79,
+   "hi52": 1123.67,
+   "lo52": 844.06
+  },
+  "IBM": {
+   "at": "2026-12-05T03:20:39.291Z",
+   "pe": 23.35,
+   "ps": 3.73,
+   "pb": 5.83,
+   "revG": 6.83,
+   "epsG": 40.18,
+   "margin": 15.98,
+   "divY": 4.28,
+   "beta": 0.76,
+   "hi52": 332.46,
+   "lo52": 199.19
+  },
+  "TSLA": {
+   "at": "2026-12-05T21:41:02.127Z",
+   "pe": 521.42,
+   "ps": 16.21,
+   "pb": 15.71,
+   "revG": 8.3,
+   "epsG": -39.17,
+   "margin": 3.11,
+   "divY": null,
+   "beta": 1.74,
+   "hi52": 498.83,
+   "lo52": 297.38
+  },
+  "HDB": {
+   "at": "2026-12-05T07:05:34.095Z",
+   "pe": 16.6,
+   "ps": 6.77,
+   "pb": 1.8,
+   "revG": 47.44,
+   "epsG": 10.43,
+   "margin": 32.49,
+   "divY": 1.26,
+   "beta": 1.28,
+   "hi52": 1017.5,
+   "lo52": 669.2
+  },
+  "DIS": {
+   "at": "2026-12-05T07:05:34.095Z",
+   "pe": 22.6,
+   "ps": 2.19,
+   "pb": 1.6,
+   "revG": 8.39,
+   "epsG": -17.8,
+   "margin": 9.67,
+   "divY": null,
+   "beta": 1.37,
+   "hi52": 131.64,
+   "lo52": 92.19
+  },
+  "CIFR": {
+   "at": "2026-12-05T15:35:31.290Z",
+   "pe": null,
+   "ps": 21.87,
+   "pb": 10.94,
+   "revG": -29.24,
+   "epsG": null,
+   "margin": -742.33,
+   "divY": null,
+   "beta": 3.63,
+   "hi52": 30.14,
+   "lo52": 4.89
+  },
+  "QBTS": {
+   "at": "2026-12-05T06:50:48.852Z",
+   "pe": null,
+   "ps": 306.38,
+   "pb": 6.06,
+   "revG": -45.33,
+   "epsG": null,
+   "margin": -1188.79,
+   "divY": null,
+   "beta": 2.49,
+   "hi52": 32.39,
+   "lo52": 6.08
+  },
+  "RGTI": {
+   "at": "2026-12-05T06:50:48.852Z",
+   "pe": null,
+   "ps": 285.5,
+   "pb": 9.69,
+   "revG": 71.03,
+   "epsG": null,
+   "margin": -318.65,
+   "divY": null,
+   "beta": 2.3,
+   "hi52": 30.21,
+   "lo52": 6.87
+  },
+  "IREN": {
+   "at": "2026-12-05T15:35:31.290Z",
+   "pe": null,
+   "ps": 8.85,
+   "pb": 3.23,
+   "revG": 1.13,
+   "epsG": null,
+   "margin": -194.36,
+   "divY": null,
+   "beta": 4.55,
+   "hi52": 70.71,
+   "lo52": 11.34
+  },
+  "MSTR": {
+   "at": "2026-12-05T10:50:38.110Z",
+   "pe": null,
+   "ps": 60.54,
+   "pb": 0.95,
+   "revG": 4.24,
+   "epsG": null,
+   "margin": -2760.34,
+   "divY": null,
+   "beta": 3.78,
+   "hi52": 198.4,
+   "lo52": 70.37
+  }
+ }
+}
