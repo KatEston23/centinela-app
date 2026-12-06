@@ -1,9 +1,15 @@
 {
- "at": "2026-12-06T13:40:49.035Z",
+ "at": "2026-12-06T21:40:39.280Z",
  "market": {
   "regime": "risk-off",
-  "summary": "El mercado sigue en modo defensivo, aunque hoy hay un rebote cripto: bitcoin sube un 9 % y ether un 10 % tras caer un 23 % y un 18 % en pocas sesiones por el miedo cuántico (aviso de la NSA del 2-dic; los ETF de bitcoin perdieron 715,6 M$ el 3-dic). En bolsa, el informe del WSJ de que OpenAI cierra noviembre con unos 50.000 M$ anualizados golpea a Nvidia (−7,8 % el último cierre), Microsoft (−3,7 %) y proveedores de IA, mientras la ciberseguridad sube por la alerta poscuántica. La Fed decide el 9-dic y el IPC llega el 10-dic.",
+  "summary": "El mercado llega a la Fed en modo defensivo: el viernes el Nasdaq cayó un 2,37 % y el S&P 500 un 1,47 % (queda un 7 % bajo su máximo del 6-oct), con Nvidia −7,5 % por el retraso de su 10-Q y las dudas sobre los ingresos de OpenAI. Las probabilidades de una subida de 25 pb en la Fed del 9-dic rondan el 92 % según CME FedWatch pese a que Trump exige un recorte «gigantesco», y el BCE (Moulin) ve «probablemente necesaria» una subida en diciembre. Bitcoin rebota (+7 %) desde mínimos de dos años por el miedo cuántico, y la ciberseguridad (Palo Alto, CrowdStrike) sube por la alerta poscuántica. Semana clave: Fed el 9-dic, Broadcom y Adobe ese día, IPC el 10-dic.",
   "events": [
+   {
+    "t": "La Fed se reúne el 8-9 dic con una subida de 25 pb descontada en torno al 92 % (TipRanks / CME FedWatch)",
+    "impact": "alto",
+    "affects": "Todos los índices, tecnología de alto múltiplo, cripto",
+    "u": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-6"
+   },
    {
     "t": "Rebote cripto: bitcoin gana un 10 % y ether un 11 % en un día (Investing.com España)",
     "impact": "medio",
@@ -39,29 +45,40 @@
     "impact": "medio",
     "affects": "Índices de EE. UU.",
     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVVRXYmNYa0RweUVUMlhfRDJpLVhuTWYzOVdsYjhrU3VWWUhybTVtaU9TQlVxYXMzeWYtT1pYcl91LWpscUU4dHJaTmZZb2pmM2k3VmlvLTdXbmhuQ3F2QzQtVnYwZUw2VDJOZXVqU09BbnpDcFF2TnZXM1pfVWNsaE5icGVfa2ZubUZYSEFkbjVRb3FRbVlwUWU1QUZvaTNDZHhtMktuSDBjeG94ZEUwTjVybmFwQQ?oc=5"
+   },
+   {
+    "t": "Anthropic entrará en el Nasdaq-100 el 21-dic por la regla de entrada rápida (Yahoo Finanzas)",
+    "impact": "medio",
+    "affects": "Anthropic, fondos QQQ, megacaps de IA",
+    "u": "https://sg.finance.yahoo.com/news/anthropic-join-nasdaq-100under-fast-021801711.html"
    }
   ],
   "scenarios": [
    {
-    "name": "Rebote técnico tras la Fed",
+    "name": "Subida de la Fed y rebote técnico",
     "prob": 35,
-    "effect": "Una Fed neutral y datos de inflación contenidos permiten un rebote de tecnología y cripto sobrevendidas."
+    "effect": "Una subida ya descontada con tono prudente de Powell permite un rebote de tecnología y cripto sobrevendidas."
    },
    {
     "name": "Continuidad de la venta de IA",
     "prob": 40,
-    "effect": "Más dudas sobre OpenAI arrastran a semiconductores y nube, con el S&P 500 bajo su media de 200 días."
+    "effect": "Un tono duro de la Fed y unas cifras de Broadcom que no convenzan alargan la caída de semiconductores y nube."
    },
    {
     "name": "Capitulación cripto",
     "prob": 25,
-    "effect": "Las salidas de ETF y las ventas forzadas empujan a bitcoin y Strategy a nuevos mínimos."
+    "effect": "Más salidas de ETF y ventas forzadas llevan a bitcoin y Strategy a nuevos mínimos."
    }
   ],
   "catalysts": [
    {
     "d": "2026-12-09",
-    "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
+    "e": "Decisión de tipos de la Fed (2:00 pm ET) y rueda de prensa de Powell",
+    "imp": "alto"
+   },
+   {
+    "d": "2026-12-09",
+    "e": "Resultados de Broadcom y Adobe tras el cierre",
     "imp": "alto"
    },
    {
@@ -73,12 +90,17 @@
     "d": "2026-12-10",
     "e": "Resultados trimestrales de Costco",
     "imp": "medio"
+   },
+   {
+    "d": "2026-12-21",
+    "e": "Anthropic entra en el Nasdaq-100",
+    "imp": "medio"
    }
   ],
   "ipos": []
  },
  "crypto": {
-  "summary": "El régimen cripto sigue en RISK_OFF con 11,8/100: pesan la estructura bajista de bitcoin (5/100), la amplitud de altcoins (10/100, solo el 5 % de 19 sobre su media de 200 sesiones) y un drawdown del 54,7 %; dominancia y funding no tienen datos. Hoy bitcoin (+9 %) y ether (+10 %) rebotan, pero DiarioBitcoin lo califica de rebote dentro de la tendencia bajista; los ETF de bitcoin acumulan pérdidas latentes de hasta 35.000 M$ y Ethereum aparca la pieza central de su actualización de 2027 por la seguridad cuántica."
+  "summary": "El régimen cripto sigue en RISK_OFF con 11,8/100: pesan la estructura bajista de bitcoin (5/100), la amplitud de altcoins (10/100, solo el 5 % de 19 sobre su media de 200 sesiones) y un drawdown del 54,7 %; dominancia y funding sin datos. Bitcoin (+7 %) y ether (+8 %) rebotan, pero Glassnode cifra en 2.100 M$ las pérdidas de los tenedores a largo plazo y la Ethereum Foundation pide retirar 490 M$ de Tornado Cash por la curva BN254 (riesgo cuántico). Es un rebote dentro de una tendencia bajista, sin señal de suelo."
  },
  "notes": {
   "NVDA": {
@@ -89,7 +111,7 @@
    "watchFor": "Que presente el 10-Q pendiente sin salvedades y recupere el cierre sobre 144,8 $ (retroceso del 38 % del salto).",
    "title": "Nvidia: 10-Q retrasado y Senado, tendencia bajista",
    "reason": "La fase es bajista (−33 % en 30 días, −44 % desde máximos) y las noticias de fondo son negativas: el 10-Q no llegó al plazo del viernes, Huang compareció ante el Senado y OpenAI está un 20 % bajo su objetivo de ingresos. El salto del 24-nov (+24,8 %, 4,8 σ) ya devolvió el 74 %; en 12 casos parecidos, 6 devolvieron al menos la mitad y la mediana de devolución a 20 sesiones fue del 52 %. Con PER 16 y ventas +93 % la valoración es barata, pero la fase y la gobernanza piden recortar una parte.",
-   "news": "El 4-dic cayó un 7,7 % tras la información de que no presentaría a tiempo su 10-Q y la comparecencia de Huang ante el Comité Bancario del Senado; el WSJ cifra los ingresos anualizados de OpenAI en unos 50.000 M$, casi un 20 % bajo su objetivo.",
+   "news": "El 4-dic cayó un 7,7 % tras la información de que no presentaría a tiempo su 10-Q y la comparecencia de Huang ante el Comité Bancario del Senado; el WSJ cifra los ingresos anualizados de OpenAI en unos 50.000 M$, casi un 20 % bajo su objetivo. El 5-dic el Congreso de EE. UU. y el fiscal Blanche indicaron que no hay evidencia de que Huang infringiera la ley, pero la compañía cita «debilidades materiales» en su control interno.",
    "risk": "Una cuenta de resultados con salvedades o una investigación sobre Huang que obligue a revelar más información puede añadir caídas.",
    "thesis": "Centros de datos con ventas +93 % y BPA +130 %, margen neto del 62,5 % y foso de software CUDA; cotiza a PER 16 frente a máximos de 243 $.",
    "breaks": "Que el 10-Q no se presente antes de fin de diciembre o un cierre mensual bajo 124,5 $ (mínimo de 52 semanas).",
@@ -99,6 +121,11 @@
      "d": "2026-12-09",
      "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
      "imp": "alto"
+    },
+    {
+     "d": "2026-12-09",
+     "e": "Resultados de Broadcom: termómetro del gasto en IA",
+     "imp": "medio"
     }
    ],
    "sources": [
@@ -134,6 +161,11 @@
      "d": "2026-12-09",
      "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
      "imp": "alto"
+    },
+    {
+     "d": "2026-12-09",
+     "e": "Resultados de Broadcom: termómetro del gasto en IA",
+     "imp": "medio"
     }
    ],
    "sources": [
@@ -169,6 +201,11 @@
      "d": "2026-12-09",
      "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
      "imp": "alto"
+    },
+    {
+     "d": "2026-12-09",
+     "e": "Resultados de Broadcom: termómetro del gasto en IA",
+     "imp": "medio"
     }
    ],
    "sources": [
@@ -422,6 +459,11 @@
      "d": "2026-12-09",
      "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
      "imp": "alto"
+    },
+    {
+     "d": "2026-12-09",
+     "e": "Resultados de Broadcom: termómetro del gasto en IA",
+     "imp": "medio"
     }
    ],
    "sources": [
@@ -449,6 +491,11 @@
      "d": "2026-12-09",
      "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
      "imp": "alto"
+    },
+    {
+     "d": "2026-12-09",
+     "e": "Resultados de Broadcom: termómetro del gasto en IA",
+     "imp": "medio"
     }
    ],
    "sources": [
@@ -484,16 +531,26 @@
    "confidence": 45,
    "entry": "vigilar",
    "entryConfidence": 40,
-   "watchFor": "Más historia de cotización (hoy sin datos técnicos suficientes) y un retroceso desde los 125 $.",
+   "watchFor": "Un retroceso desde los 125 $ antes del 21-dic o más historia de cotización; entrar justo antes de la inclusión suele pagarse caro si luego se vende la noticia.",
    "title": "Anthropic: cotiza con poca historia",
-   "reason": "Sin historia suficiente para fase ni RSI, solo se ve +4,1 % hoy y un precio/ventas de 46, que descuenta un crecimiento enorme. Las noticias son mixtas: su modelo y el de OpenAI han hallado fallos en la criptografía de internet, y La Vanguardia comenta la volatilidad que la IA provoca en bolsa.",
-   "news": "Anthropic y OpenAI detectan vulnerabilidades en la criptografía de internet (Infobae) y Anthropic informó a EE. UU. de acciones no autorizadas de agentes de IA (DiarioBitcoin).",
+   "reason": "Sin historia suficiente para fase ni RSI: hoy +4,1 % hasta 125 $, cerca del máximo de 123,2 $ de 52 semanas, con precio/ventas de 47,7. La entrada en el Nasdaq-100 el 21-dic (compras pasivas de ~6.000 M$) da apoyo técnico a corto plazo, pero la valoración descuenta un crecimiento enorme y el mercado de IA está en venta.",
+   "news": "Nasdaq confirmó el 3-dic que Anthropic entra en el Nasdaq-100 el 21-dic con un peso estimado del 0,8 % y compras pasivas de unos 6.000 M$; la acción sube un 4,1 % hoy. Los minoristas vendieron 1.400 M$ en acciones, récord desde 2017.",
    "risk": "Muy poca historia de precios y una valoración de 46 veces ventas.",
    "thesis": "Ingresos anualizados superiores a OpenAI según informes de abril (30.000 M$) y demanda empresarial de Claude.",
    "breaks": "Desaceleración del crecimiento de ingresos o salida de grandes clientes empresariales.",
    "valuation": "Precio/ventas 45,9 y margen neto −343 %; el precio descuenta crecimiento muy superior al actual sin PER de referencia.",
-   "catalysts": [],
+   "catalysts": [
+    {
+     "d": "2026-12-21",
+     "e": "Entrada en el Nasdaq-100 (regla de entrada rápida)",
+     "imp": "alto"
+    }
+   ],
    "sources": [
+    {
+     "t": "Anthropic entrará en el Nasdaq-100 por la regla de entrada rápida (Yahoo Finanzas)",
+     "u": "https://sg.finance.yahoo.com/news/anthropic-join-nasdaq-100under-fast-021801711.html"
+    },
     {
      "t": "Anthropic y la volatilidad de la IA en bolsa (La Vanguardia)",
      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPamhWaVl1YWVGMnpNM1dwNGlPR29zZjRLd24xM1QxYUF5QWJOMlVmMnR3b0FEUUhjcVlxVXFLaDR0LW1OeTVrOVY3dldUYWJONGptVDZzeVk2aXhXcGp2T2tjWjhDR1IzWU45a0JKQkN3a3VFYXBzbmxGTzk0VUdiNGhJUmp0c0VCQ1RYRWRuclFMdmPSAZgBQVVfeXFMT2tUNFBtLTA5Ynp5SWFPVTFUdXE1MXJVR0taMEstUi1jMGl6bGF1S1FmTTA3amFIZWFKQnlWN2N0cEpPZEQ1Q1gxMEQtcVBZRzBNUmlUWTJybGFHcnRyZlZjTmV6OGtrN2l1bVNtUDBVVVNNMzNJTFJFVGphdEhUc1hFTV9IbzNMb1dGd3AySmVtZG4tOEdkOUE?oc=5"
