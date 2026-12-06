@@ -1,9 +1,15 @@
 {
- "at": "2026-12-06T07:42:03.176Z",
+ "at": "2026-12-06T13:40:49.035Z",
  "market": {
   "regime": "risk-off",
-  "summary": "El mercado está en modo defensivo: bitcoin marca mínimos de dos años tras el aviso de la NSA del 2-dic sobre criptografía poscuántica y los ETF sufren salidas récord. En bolsa, el informe del WSJ de que OpenAI cierra noviembre con unos 50.000 M$ anualizados, casi un 20 % bajo su objetivo, golpea a Nvidia (−7,7 %), Microsoft (−3 %) y proveedores de IA. Solo la ciberseguridad sube por la alerta poscuántica. La Fed decide el 9-dic y el IPC llega el 10-dic.",
+  "summary": "El mercado sigue en modo defensivo, aunque hoy hay un rebote cripto: bitcoin sube un 9 % y ether un 10 % tras caer un 23 % y un 18 % en pocas sesiones por el miedo cuántico (aviso de la NSA del 2-dic; los ETF de bitcoin perdieron 715,6 M$ el 3-dic). En bolsa, el informe del WSJ de que OpenAI cierra noviembre con unos 50.000 M$ anualizados golpea a Nvidia (−7,8 % el último cierre), Microsoft (−3,7 %) y proveedores de IA, mientras la ciberseguridad sube por la alerta poscuántica. La Fed decide el 9-dic y el IPC llega el 10-dic.",
   "events": [
+   {
+    "t": "Rebote cripto: bitcoin gana un 10 % y ether un 11 % en un día (Investing.com España)",
+    "impact": "medio",
+    "affects": "Bitcoin, Ethereum, Strategy, mineras",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaEVFX1I5a2h6ZF9kT0lyckZHUlZPWVlpTjRma1h6Vmk2MEhwbGdSRGNmdS0zVXVCWHVtd3J1U000NFNBQ0tVT3FiVUJRdDRJQ2JPeFNqSVhEckFQVXBOZmdvbVZEcFhfV0JtNEJhbU9aZ2VMak1HOG9ZNjlGTE5jZGtJb0p6RnFzbi03SGx4aWtqM0g0Szl6TGl5V2N5NjJ5bkptMy1EczJwaUl3S1otTGxB?oc=5"
+   },
    {
     "t": "Bitcoin cae a mínimos de dos años tras el aviso poscuántico de la NSA (Bitbo)",
     "impact": "alto",
@@ -33,12 +39,6 @@
     "impact": "medio",
     "affects": "Índices de EE. UU.",
     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVVRXYmNYa0RweUVUMlhfRDJpLVhuTWYzOVdsYjhrU3VWWUhybTVtaU9TQlVxYXMzeWYtT1pYcl91LWpscUU4dHJaTmZZb2pmM2k3VmlvLTdXbmhuQ3F2QzQtVnYwZUw2VDJOZXVqU09BbnpDcFF2TnZXM1pfVWNsaE5icGVfa2ZubUZYSEFkbjVRb3FRbVlwUWU1QUZvaTNDZHhtMktuSDBjeG94ZEUwTjVybmFwQQ?oc=5"
-   },
-   {
-    "t": "La Fed, el IPC de EE. UU. y dos subastas del Tesoro marcan la semana (El Boletín)",
-    "impact": "alto",
-    "affects": "Renta variable, bonos, dólar",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQWVJYUpoVl96ZEZmZXdHTU5uTFRPTUdNdnBibHk0b3J4OEpEQjY1cUIxRzhHRnFUQ3UwTEM3VGVuclcwYVZpQzh6dUpJQlRFSnp4QnlQLVpZcGVtNTBvSDRGZkZuMk9KVmc2eWlZbXU1LW53YXViakdsd2kzVWJNcl80VVREU3h0aHhDWHV1WHNMYUJSZHROY1VkSEpheHJGbS11ZVEtYm5ldDFxUHM5QXRacElMd9IBuwFBVV95cUxQakVnY205aTNGWHZ6ZnRUbnpHLVV0ZkR6MmFOS2NpM0hzYjNVakNlTlpYQk1BdmtwOUtJY2xhcURKM2wtTW82d0h2bDJYWXJsZmY5Y1U5eV9Ld2RtUFRMc0J0NTRHanhRYWNEcXcwN2thRDlwZjlKQVBXdWNSWElIamFKUy1kMVZKWkVpemJxTWxvNHdHMFN5OFY3aDdzS2VpYzBXdHIzYk4yMlhKSGdIME0xZGVWcjRiZVlZ?oc=5"
    }
   ],
   "scenarios": [
@@ -78,7 +78,7 @@
   "ipos": []
  },
  "crypto": {
-  "summary": "El régimen cripto es RISK_OFF con 11,8/100: pesan la estructura bajista de bitcoin (5/100, precio bajo sus medias de 50 y 200 sesiones), la amplitud de altcoins (10/100, solo el 5 % sobre su media de 200) y un drawdown del 54,7 %. Dominancia y funding no tienen datos; el momentum marca capitulación (35/100), que puede ser contrarian pero no confirma suelo. Los ETF de bitcoin acumulan salidas y el aviso poscuántico de la NSA alimenta el pánico."
+  "summary": "El régimen cripto sigue en RISK_OFF con 11,8/100: pesan la estructura bajista de bitcoin (5/100), la amplitud de altcoins (10/100, solo el 5 % de 19 sobre su media de 200 sesiones) y un drawdown del 54,7 %; dominancia y funding no tienen datos. Hoy bitcoin (+9 %) y ether (+10 %) rebotan, pero DiarioBitcoin lo califica de rebote dentro de la tendencia bajista; los ETF de bitcoin acumulan pérdidas latentes de hasta 35.000 M$ y Ethereum aparca la pieza central de su actualización de 2027 por la seguridad cuántica."
  },
  "notes": {
   "NVDA": {
@@ -187,10 +187,10 @@
    "confidence": 45,
    "entry": "vigilar",
    "entryConfidence": 40,
-   "watchFor": "Que el score del régimen cripto suba de 40 (hoy 11,8) y bitcoin recupere los 46.000 € (retroceso del 38 % de la caída).",
-   "title": "Bitcoin: pánico por el miedo cuántico",
-   "reason": "Fase débil bajo su media de 200 sesiones, RSI 16,5 y caída del 26 % en cinco sesiones (4,5 σ), con régimen cripto en RISK_OFF (11,8). En 8 casos parecidos, 4 estaban peor a 10 sesiones y la mediana a 20 sesiones fue −3 %: no hay señal clara de rebote. Quien lo tiene no debería vender en pleno pánico sin que se rompa la tesis, pero tampoco reforzar; el límite es 38.000 €.",
-   "news": "Bitcoin marca mínimos de dos años tras el aviso de la NSA del 2-dic sobre criptografía poscuántica; los ETF suman salidas netas récord (unos 6.200 M$ en noviembre según una fuente) y Kiyosaki dice haber vendido sus criptos.",
+   "watchFor": "Que el score del régimen cripto suba de 40 (hoy 11,8) y bitcoin recupere los 47.214 € (retroceso del 38 % de la caída).",
+   "title": "Bitcoin: rebote del 9 % dentro de un pánico",
+   "reason": "Fase débil bajo su media de 200 sesiones y RSI 23 tras caer un 22,7 % en cinco sesiones (3,8 σ); hoy rebota un 9 % a 42.456 € sin haber devuelto nada del salto (givenBack 0). En 8 casos parecidos (n=8), 4 estaban peor a 10 sesiones y la mediana a 20 sesiones fue −3 %: no hay señal clara de suelo, con régimen RISK_OFF (11,8). Quien lo tiene no debería vender en pleno pánico sin que se rompa la tesis, pero tampoco reforzar.",
+   "news": "Bitcoin rebota un 10 % en un día (Investing.com) tras marcar mínimos de dos años por el miedo cuántico; los ETF acumulan hasta 35.000 M$ en pérdidas latentes y salidas de 715,6 M$ el 3-dic.",
    "risk": "Ventas forzadas de tesorerías corporativas y más salidas de ETF.",
    "thesis": "Reserva de valor escasa con demanda institucional; exige resolver el riesgo cuántico con una actualización criptográfica.",
    "breaks": "Cierre semanal bajo 38.000 € sin rebote o ventas forzadas confirmadas de tesorerías corporativas mayores.",
@@ -219,6 +219,10 @@
     {
      "t": "Bitcoin ronda los 44.000 dólares con pérdidas crecientes (Investing.com España)",
      "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWnp2dV9wMWpUVzlUeWlLVVRGeEFJUklIWkMxNzZ6NlBCWU9WMXBrdkg2Q2pmQXc3aHBfaXVKMFRreFZMNGN0M1F4QTdjaF9HSHV3aFZoc0hhM3BIYVJ6TlcxUFZPM2lDd0RBSEZOY0Z6SWpkSzRWeU9nUm9KV2NpMG9Wc1M0ZVVVdWRjRmlZWUxtS0dLdUR3OGxrQndvc0FnQnNCelBLcEVoSGE2VGVoQ0NIVFJzWXliX3VNTVI1RWtrWWxOMnZvT0dzTkIyajNPOHQzam9iTEZhM0ot?oc=5"
+    },
+    {
+     "t": "El Bitcoin gana un 10 % en un día de rally en el mercado (Investing.com España)",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaEVFX1I5a2h6ZF9kT0lyckZHUlZPWVlpTjRma1h6Vmk2MEhwbGdSRGNmdS0zVXVCWHVtd3J1U000NFNBQ0tVT3FiVUJRdDRJQ2JPeFNqSVhEckFQVXBOZmdvbVZEcFhfV0JtNEJhbU9aZ2VMak1HOG9ZNjlGTE5jZGtJb0p6RnFzbi03SGx4aWtqM0g0Szl6TGl5V2N5NjJ5bkptMy1EczJwaUl3S1otTGxB?oc=5"
     }
    ]
   },
@@ -228,9 +232,9 @@
    "entry": "evitar",
    "entryConfidence": 70,
    "watchFor": "Volver sobre 1.327 € (retroceso del 38 %) con el régimen cripto por encima de 25.",
-   "title": "Ethereum: las caídas suelen continuar",
-   "reason": "Tendencia bajista, RSI 26 y −17,7 % en dos sesiones (5,1 σ). En 7 casos parecidos solo 1 estaba mejor a 10 sesiones (pRevert 0,33) y la mediana a 10 sesiones fue −4,6 %: aquí las caídas tienden a seguir, no hay que tranquilizar. Además por primera vez desde 2025 salen más ETH del staking de los que entran.",
-   "news": "Tether supera a Ethereum en capitalización tras una caída del 19 % de ETH y el staking registra más salidas que entradas por primera vez desde 2025.",
+   "title": "Ethereum: el rebote no cambia la tendencia",
+   "reason": "Tendencia bajista y RSI 28: cayó un 17,7 % en dos sesiones (5,1 σ) y hoy rebota un 10 %. En 7 casos parecidos solo 1 estaba mejor a 10 sesiones (pRevert 0,33) y la mediana a 10 sesiones fue −4,6 %: aquí las caídas tienden a seguir, así que el rebote es oportunidad de recorte, no de compra. Además por primera vez desde 2025 salen más ETH del staking de los que entran.",
+   "news": "Ether gana un 11 % en un día (Investing.com), pero DiarioBitcoin avisa de que el rebote del 6-dic no revierte la tendencia bajista; Ethereum aparca la pieza central de su actualización de 2027 por la seguridad cuántica.",
    "risk": "Otra pierna a la baja hacia 1.226 € (mínimo reciente) si el bitcoin sigue cayendo.",
    "thesis": "Plataforma líder en contratos inteligentes y tokenización de activos reales.",
    "breaks": "Cierre mensual bajo 1.300 € (ya roto) o pérdida de liderazgo en tokenización.",
@@ -250,6 +254,14 @@
     {
      "t": "Ethereum registra más salidas que entradas de staking (DiarioBitcoin)",
      "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOW1PUlVTQUVNN19KRVZ5Rms1Mk5jWW15T3FPdjA4QUNSTlhHN1p5MHZ1SUtWbDNSaC1wVnFjb19IeXRnUTBETVRyS1B2RXVEVHJVUV84ZnBUOTVVMVd2UzRIVFlxbG52c1pCX0lkWlNjczZCd0h2Q2RGS0txVFBBMW9LZDFlTUxxZVlEdlpVb1ZLMDZVS1l2ang3S3FJVVo2NHpINm1ETjdfUXp1MDRYbVExaE91dXphbFN0b0x5MUxVTHM?oc=5"
+    },
+    {
+     "t": "El Ethereum gana un 11 % en un día de negociación alcista (Investing.com España)",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbVUyQ1N0dUxFWnI2eTVGVTV6a2dMT0t0b2VHS3BxS0x3dlFKbUtqYTFQZ0VQYzdobjVvSGZSN3RZeWtKMzZzc2g5RXgwZTZURllnTGQwdnQ5OE5uOVlmdlB6Sy1PUWZCTVRHcDVZOFZvOHJSbkNJZDBmWnpXSFhKTFlCNUNoaFRWN2pURDU2ZUlmNXk5elFJSl83WnlhREJ2SkZwdXFxNFRUQWx6RW5XWl9qNA?oc=5"
+    },
+    {
+     "t": "Ethereum: el rebote del 6 de diciembre no revierte la tendencia bajista (DiarioBitcoin)",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTFF0UTVPd2NDNC00X1FaeTBOR1N1ZFM3QjhEeE1IVmJZWVJVQ2Zjd3pjaWVqTERaYzVOZUpBcnhoeHVKYXhrUWRqb1JFajJZYTRZeWpRRklGZzZzMjBVNWtiLUtFSmFYWU1aSTR3R1BBMTRfYTJFNmJZU3lnZWhXbW51TEhKSGc1QmZSTlVZekdDSGdDRmFXQXpJc2JMZmlvSmlUS1Q3NlpPdE5sbmJEQkN2amtIdkFacVhudXBXYw?oc=5"
     }
    ]
   },
