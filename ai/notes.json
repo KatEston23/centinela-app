@@ -1,185 +1,149 @@
 {
- "at": "2026-12-06T21:40:39.280Z",
+ "at": "2026-12-07T07:42:09.054Z",
  "market": {
   "regime": "risk-off",
-  "summary": "El mercado llega a la Fed en modo defensivo: el viernes el Nasdaq cayó un 2,37 % y el S&P 500 un 1,47 % (queda un 7 % bajo su máximo del 6-oct), con Nvidia −7,5 % por el retraso de su 10-Q y las dudas sobre los ingresos de OpenAI. Las probabilidades de una subida de 25 pb en la Fed del 9-dic rondan el 92 % según CME FedWatch pese a que Trump exige un recorte «gigantesco», y el BCE (Moulin) ve «probablemente necesaria» una subida en diciembre. Bitcoin rebota (+7 %) desde mínimos de dos años por el miedo cuántico, y la ciberseguridad (Palo Alto, CrowdStrike) sube por la alerta poscuántica. Semana clave: Fed el 9-dic, Broadcom y Adobe ese día, IPC el 10-dic.",
+  "summary": "El Nasdaq cayó un 2,4 % el viernes por el informe del WSJ sobre los ingresos de OpenAI (50.000 M$ anualizados, 20 % bajo su objetivo), el posible retraso del 10-Q de Nvidia y las dudas sobre el gasto en IA. Bitcoin tocó mínimos de dos años (~52.000 $) por los temores a que la IA y la computación cuántica debiliten el cifrado, tras el aviso de la NSA. Las nóminas de noviembre sorprendieron a la baja mientras el mercado descuenta una subida de 0,25 pp de la Fed el día 9 y otra del BCE el 17.",
   "events": [
    {
-    "t": "La Fed se reúne el 8-9 dic con una subida de 25 pb descontada en torno al 92 % (TipRanks / CME FedWatch)",
+    "t": "Nasdaq cae un 2,4 % por los ingresos de OpenAI y la IA (24/7 Wall St.)",
     "impact": "alto",
-    "affects": "Todos los índices, tecnología de alto múltiplo, cripto",
-    "u": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-6"
+    "affects": "Semiconductores, nube, software de IA",
+    "u": "https://247wallst.com/investing/2026/12/04/amd-just-sank-9-on-a-report-that-openais-revenue-fell-short-heres-what-it-means-for-a-63-year-old-with-150000-in-amd/"
    },
    {
-    "t": "Rebote cripto: bitcoin gana un 10 % y ether un 11 % en un día (Investing.com España)",
-    "impact": "medio",
-    "affects": "Bitcoin, Ethereum, Strategy, mineras",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaEVFX1I5a2h6ZF9kT0lyckZHUlZPWVlpTjRma1h6Vmk2MEhwbGdSRGNmdS0zVXVCWHVtd3J1U000NFNBQ0tVT3FiVUJRdDRJQ2JPeFNqSVhEckFQVXBOZmdvbVZEcFhfV0JtNEJhbU9aZ2VMak1HOG9ZNjlGTE5jZGtJb0p6RnFzbi03SGx4aWtqM0g0Szl6TGl5V2N5NjJ5bkptMy1EczJwaUl3S1otTGxB?oc=5"
-   },
-   {
-    "t": "Bitcoin cae a mínimos de dos años tras el aviso poscuántico de la NSA (Bitbo)",
+    "t": "Fed: subida de 0,25 pp esperada el 9-dic con probabilidad del 93 % (Rankia)",
     "impact": "alto",
-    "affects": "Bitcoin, Ethereum, Strategy, mineras",
-    "u": "https://bitbo.io/news/bitcoin-drops-nsa-quantum-warning/"
+    "affects": "Renta variable, bonos, cripto",
+    "u": "https://www.rankia.com/blog/bolsa-desde-cero/6279811-proxima-reunion-fed"
    },
    {
-    "t": "OpenAI queda cerca de un 20 % bajo su objetivo de ingresos, según el WSJ (IBTimes)",
+    "t": "Nvidia podría retrasar su 10-Q y cae un 7,8 % (Investing.com)",
     "impact": "alto",
-    "affects": "Nvidia, Microsoft, AMD, Oracle, Broadcom, Arista",
-    "u": "https://www.ibtimes.com.au/microsoft-shares-fall-openai-revenue-target-1879817"
+    "affects": "Semiconductores, IA",
+    "u": "https://es.investing.com/news/stock-market-news/las-acciones-de-nvidia-caen-tras-informes-de-retraso-en-presentacion-trimestral-3954018"
    },
    {
-    "t": "Nvidia no presenta a tiempo su 10-Q tras la comparecencia de Huang en el Senado (IBTimes)",
+    "t": "Bitcoin cae un 12 % por el miedo a la IA cuántica (Euribor.com.es)",
     "impact": "alto",
-    "affects": "Nvidia y semiconductores",
-    "u": "https://www.ibtimes.com.au/nvidia-shares-fall-expected-sec-filing-delay-1879819"
+    "affects": "Bitcoin, Ethereum, mineras, MSTR",
+    "u": "https://www.euribor.com.es/2026/12/04/el-bitcoin-cae-un-12-a-52-000-por-el-miedo"
    },
    {
-    "t": "Palo Alto eleva su guía y compra Applied Compute por 4.500 M$ (TIKR)",
+    "t": "Ciberseguras se disparan tras el aviso de la NSA (Investing.com)",
     "impact": "medio",
-    "affects": "Ciberseguridad (Palo Alto, CrowdStrike, Cloudflare)",
-    "u": "https://www.tikr.com/blog/palo-alto-soars-6-on-guidance-hike-and-4-5-billion-ai-deal-an-unprecedented-threat-environment"
+    "affects": "PANW, CRWD, NET",
+    "u": "https://es.investing.com/news/stock-market-news/las-acciones-de-ciberseguridad-suben-ante-alerta-sobre-cifrado-cuantico-93CH-3952370"
    },
    {
-    "t": "El S&P 500 cae por debajo de su media de 200 días (TradingKey)",
+    "t": "El BCE prepara una subida de 0,25 pp el 17-dic (Moncloa)",
     "impact": "medio",
-    "affects": "Índices de EE. UU.",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVVRXYmNYa0RweUVUMlhfRDJpLVhuTWYzOVdsYjhrU3VWWUhybTVtaU9TQlVxYXMzeWYtT1pYcl91LWpscUU4dHJaTmZZb2pmM2k3VmlvLTdXbmhuQ3F2QzQtVnYwZUw2VDJOZXVqU09BbnpDcFF2TnZXM1pfVWNsaE5icGVfa2ZubUZYSEFkbjVRb3FRbVlwUWU1QUZvaTNDZHhtMktuSDBjeG94ZEUwTjVybmFwQQ?oc=5"
-   },
-   {
-    "t": "Anthropic entrará en el Nasdaq-100 el 21-dic por la regla de entrada rápida (Yahoo Finanzas)",
-    "impact": "medio",
-    "affects": "Anthropic, fondos QQQ, megacaps de IA",
-    "u": "https://sg.finance.yahoo.com/news/anthropic-join-nasdaq-100under-fast-021801711.html"
+    "affects": "Bolsa europea, euro, bancos",
+    "u": "https://www.moncloa.com/2026/12/03/subida-tipos-bce-diciembre-euribor-3479928/"
    }
   ],
   "scenarios": [
    {
-    "name": "Subida de la Fed y rebote técnico",
+    "name": "Fed sube y rebota la tecnología",
     "prob": 35,
-    "effect": "Una subida ya descontada con tono prudente de Powell permite un rebote de tecnología y cripto sobrevendidas."
+    "effect": "Con la subida ya descontada, el alivio impulsa a los semiconductores tras caer un 33 % desde máximos."
    },
    {
-    "name": "Continuidad de la venta de IA",
+    "name": "Fed dura y más ventas de IA",
     "prob": 40,
-    "effect": "Un tono duro de la Fed y unas cifras de Broadcom que no convenzan alargan la caída de semiconductores y nube."
+    "effect": "Tono duro y dudas sobre OpenAI llevan al Nasdaq a nuevos mínimos y al bitcoin bajo 50.000 €."
    },
    {
-    "name": "Capitulación cripto",
+    "name": "Estabilización lateral",
     "prob": 25,
-    "effect": "Más salidas de ETF y ventas forzadas llevan a bitcoin y Strategy a nuevos mínimos."
+    "effect": "Mercados en rango hasta el BCE del 17-dic, con rotación hacia energía y salud."
    }
   ],
   "catalysts": [
    {
     "d": "2026-12-09",
-    "e": "Decisión de tipos de la Fed (2:00 pm ET) y rueda de prensa de Powell",
+    "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
     "imp": "alto"
    },
    {
-    "d": "2026-12-09",
-    "e": "Resultados de Broadcom y Adobe tras el cierre",
+    "d": "2026-12-17",
+    "e": "Decisión del BCE (se espera subida de 0,25 pp, depósito al 2,75 %)",
     "imp": "alto"
    },
    {
-    "d": "2026-12-10",
-    "e": "IPC de noviembre de EE. UU.",
-    "imp": "alto"
-   },
-   {
-    "d": "2026-12-10",
-    "e": "Resultados trimestrales de Costco",
-    "imp": "medio"
-   },
-   {
-    "d": "2026-12-21",
-    "e": "Anthropic entra en el Nasdaq-100",
+    "d": "2027-01-27",
+    "e": "Siguiente reunión de la Fed (Citi espera otra subida)",
     "imp": "medio"
    }
   ],
   "ipos": []
  },
  "crypto": {
-  "summary": "El régimen cripto sigue en RISK_OFF con 11,8/100: pesan la estructura bajista de bitcoin (5/100), la amplitud de altcoins (10/100, solo el 5 % de 19 sobre su media de 200 sesiones) y un drawdown del 54,7 %; dominancia y funding sin datos. Bitcoin (+7 %) y ether (+8 %) rebotan, pero Glassnode cifra en 2.100 M$ las pérdidas de los tenedores a largo plazo y la Ethereum Foundation pide retirar 490 M$ de Tornado Cash por la curva BN254 (riesgo cuántico). Es un rebote dentro de una tendencia bajista, sin señal de suelo."
+  "summary": "El régimen cripto marca 11,8/100 (RISK_OFF): bitcoin en tendencia bajista (precio bajo SMA50 y SMA200), 0 % de 19 altcoins sobre su media de 200 sesiones y drawdown del 50,6 %; el momentum «washout» (35) es lo único contrarian. Bitcoin cayó hasta ~52.000 $ por los temores cuánticos y hoy rebota un 10 %; los ETF de Ethereum suman 10 semanas de salidas y circula un aviso sobre la curva BN254."
  },
  "notes": {
   "NVDA": {
-   "verdict": "reducir",
-   "confidence": 60,
+   "verdict": "mantener",
+   "confidence": 40,
    "entry": "vigilar",
    "entryConfidence": 40,
-   "watchFor": "Que presente el 10-Q pendiente sin salvedades y recupere el cierre sobre 144,8 $ (retroceso del 38 % del salto).",
-   "title": "Nvidia: 10-Q retrasado y Senado, tendencia bajista",
-   "reason": "La fase es bajista (−33 % en 30 días, −44 % desde máximos) y las noticias de fondo son negativas: el 10-Q no llegó al plazo del viernes, Huang compareció ante el Senado y OpenAI está un 20 % bajo su objetivo de ingresos. El salto del 24-nov (+24,8 %, 4,8 σ) ya devolvió el 74 %; en 12 casos parecidos, 6 devolvieron al menos la mitad y la mediana de devolución a 20 sesiones fue del 52 %. Con PER 16 y ventas +93 % la valoración es barata, pero la fase y la gobernanza piden recortar una parte.",
-   "news": "El 4-dic cayó un 7,7 % tras la información de que no presentaría a tiempo su 10-Q y la comparecencia de Huang ante el Comité Bancario del Senado; el WSJ cifra los ingresos anualizados de OpenAI en unos 50.000 M$, casi un 20 % bajo su objetivo. El 5-dic el Congreso de EE. UU. y el fiscal Blanche indicaron que no hay evidencia de que Huang infringiera la ley, pero la compañía cita «debilidades materiales» en su control interno.",
-   "risk": "Una cuenta de resultados con salvedades o una investigación sobre Huang que obligue a revelar más información puede añadir caídas.",
-   "thesis": "Centros de datos con ventas +93 % y BPA +130 %, margen neto del 62,5 % y foso de software CUDA; cotiza a PER 16 frente a máximos de 243 $.",
-   "breaks": "Que el 10-Q no se presente antes de fin de diciembre o un cierre mensual bajo 124,5 $ (mínimo de 52 semanas).",
-   "valuation": "PER 16, precio/ventas 10, margen neto 62,5 %, ventas +93 %: muy por debajo de su múltiplo histórico, pero con beta 2,4 y cotizando −45 % bajo el máximo de 243 $.",
+   "watchFor": "Que presente el 10-Q sin sorpresas legales y cierre por encima de 144,8 $ (retroceso del 38 % del salto del 24-nov).",
+   "title": "NVIDIA: barata pero con la sombra del 10-Q",
+   "reason": "Fase de tendencia bajista (−33 % en 30 días, RSI 32,8) tras devolver el 74 % del salto del 24-nov; en ese valor hubo 12 episodios parecidos y solo 4 estaban peor a 10 sesiones (pRevert 0,41). Cae un 7,8 % el viernes por el posible retraso del 10-Q y hoy arrastra a Asia; con PER 14,8, ventas +93 % y margen 62,5 % la valoración es baja, pero sin el 10-Q no hay catalizador de entrada.",
+   "news": "Semafor informó de que Nvidia retrasaría el 10-Q y la acción cerró el viernes con −7,8 % (Investing.com); hoy las bolsas asiáticas caen por segundo día por Nvidia y la IA (Bloomberg Línea).",
+   "risk": "Si el 10-Q llega tarde o con nuevos detalles sobre investigaciones, la acción puede perder los 124,5 $ (mínimo de 52 semanas).",
+   "thesis": "Centros de datos con ventas +93 % y BPA +130 %, margen neto del 62,5 % y foso de software CUDA; cotiza a PER 14,8 frente a máximos de 243 $.",
+   "breaks": "Que el 10-Q no se presente o incluya hallazgos legales materiales, o un cierre mensual bajo 124,5 $.",
+   "valuation": "PER 14,8, precio/ventas 9,3 y beta 2,4; el PER es muy inferior al de AMD (97) y al de la media del sector de semiconductores, pero el descuento refleja riesgo de gobernanza.",
    "catalysts": [
     {
      "d": "2026-12-09",
-     "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
      "imp": "alto"
-    },
-    {
-     "d": "2026-12-09",
-     "e": "Resultados de Broadcom: termómetro del gasto en IA",
-     "imp": "medio"
     }
    ],
    "sources": [
     {
-     "t": "Por qué Nvidia vuelve a caer (Motley Fool)",
-     "u": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/"
+     "t": "Las acciones de Nvidia caen tras informes de retraso en la presentación trimestral (Investing.com)",
+     "u": "https://es.investing.com/news/stock-market-news/las-acciones-de-nvidia-caen-tras-informes-de-retraso-en-presentacion-trimestral-3954018"
     },
     {
-     "t": "Nvidia cae casi un 8 % por el retraso de su informe ante la SEC (IBTimes)",
-     "u": "https://www.ibtimes.com.au/nvidia-shares-fall-expected-sec-filing-delay-1879819"
+     "t": "Acciones asiáticas caen por segundo día ante la preocupación por Nvidia y la IA (Bloomberg Línea)",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTmFuYWxkZGpuZ19BdlFHaWN6TmxnMTVIcmZmQjJoTzFpV2FIS1EwdzlXT1ZFNzJIX2RMMUVvMHZwU3ZET2piQmpLc0RCZ3BEZHpxRng2WmY5UDFvd2otODVZWjVZMGZXaWgxcTZYNU9LeFJBV2dBQklHMUR4STFUb1ZDcDJGS2hPandPVTNOaDlyUGhidE40V1JuVEY2NTdmT0lUTTRyMTl3RFhSYzdMQzhsMWd0djBfUTlFY1dYQlJDRTVqazBxT1BYTjnSAeABQVVfeXFMTjNlSkxtZzBZdHZUV0NVMVdwWWdENFJHMkJ4ZFEtSEx1aE1oaEZpQ1d3d2RxZDJyQUxmMG9qZHJqVWNfbFdOQVlWTmJYZjZrRUZIbVlvbnlQSVhIbDFGYkIySkw2amN2dmZkR292RHROODNLMDNhbTdUX1RHYjVEajFvbzEybVM2TG1iQWJOa3FoX0JWeFJxUkVXOHR2LTRQeWhqYm1mdTJUeTRMb3NBREl6RGlCWjdVRDJoUFhRWF9icy01Nmgta2ctVDZEMXpuTUhUdzNYaGQ2bHBDeHFrZ3I?oc=5"
     },
     {
-     "t": "Nvidia bajo el escrutinio del Senado de EE. UU. (Naiz)",
-     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYmZldTBnb1liUVlNVm5mUHQ4Sl9HU0hwOUNxdndVTXFrV2JkNnZEYlAtc25QdTJVYkh3Q0llektzRnY3bHJtSGR5VE5DeUNreVJwcldoLWgtN1U0UG1CWWZPaUVZS0tBbGs5emU2V00yQ0UtWndoOXZxVlBtLW5JbGRyc00zd2w2M1JJXzVKbk0zd1VmZkRNN0RVWDFLZ05HRjZleHhxV05kMkZBLTQ0VmFrUjdXWjhGS09US1RNc1BrRG9qaktCU1BUNXYwcWYtUHdYYkh3NkVndjdZeDlIMTFB0gHiAUFVX3lxTFBiZmV1MGdvWWJRWU1WbmZQdDhKX0dTSHA5Q3F2d1VNcWtXYmQ2dkRiUC1zblB1MlViSHdDSWV6S3NGdjdscm1IZHlUTkN5Q2t5UnByV2gtaC03VTRQbUJZZk9pRVlLS0Fsazl6ZTZXTTJDRS1ad2g5dnFWUG0tbklsZHJzTTN3bDYzUklfNUpuTTN3VWZmRE03RFVYMUtnTkdGNmV4eHFXTmQyRkEtNDRWYWtSN1daOEZLT1RLVE1zUGtEb2pqS0JTUFQ1djBxZi1Qd1hiSHc2RWd2N1l4OUgxMUE?oc=5"
+     "t": "Pesimismo en las Bolsas por culpa de Nvidia (Cinco Días)",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRzR2R2JPWVZVWjRsWUd5V1RmUjRON19vZExaczVwUldVMGRpZ09RV1otTHVnRVUzX2RSRGFEc2hFOEJzbzlsOEdidGo1N1AzMW5idTNfQ3IyTWxENDdjQ0dHOF9FbTlOeEk0WElOVnlOaGxFRFFPUk9NcWpfTldiRFJPVm4tUHVJWmx6OElKak7SAaQBQVVfeXFMUDJkTkhpc3hLaUFzcEtxOXBUaExGM05vUXEwN00wN2d4SkpLMHFGRHdxb0UwUjU5TTJocEtha0N3eWg1LXBZcmxHMDZ1bmxKbG5iaXU3MnU1RzcwSVlnTHh6cHl0cnB0U1R5d3JCX2JsRU4zZGdadjN3bEViMHR3czlFbFIwWkRkRW02Q2dEbHlHWWhlREVybWJrRHBmdVAyWkRSaTM?oc=5"
     }
    ]
   },
   "MSFT": {
    "verdict": "mantener",
-   "confidence": 60,
+   "confidence": 55,
    "entry": "vigilar",
    "entryConfidence": 50,
-   "watchFor": "Un cierre diario por encima de 480 $ o ver estabilizarse el RSI (hoy 26) tras la Fed del 9-dic.",
-   "title": "Microsoft: cae por OpenAI, valoración atractiva",
-   "reason": "Corrección en tendencia alcista con RSI 26 y −19,7 % en 30 días, a mínimos de tres meses. El golpe viene del informe del WSJ de que OpenAI, gran cliente de Azure, queda cerca de un 20 % bajo su objetivo de ingresos. Con PER 23 y margen neto del 41 % la valoración es razonable, pero sin catalizador a la vista conviene esperar el rebote antes de reforzar.",
-   "news": "El 4-dic cayó más de un 3 % (hasta unos 452 $) por el informe de que OpenAI cierra noviembre con unos 50.000 M$ anualizados, bajo su objetivo; además cerró la oferta de salida voluntaria a 60.000 empleados en EE. UU.",
-   "risk": "Menor demanda de Azure y valor de su participación en OpenAI si el gasto en IA se frena.",
-   "thesis": "Azure e IA con ventas +17,9 % y margen neto del 41 %; PER 23 muy inferior al de otros valores de IA.",
-   "breaks": "Ventas creciendo menos del +14 % en los próximos resultados o cierre bajo 349 $ (mínimo de 52 semanas).",
-   "valuation": "PER 23,4, precio/ventas 9,7, ventas +17,9 % y BPA +36 %; cotiza un 20 % bajo su máximo de 559 $.",
+   "watchFor": "Que pase la Fed del 9-dic y el RSI salga de sobreventa (hoy 26) con cierres por encima de 466 $.",
+   "title": "Microsoft: sobrevendida por dudas de OpenAI",
+   "reason": "Corrección en tendencia alcista: −19,7 % en 30 días y RSI 26,3. Las caídas del 1-4 dic responden a la interrupción de Outlook de 24 h, a la caída del 27 % del flujo de caja libre y a las dudas sobre los ingresos de OpenAI. Con PER 23,4 y ventas +17,9 % está más barata que hace un mes, pero el catalizador de OpenAI sigue abierto.",
+   "news": "Invezz atribuye la caída del 4-dic a las dudas sobre los ingresos de OpenAI y a la rebaja de Aseity Research de «mantener» a «vender»; Michael Burry advierte del gasto en centros de datos.",
+   "risk": "Un recorte del gasto de OpenAI golpearía la cartera de pedidos de Azure y llevaría a la acción hacia 349 $ (mínimo de 52 semanas).",
+   "thesis": "Azure e IA con ventas +17,9 % y margen neto del 41 %; PER 23 inferior al de otros valores de IA.",
+   "breaks": "Ventas creciendo menos del +14 % en los próximos resultados o cierre bajo 349 $.",
+   "valuation": "PER 23,4, ventas +17,9 %, BPA +36 %, margen 41 %; cotiza un 20 % por debajo de su máximo de 559 $ y con PER inferior a NVDA-AMD en crecimiento comparable.",
    "catalysts": [
     {
      "d": "2026-12-09",
-     "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
      "imp": "alto"
-    },
-    {
-     "d": "2026-12-09",
-     "e": "Resultados de Broadcom: termómetro del gasto en IA",
-     "imp": "medio"
     }
    ],
    "sources": [
     {
-     "t": "Microsoft cae un 3 % por el informe de que OpenAI no alcanza sus objetivos (IBTimes)",
-     "u": "https://www.ibtimes.com.au/microsoft-shares-fall-openai-revenue-target-1879817"
+     "t": "Las acciones de Microsoft caen un 2 %: por qué (Invezz)",
+     "u": "https://invezz.com/news/2026/12/04/microsoft-stock-falls-2-heres-why/"
     },
     {
-     "t": "Microsoft cierra la oferta de salida voluntaria a 60.000 empleados (Infobae)",
-     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLTg0UDV5RjNLRXlHQlRUSV9NS3h1aE93VFh2SGdOTm1LeHFVWWdFNTBVWEF4QUJRaTRfSktndjU4d0V5d0lpZWVXU1NSMUgxNXYtMi11cU9rejZNdmhLcXAyZVU5Y2drdWRzbzg5bF83UFd1dXhGRjR6bFdXeUZwVXF0dWFySVAzSWd3UUhlZDV0X3dkblZhYUtqbGVkT1Jmc2trNW5vQnd6ZGZobWFESVJ0c2l6Y1g5NTNnakpuSzllRTN3cmNTUmV4SU4tUmvSAeoBQVVfeXFMTUswcTQzOEFQM2ZKVC1WUmhSeC1fUTlHVWswVHozUXpra0dwWXBvUnl5MUZUMm1qNnhrdjkzWWw3RXpWWWZNVGx6RjBuZ3NHamlOZ01jRjJ5WnV3VnN5U2JZaW5MMWo2dEFTdzNtay1pc3BfLTR1RUN5NWp2aTc2WjF0SWl2NWJMUEVmTXpKSXRNYXZrb0cyXzhuVDczdHpDUEQ5TjVDOGM4YTgzZ0JacldvQXNGWTVnZFcxcG4wS1NiTm00Z3Jydl9uLXg2dHhGcGFaTEFUNGl4ZkhTV1ZWaXFBUHZFczBHMUF3?oc=5"
-    },
-    {
-     "t": "Microsoft cae bajo los 480 $ a mínimos de tres meses (TradingKey)",
-     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3QtOUdORlRHUFFLQnZIV2padFBRUGp6M1B4VUxpWlZWWjNMbHBDQlV5ZU9JdmFZdkpLTEJfY2Naa3BxNGJVU2pPVHVjN0xIWHdzSTVQVUJGUE1jaTNaVDVnVTJaNWhzNGxxY2RXM2RrbWJ6Yno1TUcxQ05wanZiNmdYdXBMWXpkUV8yajlON0RfN1Z0d1pwMVFNV2dzZHZiUkRGV2h1cXNIVFVySW1rSkRDS2lxc1dDQnA3Zi1WdXB5V1Uy?oc=5"
+     "t": "¿Por qué cae hoy la acción de Microsoft? (Investing.com)",
+     "u": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-microsoft-93CH-3952516"
     }
    ]
   },
@@ -188,117 +152,95 @@
    "confidence": 55,
    "entry": "vigilar",
    "entryConfidence": 45,
-   "watchFor": "Que recupere los 468 $ (mitad del salto del 20-nov) o que se aclare el pedido de OpenAI tras el informe de ingresos.",
-   "title": "AMD: castigo tras caída del 23 % en dos sesiones",
-   "reason": "Corrección en tendencia alcista: el 20-nov cayó un 23,4 % en dos sesiones (3 σ) y solo ha devuelto el 28 %. En 5 casos parecidos, 3 estaban mejor a 10 sesiones (pRevert 0,57), así que la caída por sí sola no justifica vender. Pero el PER de 98 y la dependencia de OpenAI, ahora bajo presión por sus ingresos, no permiten reforzar.",
-   "news": "Arrastrada por el castigo a los valores ligados a OpenAI tras el informe del WSJ del 4-dic; el titular propio más relevante sigue siendo la caída del 20-nov.",
-   "risk": "Si OpenAI recorta compromisos, la guía de crecimiento ligada al plan MI quedaría en duda.",
-   "thesis": "Aceleradores de IA con ventas +41,9 % y BPA +127 %; apoyo del plan MI con OpenAI.",
-   "breaks": "Pérdida del pedido de OpenAI, ventas por debajo de +30 % o cierre bajo 406 $.",
-   "valuation": "PER 98 y precio/ventas 16,4 con ventas +41,9 %: exigente frente a Nvidia (PER 16); cotiza un 33 % bajo el máximo de 658,5 $.",
+   "watchFor": "Recuperar 468 $ (mitad del salto previo) o confirmación del calendario de entregas MI450 a OpenAI.",
+   "title": "AMD: cae un 8 % por los ingresos de OpenAI",
+   "reason": "Corrección en tendencia alcista (−32 % desde máximos). Cayó un 8 % el viernes porque el WSJ informó de que los ingresos anualizados de OpenAI se estancaron en 50.000 M$, un 20 % bajo su objetivo interno. En AMD las caídas de 3 sigmas suelen rebotar (3 de 5 casos, pRevert 0,57), así que no hay motivo para vender solo por el precio; pero con PER 97 la valoración es exigente.",
+   "news": "OpenAI se comprometió de forma vinculante al primer gigavatio (MI450) del acuerdo de 6 GW, que sigue vigente (24/7 Wall St.); el Nasdaq cayó un 2,4 % el viernes.",
+   "risk": "Si OpenAI retrasa pedidos, el PER de 97 deja poco colchón y el cierre bajo 406 $ rompería la tesis.",
+   "thesis": "Aceleradores de IA con ventas +41,9 % y BPA +127 %; apoyo del acuerdo de 6 GW con OpenAI.",
+   "breaks": "Pérdida o retraso del pedido de OpenAI, ventas creciendo por debajo del +30 % o cierre bajo 406 $.",
+   "valuation": "PER 97 y precio/ventas 16 con ventas +41,9 %; muy por encima de NVDA (PER 14,8) y MSFT (23), justificado solo si se cumple el crecimiento.",
    "catalysts": [
     {
      "d": "2026-12-09",
-     "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
      "imp": "alto"
-    },
-    {
-     "d": "2026-12-09",
-     "e": "Resultados de Broadcom: termómetro del gasto en IA",
-     "imp": "medio"
     }
    ],
    "sources": [
     {
-     "t": "Nvidia y el resto de valores de IA caen por las dudas sobre OpenAI (IBTimes)",
-     "u": "https://www.ibtimes.com.au/nvidia-shares-fall-expected-sec-filing-delay-1879819"
+     "t": "AMD se hunde un 9 % tras el informe sobre los ingresos de OpenAI (24/7 Wall St.)",
+     "u": "https://247wallst.com/investing/2026/12/04/amd-just-sank-9-on-a-report-that-openais-revenue-fell-short-heres-what-it-means-for-a-63-year-old-with-150000-in-amd/"
     },
     {
-     "t": "Microsoft y Oracle caen tras el informe de ingresos de OpenAI (TIKR)",
-     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPck0ta3JLUndPQjBGMWxjUkZTanJxSXB0UVg1c095SlZhYnhCSVNGdVE5TVVzODRUZkNnQllZWk5VcVBTdnA3S1RrV2E1WmhZMmhlNzZNZUxhNTNibzNGLWlVejZybWJaNDM1STEyNjBtcktYXzdOU29VTXF5SXU0SzJESElDM0t1SUtjeWh4ekZKd2R2STBBVDR0NGk4X2RXVkR4R2xYOTZnQXc0d2xXa2w2aEx0X1VaNmxnZkl1cFJWTVpFM1o0?oc=5"
+     "t": "AMD cae un 10,3 % mientras un faltante de OpenAI reaviva las dudas sobre la demanda de IA (DiarioBitcoin)",
+     "u": "https://diariobitcoin.com/tecnologia/amd-cae-103-mientras-un-faltante-de-openai-reaviva-las-dudas-sobre-la-demanda-de-ia"
     }
    ]
   },
   "BTC-EUR": {
    "verdict": "mantener",
-   "confidence": 45,
-   "entry": "vigilar",
-   "entryConfidence": 40,
-   "watchFor": "Que el score del régimen cripto suba de 40 (hoy 11,8) y bitcoin recupere los 47.214 € (retroceso del 38 % de la caída).",
-   "title": "Bitcoin: rebote del 9 % dentro de un pánico",
-   "reason": "Fase débil bajo su media de 200 sesiones y RSI 23 tras caer un 22,7 % en cinco sesiones (3,8 σ); hoy rebota un 9 % a 42.456 € sin haber devuelto nada del salto (givenBack 0). En 8 casos parecidos (n=8), 4 estaban peor a 10 sesiones y la mediana a 20 sesiones fue −3 %: no hay señal clara de suelo, con régimen RISK_OFF (11,8). Quien lo tiene no debería vender en pleno pánico sin que se rompa la tesis, pero tampoco reforzar.",
-   "news": "Bitcoin rebota un 10 % en un día (Investing.com) tras marcar mínimos de dos años por el miedo cuántico; los ETF acumulan hasta 35.000 M$ en pérdidas latentes y salidas de 715,6 M$ el 3-dic.",
-   "risk": "Ventas forzadas de tesorerías corporativas y más salidas de ETF.",
+   "confidence": 40,
+   "entry": "evitar",
+   "entryConfidence": 65,
+   "watchFor": "Que el régimen cripto suba por encima de 40 y el precio recupere los 47.500 € (retroceso del 38 % de la caída).",
+   "title": "Bitcoin: rebota un 10 % dentro de una caída del 22 %",
+   "reason": "Tendencia bajista (−46,5 % desde máximos, RSI 29) con un pánico de 3,7 sigmas en 5 sesiones por los temores de que la IA y la computación cuántica debiliten el cifrado. En 8 episodios similares, 4 estaban peor a 10 sesiones (pRevert 0,52) y el rebote de hoy (+9,6 %) solo recupera el 13 % de la caída. El régimen cripto (11,8, RISK_OFF) manda prudencia.",
+   "news": "Bitcoin cayó un 12 % hasta cerca de 52.000 $ el 3-4 dic, su mínimo en dos años, tras el aviso de la NSA sobre criptografía poscuántica (Euribor.com.es); hoy rebota un 10 % (Estrategias de Inversión).",
+   "risk": "Un cierre semanal bajo 38.000 € confirmaría la ruptura de la tesis y un posible capitulación.",
    "thesis": "Reserva de valor escasa con demanda institucional; exige resolver el riesgo cuántico con una actualización criptográfica.",
-   "breaks": "Cierre semanal bajo 38.000 € sin rebote o ventas forzadas confirmadas de tesorerías corporativas mayores.",
-   "valuation": "Sin PER: −51 % desde máximos, 5 % de 19 altcoins sobre su media de 200 sesiones y flujos de ETF negativos; el régimen (11,8/100) marca capitulación, no suelo confirmado.",
+   "breaks": "Cierre semanal bajo 38.000 € sin rebote o ventas forzadas confirmadas de tesorerías corporativas.",
+   "valuation": "Sin PER: 0 % de las 19 altcoins sobre su media de 200 sesiones, drawdown del 50,6 % y volatilidad en el tercio alto del año; los ETF de Ethereum acumulan 10 semanas de salidas.",
    "catalysts": [
     {
      "d": "2026-12-09",
-     "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
-     "imp": "alto"
-    },
-    {
-     "d": "2026-12-10",
-     "e": "IPC de noviembre de EE. UU.",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
      "imp": "alto"
     }
    ],
    "sources": [
     {
-     "t": "Bitcoin cae a mínimos de dos años tras el aviso cuántico de la NSA (Bitbo)",
-     "u": "https://bitbo.io/news/bitcoin-drops-nsa-quantum-warning/"
+     "t": "Los inversores en Bitcoin acusan fuertes pérdidas, aunque hoy rebota un 10 % (Estrategias de Inversión)",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUFQ1dTM4UDU3TWpmUVZTQlV1SnhDV1BfUWkzRHprS3ExNVFGNXBwbHY1OHdoSnBERU5zVjYybWx4UzN1Vm9GcVUybXlyY0NaajVOLWp5VEh4NVFKWV9vRHUzdVBGaDJPTF8xNUQ2Rkp2OW81MGY5YlNHM3ZYVU56VmJ1SThWSFRrblVsV0dCeHVRTXVMT1QwcEVZanZpVDVma3hIejE3RkhYV21UZnhlcEEtdDh1QTBGdUdwT2wyMTF0LVlfRmFlX9IBnwFBVV95cUxQMUdJQm9ZRGloSy1GV1lhby1sQTl3MmRvSzZ2VGZMSGlRLTF0NDZvOEhmbXozRUhZZlpicjdjak41S2xJc0xGaHBrcmZNSkhQSzRGbm9BbHRQUUxTOUkxWXd6WDBvcVpremE2YXJZWUFwTzVXVkF6QjJIMXVYTDJsRWlIMHFwdmh1bGtGNDNuODBTcmNyWWY1SzlzOHdOUjg?oc=5"
     },
     {
-     "t": "Por qué se ha hundido el precio de bitcoin (Libertad Digital)",
-     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ0hDNVhYU015d2xQNGUxZkh2WlN1eUJ6d3hsamFVWXVNbUdiRC1DT0lrUlBva3o0c1hRTHBjUkc4a21KdnhkTEtVei1maTE1dFZUSldJa3cxOGl0SVg0enhFdllBcmJGV2lvajdfS21lZTk1ZjhrWU5STGFfUHB4MUJNcXN0YzN3RWJfQmlWb3NzRGF4TXZ2d1pkYVdBVjBNWVZqTC1RVkh2SG8?oc=5"
+     "t": "El bitcoin cae un 12 % a 52.000 $ por el miedo a la IA cuántica (Euribor.com.es)",
+     "u": "https://www.euribor.com.es/2026/12/04/el-bitcoin-cae-un-12-a-52-000-por-el-miedo"
     },
     {
-     "t": "Bitcoin ronda los 44.000 dólares con pérdidas crecientes (Investing.com España)",
-     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWnp2dV9wMWpUVzlUeWlLVVRGeEFJUklIWkMxNzZ6NlBCWU9WMXBrdkg2Q2pmQXc3aHBfaXVKMFRreFZMNGN0M1F4QTdjaF9HSHV3aFZoc0hhM3BIYVJ6TlcxUFZPM2lDd0RBSEZOY0Z6SWpkSzRWeU9nUm9KV2NpMG9Wc1M0ZVVVdWRjRmlZWUxtS0dLdUR3OGxrQndvc0FnQnNCelBLcEVoSGE2VGVoQ0NIVFJzWXliX3VNTVI1RWtrWWxOMnZvT0dzTkIyajNPOHQzam9iTEZhM0ot?oc=5"
-    },
-    {
-     "t": "El Bitcoin gana un 10 % en un día de rally en el mercado (Investing.com España)",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaEVFX1I5a2h6ZF9kT0lyckZHUlZPWVlpTjRma1h6Vmk2MEhwbGdSRGNmdS0zVXVCWHVtd3J1U000NFNBQ0tVT3FiVUJRdDRJQ2JPeFNqSVhEckFQVXBOZmdvbVZEcFhfV0JtNEJhbU9aZ2VMak1HOG9ZNjlGTE5jZGtJb0p6RnFzbi03SGx4aWtqM0g0Szl6TGl5V2N5NjJ5bkptMy1EczJwaUl3S1otTGxB?oc=5"
+     "t": "Bitcoin el 7 de diciembre de 2026: el rebote no borra la presión bajista (DiarioBitcoin)",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnd2cl9uamdPel90VGs0SWNTU0lRdUR1MTBvMS16TjFoNzl1X2ZpTHRvdjlxRDUzb09mZWwxTmtBNU90VjctV3FtWHc1eXFCbHFQRU5weHVuTVFBZTVHdHNib0ZyY09ibWVyREVpOF9haXlZN0JQS09ZOVF1MFF5NUIwcDFLTzNpcHpfb0tFTWVzaElSOWpGWm9KVTBoNkcxM0hiRVR3dkx3NS1aVnBxMnBfa29CUQ?oc=5"
     }
    ]
   },
   "ETH-EUR": {
    "verdict": "reducir",
-   "confidence": 65,
+   "confidence": 60,
    "entry": "evitar",
-   "entryConfidence": 70,
-   "watchFor": "Volver sobre 1.327 € (retroceso del 38 %) con el régimen cripto por encima de 25.",
-   "title": "Ethereum: el rebote no cambia la tendencia",
-   "reason": "Tendencia bajista y RSI 28: cayó un 17,7 % en dos sesiones (5,1 σ) y hoy rebota un 10 %. En 7 casos parecidos solo 1 estaba mejor a 10 sesiones (pRevert 0,33) y la mediana a 10 sesiones fue −4,6 %: aquí las caídas tienden a seguir, así que el rebote es oportunidad de recorte, no de compra. Además por primera vez desde 2025 salen más ETH del staking de los que entran.",
-   "news": "Ether gana un 11 % en un día (Investing.com), pero DiarioBitcoin avisa de que el rebote del 6-dic no revierte la tendencia bajista; Ethereum aparca la pieza central de su actualización de 2027 por la seguridad cuántica.",
-   "risk": "Otra pierna a la baja hacia 1.226 € (mínimo reciente) si el bitcoin sigue cayendo.",
+   "entryConfidence": 75,
+   "watchFor": "Que los ETF de Ethereum corten las salidas y el precio recupere 1.358 € (mitad de la caída) con régimen cripto > 40.",
+   "title": "Ethereum: salidas récord de ETF y aviso BN254",
+   "reason": "Tendencia bajista (−52 % desde máximos) y pánico de 5,1 sigmas el 5-dic; en ETH solo 1 de 7 caídas así rebotó (pRevert 0,33), por lo que las caídas suelen continuar. Los ETF suman 10 semanas de salidas, récord, y hay un aviso sobre la curva BN254. Con régimen cripto 11,8, mejor recortar parte.",
+   "news": "Los ETF de Ethereum completan 10 semanas de salidas y superan la racha de Bitcoin (DiarioBitcoin); una advertencia sobre la curva BN254 abre dudas de seguridad (TradingView).",
+   "risk": "Un cierre mensual bajo 1.300 € abriría la caída hacia mínimos de 1.226 €.",
    "thesis": "Plataforma líder en contratos inteligentes y tokenización de activos reales.",
-   "breaks": "Cierre mensual bajo 1.300 € (ya roto) o pérdida de liderazgo en tokenización.",
-   "valuation": "Sin PER: −55 % desde máximos y flujos de staking netos negativos; el régimen cripto (11,8/100) exige prudencia.",
+   "breaks": "Cierre mensual bajo 1.300 € o confirmación de una vulnerabilidad explotable en BN254.",
+   "valuation": "Sin PER: flujos negativos en ETF durante 10 semanas seguidas y régimen cripto en 11,8; el precio ya cotiza a 1.377 €, un 52 % bajo su máximo.",
    "catalysts": [
     {
      "d": "2026-12-09",
-     "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
      "imp": "alto"
     }
    ],
    "sources": [
     {
-     "t": "Tether supera a Ethereum en capitalización tras caer un 19 % (DiarioBitcoin)",
-     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMUhUbnJlOURjeVBXeC1JVy1Wand4Q3RLbGhLNkVZWWNoa2U0TGV2VWFSelVLTm1WbUIzTjFTUUduV1lNRkVaM0swNnBWYmRodGgtRXd1RU1hRW1lUHR4RVJtZ0FRalR3TEcweF9neXBuWk1mWmZrWm9PS2RJRXFaRGpuZXZ5SVI4RW4wLWZBa3NsQXJtWjdLSldUaTFha0RxSURXLVFJdlJJMElJUHB4c0lTVUFndw?oc=5"
+     "t": "Los ETF de Ethereum completan 10 semanas de salidas (DiarioBitcoin)",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVzdmbkI2Rzl0RXd0ZDBxNW56WUFrYW5BYUlOMGthemE2TVVUNHh0WmZEaGFBM1VSLVZsSk1LWk5XOGFZcEc1cjl0NnJrV2ZqTkNoak4wRG9YQzBLZ3pYM3E5Z3YyVUl0WFd4aHEtb19ISjVXODFudVlDUEloNW1uUUJ6bTFEY1NyU0g5NU9ycldWQUVVbHlWVENJVHlhTzlXalF1MnE4ckpFbzFuQ2tYaHo4QVNjZEls?oc=5"
     },
     {
-     "t": "Ethereum registra más salidas que entradas de staking (DiarioBitcoin)",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOW1PUlVTQUVNN19KRVZ5Rms1Mk5jWW15T3FPdjA4QUNSTlhHN1p5MHZ1SUtWbDNSaC1wVnFjb19IeXRnUTBETVRyS1B2RXVEVHJVUV84ZnBUOTVVMVd2UzRIVFlxbG52c1pCX0lkWlNjczZCd0h2Q2RGS0txVFBBMW9LZDFlTUxxZVlEdlpVb1ZLMDZVS1l2ang3S3FJVVo2NHpINm1ETjdfUXp1MDRYbVExaE91dXphbFN0b0x5MUxVTHM?oc=5"
-    },
-    {
-     "t": "El Ethereum gana un 11 % en un día de negociación alcista (Investing.com España)",
-     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbVUyQ1N0dUxFWnI2eTVGVTV6a2dMT0t0b2VHS3BxS0x3dlFKbUtqYTFQZ0VQYzdobjVvSGZSN3RZeWtKMzZzc2g5RXgwZTZURllnTGQwdnQ5OE5uOVlmdlB6Sy1PUWZCTVRHcDVZOFZvOHJSbkNJZDBmWnpXSFhKTFlCNUNoaFRWN2pURDU2ZUlmNXk5elFJSl83WnlhREJ2SkZwdXFxNFRUQWx6RW5XWl9qNA?oc=5"
-    },
-    {
-     "t": "Ethereum: el rebote del 6 de diciembre no revierte la tendencia bajista (DiarioBitcoin)",
-     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTFF0UTVPd2NDNC00X1FaeTBOR1N1ZFM3QjhEeE1IVmJZWVJVQ2Zjd3pjaWVqTERaYzVOZUpBcnhoeHVKYXhrUWRqb1JFajJZYTRZeWpRRklGZzZzMjBVNWtiLUtFSmFYWU1aSTR3R1BBMTRfYTJFNmJZU3lnZWhXbW51TEhKSGc1QmZSTlVZekdDSGdDRmFXQXpJc2JMZmlvSmlUS1Q3NlpPdE5sbmJEQkN2amtIdkFacVhudXBXYw?oc=5"
+     "t": "Una falla de seguridad en Ethereum invita a retirar fondos (Cointribune)",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ05sR3dlQUJnUWFFdEZyemh2NG9VWWh6QzJEM3dXaFJIb3lDWjB1a2h3V2pJQ3NmeldMSFBCejRpVFhSWGxNNUxfMElIZ3NjNms2eVJ4eWFMd2tLQkVVQ1haeVJBTDl3TVUwRk1mZUY0am8yN05ZT1BHY1Z0UEpKV3VWOVA1dVM4dGNUQ2JWSG1tNlZhTEN1SlB3VFg5aHB1QW5mTEFZYmstQzJDUnFwdFFvTzdzMWo3TkRDTWl3?oc=5"
     }
    ]
   },
@@ -307,23 +249,29 @@
    "confidence": 60,
    "entry": "evitar",
    "entryConfidence": 75,
-   "watchFor": "Que bitcoin recupere 46.000 € y la acción cierre sobre 70 $ (cae un 55 % en 30 días).",
-   "title": "Strategy: mínimos desde 2024 con bitcoin en pánico",
-   "reason": "Tendencia bajista (−67 % desde máximos, RSI 25) y su valor depende solo de bitcoin, que acumula pérdidas latentes de unos 27.000 M$ para la compañía. Cotiza a 0,95 veces su valor contable, señal de descuento y de falta de confianza. Con bitcoin en régimen RISK_OFF, lo prudente es recortar en vez de promediar.",
-   "news": "La acción baja de 65 $ hasta mínimos desde 2024 mientras Strategy acumula pérdidas de unos 26.800 M$ en bitcoin (DiarioBitcoin) tras la caída por debajo de 45.000 $.",
-   "risk": "Presión de ventas forzadas o emisión de acciones con descuento si bitcoin sigue cayendo.",
-   "thesis": "Acumulación de bitcoin financiada con emisión de acciones; funciona solo si bitcoin se aprecia.",
-   "breaks": "Bitcoin cierra el mes bajo 45.000 € (ya cumplido) o descuento prolongado sobre valor contable (precio/valor contable 0,95).",
-   "valuation": "Precio/valor contable 0,95 y margen neto de −2.760 % por pérdidas de valoración en bitcoin; sin PER, su precio sigue al de bitcoin con beta 3,8.",
-   "catalysts": [],
+   "watchFor": "Que bitcoin recupere los 47.500 € y Strategy mantenga la reserva en USD sin vender bitcoin.",
+   "title": "Strategy: apalancada al bitcoin que se hunde",
+   "reason": "Tendencia bajista: −55 % en 30 días, −9 % hoy y RSI 25. Es un apalancamiento a bitcoin (848.517 BTC comprados a 64.020 M$ según su 8-K de octubre) con precio/ventas 55 y márgenes de −2.760 %. Con régimen cripto 11,8, el riesgo es mayor que el potencial.",
+   "news": "TIKR resume que Strategy dispone de unos 4.500 M$ para aguantar el susto cuántico del bitcoin; el 8-K del 26-oct fija 848.517 BTC en cartera.",
+   "risk": "Un bitcoin bajo su precio medio de compra (~75.000 $) obliga a pagar dividendos preferentes con efectivo.",
+   "thesis": "Tesorería corporativa de bitcoin con acceso a mercados de capital; exige que bitcoin y la prima sobre el valor contable se sostengan.",
+   "breaks": "Ventas de bitcoin de la tesorería o cierre bajo 63,5 $ (mínimo de 52 semanas).",
+   "valuation": "Precio/valor contable 0,95 (sin prima), precio/ventas 55 y beta 3,8; el descuento frente a su BTC ya refleja el miedo.",
+   "catalysts": [
+    {
+     "d": "2026-12-09",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
+     "imp": "alto"
+    }
+   ],
    "sources": [
     {
-     "t": "Strategy pierde 26.800 M$ por su bitcoin mientras MSTR cae a 64 $ (DiarioBitcoin)",
-     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNVptMFRHenRLWGxkWEJqc2dnVkJBX0loMkIzUUlreXpKd3J5VW1CdERWX2xOanltTkNReTRWaEVzM0NtQWpRUG5hWkRNT19oR3BGR1BLb0xuWHh1LTFGZ0R2NFNWcjU5N2FSOUdQOVY5MXUtRmI2cEhwSXNLOVFWeTdDc2VlZUEtX3NjRHIzamJUUDFNdU9fLVRCUWhXUmtsNE1Jc2JVVjhzN1k2SVUyd2xOTVI0MmRq?oc=5"
+     "t": "Strategy tiene 4.500 millones para aguantar el susto cuántico del bitcoin (TIKR)",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcEViZ1U5LVZod0g2R251aDA1aGZUTnZ5OU5ra3ZCaS14UkVfWnEyazl1bDJISUd0cTJRNXVfV0M1MmxBNGtHdzQ2bzljRllBNWcyZEk4d1BkZDFZaUR6ZGRMam1penNqWE9oZldvNkItYVJlUThtZF9YV2xjRWd1b3lSYXp0cV92S0VwcmdhMXM3QTFrUzN0X2ZmUnF2QWJxcmM3U3BULUNpZG5QUWpNZ0loWnY3Q1JrWnY5VUhJR3I?oc=5"
     },
     {
-     "t": "Acciones de Strategy alcanzan mínimo desde 2024 (FinanceFeeds)",
-     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUlBkSnppb0JoMTVUYzRyOU5jVndmVDduMW9xYS1CVTY0ZmtRYzl1TjI4OFZfUmNFblBPVGtNbDcxVkZENzJEN1Jkc3BpZE9YOWdrSkJrLVJDODNKRkVuclg0WHhNOVRJRzgxV0RKNkdFVW1lMHdVdk9CVVd0Wkd5Sg?oc=5"
+     "t": "Strategy Inc: formulario 8-K del 26-oct-2026 (SEC)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526431146/mstr-20261026.htm"
     }
    ]
   },
@@ -331,84 +279,92 @@
    "verdict": "reducir",
    "confidence": 65,
    "entry": "vigilar",
-   "entryConfidence": 35,
-   "watchFor": "Retroceso hacia 442–435 $ (38 % y mitad del salto del 3-dic) con la valoración más digerida.",
-   "title": "Palo Alto: subida del 34 % en distribución",
-   "reason": "Fase de distribución en máximos tras un salto del 15,2 % el 3-dic (3,3 σ) que aún no ha devuelto nada. En 6 casos parecidos, 2 devolvieron al menos la mitad y a 20 sesiones se devolvió de media el 33 %; el alza de 30 días es +34 % y el PER ronda 833. Los titulares atribuyen la subida a la alerta poscuántica de la NSA, no a un cambio demostrable de beneficios, así que conviene recoger parte.",
-   "news": "Sube con la ciberseguridad por el aviso poscuántico de la NSA (Cisco +13 % en una semana); un directivo vende acciones por más de 38 M$. En resultados de noviembre elevó su guía anual a 14.520–14.570 M$ y anunció la compra de Applied Compute por 4.500 M$ en acciones.",
-   "risk": "Dilución por compras en acciones (el número de acciones sube un 18 %) y vuelta de lo ganado si cede la alerta poscuántica.",
-   "thesis": "Plataformas de seguridad con ventas +30,3 % y demanda por criptografía poscuántica.",
-   "breaks": "Ventas creciendo menos del +25 % o un cierre bajo 404 $.",
-   "valuation": "PER 833 sobre BPA −61 %, precio/ventas 30 y margen neto 3,7 %; ventas +30 %: muy exigente frente a CrowdStrike (precio/ventas 51, ventas +24 %).",
-   "catalysts": [],
-   "sources": [
-    {
-     "t": "Palo Alto sube por la guía elevada y la compra de 4.500 M$ en IA (TIKR)",
-     "u": "https://www.tikr.com/blog/palo-alto-soars-6-on-guidance-hike-and-4-5-billion-ai-deal-an-unprecedented-threat-environment"
-    },
-    {
-     "t": "Un director de Palo Alto vende acciones por más de 38 M$ (Investing.com España)",
-     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVmttcHJJOUVIRjktOXcwbUdSelpWdTE1WFM0ejI4cFgyUDJzczV3NVc5c296NjRTX3ZmdUw2blNxMjJVYU9YSTdiYjhlczVvZkFpdGYzMU5tOVRLMERzeTJCUHRfYjJQMC1BUlpuX191ZGVoSzBtRFZ4LV9ydTJoT3lXNkpPazV4XzNNSXJkb1duTmVGcmk5UmRIQ3o4WUdIZGVfZ21JeHpNMmxRbXlWNzVfQ3RDY1JNbUlwSjZwcS03VGRaVDdIQ0YzYkYyTVlObXQwRkxnZjE0Mjg?oc=5"
-    },
-    {
-     "t": "Cisco sube un 13 % en una semana por el aviso poscuántico de la NSA (TIKR)",
-     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXZfc1d3NkgtSXpqVW9ldkNXeDRoQ0FVd2FkblRFN2FqRU9haXdQNmw4czBoRVRMYXpZVUhRTUtwN0J5YnY1VTdEWW1kbWNjbkhUMmVCZDRGd2xyVmpFWkxkTWF1NlI3NS05YzY1QUoxcmJOTnY5ekNTRVBfekpxNVcwaVF2SWJJUkY2MHhXT25lb2kzZ0hhYUE4Ym0xZEpOSFE4RThIcWRMNy1Ra3hjSzZMcFJPSkR4cDJVWmtTUEN5aE1qQ0RVU2R5Zw?oc=5"
-    }
-   ]
-  },
-  "CRWD": {
-   "verdict": "reducir",
-   "confidence": 55,
-   "entry": "vigilar",
-   "entryConfidence": 40,
-   "watchFor": "Retroceso hacia 259–255 $ (38 % y mitad del salto del 3-dic).",
-   "title": "CrowdStrike: salto del 13,5 % con valoración extrema",
-   "reason": "Tendencia alcista pero el 3-dic saltó un 13,5 % (3,1 σ) y solo ha devuelto el 26 %. En 11 casos parecidos, 6 devolvieron al menos la mitad y el giveBack medio a 20 sesiones fue del 52 %; la subida no viene de un cambio demostrable de beneficios (margen neto 1,1 %). Lo prudente es recoger una parte.",
-   "news": "Sube un 11 % en un mes, bastante menos que Palo Alto (+34 %); la ciberseguridad se anima por intrusiones con IA vinculadas a China en agencias de EE. UU. y la alerta poscuántica.",
-   "risk": "Devolución del salto si falla el crecimiento o la valoración se comprime.",
-   "thesis": "Plataforma Falcon con ventas +24,3 % y demanda de seguridad ante IA.",
-   "breaks": "Ventas creciendo menos del +20 % en el próximo trimestre o cierre bajo 239 $ (nivel previo al salto).",
-   "valuation": "Precio/ventas 50,7 con ventas +24,3 % y margen neto 1,1 % (PER sin sentido, 4.683): la más cara de su grupo.",
-   "catalysts": [],
-   "sources": [
-    {
-     "t": "CrowdStrike sube un 11 % en un mes y Palo Alto un 34 %: cuál comprar (TIKR)",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGV2WUVVaEI0eGdFcTljY0ZXWUpFSzVZdDNOVFR6Wm1Zd1V5V1JuOTljNWxlTHZFRlNKZ0syRVNSX1JtcWlOTHBYcGdkLXdFdm1OVWJETjNoWktLSVc3ZXdsRnp1c3pTc0cwTEEzMU9PckJHQmxONU11eVFpQmdBSXl3V2trM2JKdk5Bd25Ld2FNVzRIM3g4UzNRSGJTZmowVy0tT2FGcXNaNFJLQkE?oc=5"
-    },
-    {
-     "t": "Hackers vinculados a China, tras intrusiones con IA en agencias de EE. UU. (El Economista)",
-     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMFhrVGVPUG1uLUM0VGxpY0ZTUEpwYXJnYnd1Q1lNQlBOTTVRQVh2aXpWR0hEamFkOGVZbTcyNE04UE9ldkVEVFdBSXFtQy1ta29TSXhzYXZmdktLekxDZXZoeV9TSmVGeHlOaDdpV1YtaDRMcHYyYjJyQXFNamVaV3JIOURpdkx5WGVSTXZhaEFuRVlGMVBwWkNvYlh6VDVQTk9RRHR1bzZPVlh0TktqUzRIY2FvT0ZFc1I3Uy1fazhkVkNzRTYzcGFYbEpTSXZMQzdkSXRnNS1pUC1TVzVhZnBseWdPN0dnT3dv0gHwAUFVX3lxTFBjNmhTZlR0b1ZLV3hMWE9pbmU4aG5pMVhoWWF1VFNVTzZMRWcxUlplcXU3TnJpRkVWWE53bjFCaEdGM3RWOWdmUDl1SmxTUlB4cGs5cDg4ZUpFOG5xc0U5Y1pBVHJmcTZpX3drSWpQNXRDSDlXdEZVR254RElYSEN0bDQwV01wOVBSLWVHVTkxZlYwN2tvWF9UNk5ldmwzbk5TbzFpUXVNbW9JQnBTTnVfSTdRMTBXbVBkNUx5WlltZUY3aGwyTlVLOFFfR2toQVVSM3JadndoNG1jNC1sQm1RNDl5bEMtRXdfbmx6ZXVSZw?oc=5"
-    }
-   ]
-  },
-  "NET": {
-   "verdict": "mantener",
-   "confidence": 50,
-   "entry": "vigilar",
-   "entryConfidence": 40,
-   "watchFor": "Que recupere la SMA50 y los 300 $, o que el próximo trimestre confirme ventas por encima de +30 %.",
-   "title": "Cloudflare: −8 % sin tesis rota",
-   "reason": "Corrección en tendencia alcista (−22,8 % desde máximos) tras caer un 8,3 % en el día, en el que los titulares apuntan a la alerta de su consejero delegado sobre amenazas digitales y a la venta generalizada de tecnología. Con precio/ventas 50 y margen neto −8,8 % la valoración es muy exigente, aunque las ventas crecen un 35,7 %.",
-   "news": "Su CEO advirtió de que llevan «años viviendo en una casa con monstruos mortales debajo de cada cama»; bitcoin cayó tras esas alertas según iProUP.",
-   "risk": "Una valoración de 50 veces ventas es vulnerable a más ventas de tecnología.",
-   "thesis": "Red global y seguridad con ventas +35,7 % y demanda de protección ante IA.",
-   "breaks": "Confirmación de que Gemini migra a otro proveedor, o ventas creciendo menos del +30 % en el próximo trimestre.",
-   "valuation": "Precio/ventas 50, ventas +35,7 % y margen neto −8,8 %: pierde dinero y cotiza a múltiplos de máximos; un 28 % bajo los 389 $ de máximo.",
+   "entryConfidence": 55,
+   "watchFor": "Retroceso hacia 435–442 $ (mitad y 38 % del salto del 3-dic) con las noticias cuánticas ya digeridas.",
+   "title": "Palo Alto: +34 % en 30 días con PER de 842",
+   "reason": "Distribución (posible techo): sube un 15 % el 3-dic en máximos tras el aviso de la NSA, sin haber devuelto nada del salto. En 6 episodios parecidos, 2 devolvieron al menos la mitad en 20 sesiones (kHalf 2, giveBack20 0,33). Un aviso no cambia de forma demostrable los beneficios, y con PER 842 y BPA −61 % la valoración es muy exigente.",
+   "news": "La alerta de la NSA sobre criptografía poscuántica disparó a las ciberseguras con PANW cerca del +14 % (Investing.com); El País habla de máximos históricos del sector.",
+   "risk": "Recogida de beneficios con la Fed del 9-dic y un Nasdaq débil.",
+   "thesis": "Plataforma de seguridad con ventas +30 % y demanda por criptografía poscuántica.",
+   "breaks": "Ventas creciendo menos del +25 % en el próximo trimestre o cierre bajo 404,6 $ (nivel previo al salto).",
+   "valuation": "PER 842 y precio/ventas 31 con ventas +30,3 % y BPA −61 %; carísima frente a CRWD en crecimiento (+24 %) y a su media histórica.",
    "catalysts": [
     {
      "d": "2026-12-09",
-     "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
      "imp": "alto"
     }
    ],
    "sources": [
     {
-     "t": "El CEO de Cloudflare advierte de «monstruos mortales debajo de cada cama» (El Nacional.cat)",
-     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQXBkVXdTb1ZDLTVVQXRqNWlNeUE0OWdLOXdtZEM3djJsa0t2TjByWG1wNDZfTG1fWENpRkxMMVgxRUhUS1NVdGxTMVRLNHZQQmlNTTJrSEFxaXAxaVZkZGdteHVYY2xfQmtTemdBLXpqV3BKUWNWT1JPbzEzU29kRlhhc2lvSDBPcl95TTN4RTVyV2p6OXQ2U3pqaU5teTRnMlJUTFZFZWJ1SUs4YWY4NmxaZnY0bVZVeTRvcWRhcURxSjlGNkNKd3cxSGo0M3pzUUktRHJ4WE1oSEk?oc=5"
+     "t": "Las acciones de ciberseguridad suben ante alerta sobre cifrado cuántico (Investing.com)",
+     "u": "https://es.investing.com/news/stock-market-news/las-acciones-de-ciberseguridad-suben-ante-alerta-sobre-cifrado-cuantico-93CH-3952370"
     },
     {
-     "t": "Bitcoin cayó tras las alertas del CEO de Cloudflare (iProUP)",
-     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQl92NWFmazZFSExyRkJoRnRiX2NuZE1QYmZPZzNZNFNqNWRnMEZFRkZUWjJRODhSbTVOOUxDdlYyNkJibUd0V1BmZUd4UjdNS1V2MzVfLXVPVW1QdmlYeloyblBLMnJtaUJRUHpxV0xsZFd5OXlRM3Ywb1kza2UyZURmRmQyQ1NEdVV6WkJHZm9RNWhtbDB3ZVhON1IyT1JBS2hpSUZ4ZmR5Z9IBrwFBVV95cUxOODZlbkw1ekQtX1JiM0ZpX0lWcnM5b2lsdTF6aDNaTGxCWHNqcHVhZUZfQXVLMlBQUGZpZjVaVGVpZWsxMkZsWElZdkJSQjd6bDVlWkRremJ0RkZnNTFIVXlicEZ4YUE3UXUtd205QzBVN0VrQ1BRbkR1NWRjY2hvMXUwVUhRMENRWnRYdDYybXFvdnRPVTR6T2h1Z1NBZEktNHBIb2V0eWJTRlBKMFhz?oc=5"
+     "t": "La alerta cuántica lleva a la ciberseguridad a máximos históricos (El País)",
+     "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVnZiT0UxcFExQnVUWmIzNnE0MlpWRnItajlxZllyQURGTXl2XzFMbzZmRXhjLXIzMUprRUdTMFVaWE1oQnZOTEJxWE5LOUpZQWxnV1lYdEU4emFwNXRPRHdkVEh5X01mRXNqSGw3dFBicGZnZDhKUGR4R0pYbjcwSUd5X0d1MXlxMWROQVd2VlVvWWhSMWFHY0hTOXVCbDFKTWRiSDU1dms1N2xhbi1Wdm1uZVFJZ2ZkallkN1VPaDF4NFM2c3BQa3F2UHhqZUNlZjV2OVBtTVdyNmZuYnVqdDQwUmhSWEo2VlHSAYwCQVVfeXFMTURNQ2RzdU5EalFKRm1venFISTZqOEtoclBYbUs3UC1QTmdxcEdKbUkza3hQcTlaNmhMbGozcUdVNHZOek5hM3hvMUN0X29VZDNucC1VcGg2bGZqOXFMb0p6Zjd2T1ZUTGxzeVp5WmhzOHUtaExDdFZpdXp5d3pXbTA4cDcxNG9RY0pMSjJFTU5RSDY5LWNZdGRUM1NMZUpteTYwU0FTN0RqYzVUSmVTTnZpX0tUekpBbFpleE9pR2VuNVVFang3LVRtTW5wWERLT3NucVZ6MlJTXzhjM0xwaF9BTzN2N0k1WHhoNnJRZEpVdUt4ek0ybEtzVVNNdzFVaWs5anljbzBwZ0RNWQ?oc=5"
+    }
+   ]
+  },
+  "CRWD": {
+   "verdict": "reducir",
+   "confidence": 60,
+   "entry": "vigilar",
+   "entryConfidence": 55,
+   "watchFor": "Retroceso hacia 255–259 $ (mitad y 38 % del salto del 3-dic).",
+   "title": "CrowdStrike: +13,5 % por el aviso cuántico",
+   "reason": "Tendencia alcista pero con euforia: saltó un 13,5 % el 3-dic (3,1 sigmas) tras el aviso de la NSA y ha devuelto el 26 %. En 11 episodios parecidos 6 devolvieron al menos la mitad (giveBack20 0,52). Una alerta no mejora los beneficios de forma demostrable, y con precio/ventas 51 y margen 1,1 % conviene recoger parte.",
+   "news": "CrowdStrike subió cerca del 13 % tras el aviso del miércoles de la NSA sobre criptografía poscuántica (FinanceFeeds); El País cita máximos históricos del sector.",
+   "risk": "Si la Fed sube tipos con tono duro, los múltiplos de software caen.",
+   "thesis": "Plataforma Falcon con ventas +24,3 % y demanda de seguridad ante IA.",
+   "breaks": "Ventas creciendo menos del +20 % en el próximo trimestre o cierre bajo 239 $.",
+   "valuation": "Precio/ventas 51 y margen neto 1,1 % con ventas +24,3 %; más cara por crecimiento que PANW (31 con +30 %).",
+   "catalysts": [
+    {
+     "d": "2026-12-09",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
+     "imp": "alto"
+    }
+   ],
+   "sources": [
+    {
+     "t": "CrowdStrike sube un 13 % por el aviso de la NSA sobre cifrado (FinanceFeeds)",
+     "u": "https://financefeeds.com/crowdstrike-stock-surges-13-as-nsa-encryption-warning-lifts-cloudflare-palo-alto/"
+    },
+    {
+     "t": "La alerta cuántica lleva a la ciberseguridad a máximos históricos (El País)",
+     "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVnZiT0UxcFExQnVUWmIzNnE0MlpWRnItajlxZllyQURGTXl2XzFMbzZmRXhjLXIzMUprRUdTMFVaWE1oQnZOTEJxWE5LOUpZQWxnV1lYdEU4emFwNXRPRHdkVEh5X01mRXNqSGw3dFBicGZnZDhKUGR4R0pYbjcwSUd5X0d1MXlxMWROQVd2VlVvWWhSMWFHY0hTOXVCbDFKTWRiSDU1dms1N2xhbi1Wdm1uZVFJZ2ZkallkN1VPaDF4NFM2c3BQa3F2UHhqZUNlZjV2OVBtTVdyNmZuYnVqdDQwUmhSWEo2VlHSAYwCQVVfeXFMTURNQ2RzdU5EalFKRm1venFISTZqOEtoclBYbUs3UC1QTmdxcEdKbUkza3hQcTlaNmhMbGozcUdVNHZOek5hM3hvMUN0X29VZDNucC1VcGg2bGZqOXFMb0p6Zjd2T1ZUTGxzeVp5WmhzOHUtaExDdFZpdXp5d3pXbTA4cDcxNG9RY0pMSjJFTU5RSDY5LWNZdGRUM1NMZUpteTYwU0FTN0RqYzVUSmVTTnZpX0tUekpBbFpleE9pR2VuNVVFang3LVRtTW5wWERLT3NucVZ6MlJTXzhjM0xwaF9BTzN2N0k1WHhoNnJRZEpVdUt4ek0ybEtzVVNNdzFVaWs5anljbzBwZ0RNWQ?oc=5"
+    }
+   ]
+  },
+  "NET": {
+   "verdict": "mantener",
+   "confidence": 45,
+   "entry": "vigilar",
+   "entryConfidence": 50,
+   "watchFor": "Estabilización por encima de 270 $ tras la Fed y ventas +35 % confirmadas en resultados.",
+   "title": "Cloudflare: −8 % hoy sin noticia propia",
+   "reason": "Corrección en tendencia alcista (−23 % desde máximos, RSI 43): cae un 8,3 % hoy sin titular propio en los medios consultados, en un Nasdaq vendedor por dudas sobre IA. Ventas +35,7 % pero precio/ventas 50 y margen −8,8 %: valoración muy exigente.",
+   "news": "Cloudflare se benefició de la alerta cuántica junto a CrowdStrike y Palo Alto (Benzinga); hoy no hay titular específico sobre la caída del 8 %.",
+   "risk": "Múltiplos de 50 veces ventas sufren con tipos al alza.",
+   "thesis": "Red global con ventas +35,7 % y demanda de seguridad poscuántica.",
+   "breaks": "Ventas creciendo menos del +30 % o cierre bajo 158,8 $ (mínimo de 52 semanas).",
+   "valuation": "Precio/ventas 50 con ventas +35,7 % y margen −8,8 %; más cara que CRWD (51 con +24 %) por crecimiento comparable.",
+   "catalysts": [
+    {
+     "d": "2026-12-09",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
+     "imp": "alto"
+    }
+   ],
+   "sources": [
+    {
+     "t": "La alerta cuántica lleva a la ciberseguridad a máximos históricos (El País)",
+     "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVnZiT0UxcFExQnVUWmIzNnE0MlpWRnItajlxZllyQURGTXl2XzFMbzZmRXhjLXIzMUprRUdTMFVaWE1oQnZOTEJxWE5LOUpZQWxnV1lYdEU4emFwNXRPRHdkVEh5X01mRXNqSGw3dFBicGZnZDhKUGR4R0pYbjcwSUd5X0d1MXlxMWROQVd2VlVvWWhSMWFHY0hTOXVCbDFKTWRiSDU1dms1N2xhbi1Wdm1uZVFJZ2ZkallkN1VPaDF4NFM2c3BQa3F2UHhqZUNlZjV2OVBtTVdyNmZuYnVqdDQwUmhSWEo2VlHSAYwCQVVfeXFMTURNQ2RzdU5EalFKRm1venFISTZqOEtoclBYbUs3UC1QTmdxcEdKbUkza3hQcTlaNmhMbGozcUdVNHZOek5hM3hvMUN0X29VZDNucC1VcGg2bGZqOXFMb0p6Zjd2T1ZUTGxzeVp5WmhzOHUtaExDdFZpdXp5d3pXbTA4cDcxNG9RY0pMSjJFTU5RSDY5LWNZdGRUM1NMZUpteTYwU0FTN0RqYzVUSmVTTnZpX0tUekpBbFpleE9pR2VuNVVFang3LVRtTW5wWERLT3NucVZ6MlJTXzhjM0xwaF9BTzN2N0k1WHhoNnJRZEpVdUt4ek0ybEtzVVNNdzFVaWs5anljbzBwZ0RNWQ?oc=5"
+    },
+    {
+     "t": "Palo Alto, CrowdStrike y Cloudflare reciben un impulso inesperado de la IA (TradingView)",
+     "u": "https://www.tradingview.com/news/benzinga:2acdbb60d094b:0-palo-alto-crowdstrike-and-cloudflare-just-got-an-unexpected-ai-boost-which-stock-has-more-to-gain/"
     }
    ]
   },
@@ -416,28 +372,30 @@
    "verdict": "mantener",
    "confidence": 50,
    "entry": "vigilar",
-   "entryConfidence": 35,
-   "watchFor": "Aclaración de los términos de la posible fusión con SpaceX o cierre sobre 498,8 $ (máximo de 52 semanas).",
-   "title": "Tesla: fusión con SpaceX y PER de 521",
-   "reason": "Fase lateral con −3,3 % en el día, a un 16 % de su máximo. El mercado descuenta una posible fusión con SpaceX «antes de Navidad» según informes, sin confirmación de Tesla en su junta. Con PER 521, BPA −39 % y ventas +8 % la valoración depende de Optimus y la conducción autónoma, no de resultados.",
-   "news": "Musk perdió más de 36.000 M$ en un día por la caída de Tesla y SpaceX; el Roadster sufre otro retraso; la fusión podría llegar antes de Navidad según informes.",
-   "risk": "Fusión dilutiva o acciones pignoradas de Musk (207 millones) que presionen el precio.",
-   "thesis": "Vehículos, energía y robótica con una prima por Optimus y la conducción autónoma.",
-   "breaks": "Cierre bajo 381 $ (SMA200) o una fusión con SpaceX en condiciones dilutivas.",
-   "valuation": "PER 521, precio/ventas 16 y ventas +8 %: muy por encima de sus pares de automoción, sostenido por la opcionalidad robótica.",
-   "catalysts": [],
+   "entryConfidence": 45,
+   "watchFor": "Acuerdo firmado de fusión con SpaceX con tipo de canje, o cierre sobre 425 $.",
+   "title": "Tesla: fusión con SpaceX aún sin cerrar",
+   "reason": "Fase lateral (410,65 $, −16 % desde máximos). El WSJ informó el 30-nov de una fusión en acciones con SpaceX (3,5 billones $) y CLSA subió su objetivo a 520 $, pero aún no hay acuerdo ni canje. Con PER 504, ventas +8,3 % y BPA −39 %, la valoración depende de la operación.",
+   "news": "Denholm confirmó que ambas juntas evalúan la fusión; el WSJ espera acuerdo a fin de año o principios de 2027 (CNBC).",
+   "risk": "Un canje poco favorable o rechazo de accionistas hundiría la prima del 15 % descontada.",
+   "thesis": "Vehículos eléctricos, energía y opción sobre IA y robots con la fusión SpaceX como posible catalizador.",
+   "breaks": "Ruptura de las conversaciones de fusión o ventas creciendo por debajo del +5 %.",
+   "valuation": "PER 504, precio/ventas 15,7, ventas +8,3 % y BPA −39 %; extremadamente alta frente a General Motors y Toyota.",
+   "catalysts": [
+    {
+     "d": "2026-12-09",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
+     "imp": "alto"
+    }
+   ],
    "sources": [
     {
-     "t": "Tesla no habló de SpaceX en su junta; una fusión podría llegar por Navidad (TIKR)",
-     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSEpCWjk4NjNYY2RuZVhhRXNBeGRPUndJb1MxcE5HVml6VnpCZS1PRy02QmtUYjd1aEcwXzlWMTBiWXpwUmVmcDFQRzN1U091b3RocWgzcjR0VzRwRHFiYWREU1RCcF9GZGJCa1l1V2FsTnF6NDNMc3FJVXNacGlZQXdrMmRpVVJjU2ZEU1M2UTRlM1JQTDloUFhxTTgtZDlsVGVOdmRwczlfVHVMeU5pMkNXNGhhNlYtclZGMVNjWXk3Zw?oc=5"
+     "t": "Una posible fusión con SpaceX hace de Tesla una compra, según CLSA (CNBC)",
+     "u": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html"
     },
     {
-     "t": "Elon Musk perdió más de 36.000 M$ en un día (Infobae)",
-     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcUw4dkhsYUp6dVA5dzlmZzJtTVJYbmxVY0toTENmV1RkMkdDNlcxME5ic0VBZlNIRkVWdldYemJBTGhCWFl4ZFJYUjB2YTYtcVczckR2V0NRUnNSOUh0ejA3UWFab1JSUGdIMm5ubkVGc05SZkhKSzBvRmtnWU96blk5c3pmcU13ZHBvSEc1MDB5aUtfT210LVBDTzdpTVB5WDBNZG94TjlmTnA5ZVVYU280ZTlvMFJwdUxZSHJNTlpqY3pJZW5WNDVGbF80Y1lTVHROcNIB7wFBVV95cUxQM3lWeFpnQXBWMEJFY0N6RnZSVXQwcF9lTWVfaHZzeEp3SXl2TFFKTW01TmMtUFNmengyVF9RcDNmYWNtRWUyazd1a3EwUWtUclRtdWZxd29Rd3hYY2dfcXdvMmtIOF8tMzdnbnRFR196UTBpZ3JjbF9LUG9CcmlNb2FpTGtJZ1Z6bjVfTEpjX3ZPaUFuZFFEbE9teHI5OWpvQ2Y5Nk9rR2RQbWI2bGNSaWRrWE1wNlNQM0ZNTXhTSG9IZXhzLTJfcW9FLXBOWklDa0c2Q3RYWEZVMG1DdmhSZW5Rc284emVHSDBwcW5jTQ?oc=5"
-    },
-    {
-     "t": "El debut del Tesla Roadster sufre otro retraso (Motor1)",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WOU43eUY0cWd6aWNhSm0zZ0NkaWE5cTdfSHZjeUk2OE1jY3NReS1PdVBqMGVSU0dYczVrbm4tYVZLM29MaDV0OVBSTXNVc3BRUGJ0aVEzbTFkNXdRYTFtOUJvQm00NVBnTTVORTlDMnJvOVh3eWh2X2VR?oc=5"
+     "t": "Tesla cierra en máximos de cinco meses por la fusión con SpaceX (Yahoo Finanzas)",
+     "u": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html"
     }
    ]
   },
@@ -446,118 +404,60 @@
    "confidence": 60,
    "entry": "vigilar",
    "entryConfidence": 55,
-   "watchFor": "Retroceso hacia 177–174 $ (mitad y 38 % del salto previo) con ventas aún por encima de +30 %.",
-   "title": "Arista: tendencia alcista pese a OpenAI",
-   "reason": "Tendencia alcista (+8,4 % en 30 días), técnica 77/100. El 20-nov cayó un 13,5 % en una sesión pero lo recuperó por completo (giveBack 1,15; 7 de 8 casos devolvieron la mitad). Con ventas +40,7 % y margen neto del 40 % la calidad es alta, pero el PER 53 y la sensibilidad al gasto de OpenAI piden esperar un retroceso.",
-   "news": "Simply Wall St analiza cómo la menor aportación de OpenAI a sus ingresos afecta a los accionistas; la acción cede un 2,5 % en el día con el sector de IA.",
-   "risk": "Concentración en clientes de IA (OpenAI, Meta) si recortan inversión.",
-   "thesis": "Redes para centros de datos de IA con ventas +40,7 %, BPA +41,7 % y margen neto del 40 %.",
-   "breaks": "Ventas creciendo menos del +30 % o pérdida de la SMA200 (171 $).",
-   "valuation": "PER 53 y precio/ventas 21 con ventas +40,7 % y BPA +41,7 %; premium justificado por el crecimiento, a un 11 % de su máximo de 217 $.",
+   "watchFor": "Retroceso hacia 176,8 $ (nivel previo al salto) o resultados con guía por encima de 13.300 M$.",
+   "title": "Arista: crece un 41 %, pero con ventas de insiders",
+   "reason": "Tendencia alcista (score 77): tras el pánico del 20-nov (−13,5 %) recuperó todo; en 8 episodios, 7 devolvieron más de la mitad. Elevó su guía de 2026 a 13.300 M$ (+48 %) y vende a PER 52 con margen 40 %. La CFO y la CEO vendieron acciones en plan 10b5-1.",
+   "news": "Arista subió un 9,6 % tras ingresos de 3.660 M$ y elevar su guía a 13.300 M$ (Investing.com); la CFO vendió 612 acciones a 187,50 $ el 1-dic.",
+   "risk": "Dependencia del gasto en IA de Meta y Microsoft.",
+   "thesis": "Redes para centros de datos con ventas +40,7 % y margen 40 %.",
+   "breaks": "Ventas creciendo menos del +30 % o cierre bajo 163,99 $.",
+   "valuation": "PER 52 y precio/ventas 20,8 con ventas +40,7 % y BPA +41,7 %; más cara que AMD en PER por crecimiento similar.",
    "catalysts": [
     {
      "d": "2026-12-09",
-     "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
      "imp": "alto"
-    },
-    {
-     "d": "2026-12-09",
-     "e": "Resultados de Broadcom: termómetro del gasto en IA",
-     "imp": "medio"
     }
    ],
    "sources": [
     {
-     "t": "Qué significa para los accionistas el freno de los ingresos de OpenAI en Arista (Simply Wall St)",
-     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMmg1WHgwb2tRQ2xqMXhMemtvU0hFTlJXcTdEbFoyNlh3WEdfSUpvLWVMWU9sbDlXaGZrdjF5SW1aeXVvMFYyck5nZ1hpSVhhNVloMG5CX3QwcTd3QWJ3c1FkX0lienVXTlNJZ2FROVBfNDlfTHY1ZzlfWXFiWm5pUmlUVDNMdlQwc0FsVVFzNUhCQUlVOEo4RjNpOF9sd3lidlJacWhReGd5S21MNHdDM2RaUHBTZkw2VUl4aERnWExOMzdxSHhxbzVpWQ?oc=5"
+     "t": "El CFO de Arista Networks vende acciones por 114.750 dólares (Investing.com)",
+     "u": "https://es.investing.com/news/insider-trading-news/el-cfo-de-arista-networks-vende-acciones-por-114750-dolares-93CH-3953029"
+    },
+    {
+     "t": "¿Por qué se disparan hoy las acciones de Arista Networks? (Investing.com)",
+     "u": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-arista-networks-se-disparan-hoy-93CH-3908471"
     }
    ]
   },
   "TXN": {
    "verdict": "mantener",
-   "confidence": 55,
+   "confidence": 60,
    "entry": "vigilar",
-   "entryConfidence": 50,
-   "watchFor": "Que aguante sobre 271 $ (38 % del movimiento) y recupere los 291 $ previos a la caída.",
-   "title": "Texas Instruments: castigo en una buena tendencia",
-   "reason": "Corrección en tendencia alcista (técnica 82/100): el 24-nov cayó un 11,3 % en una sesión (4,3 σ) y ya devolvió el 66 %. En 3 casos parecidos solo 1 estaba mejor a 10 sesiones (pRevert 0,48), señal inconcluyente. Con margen neto del 34 %, ventas +20 % y dividendo del 3,4 % la calidad es alta, pero hoy cede un 4,2 % y el PER es 38.",
-   "news": "Cae un 4,2 % en el día con el sector de chips tras el informe de OpenAI; sin titular propio en las últimas 48 horas.",
-   "risk": "Ciclo de semiconductores analógicos y exposición a industria y automoción.",
-   "thesis": "Analógicos con margen neto del 34 %, ventas +20,3 % y dividendo del 3,4 %.",
-   "breaks": "Ventas creciendo menos del +10 % o cierre bajo 258 $ (mínimo de la caída).",
-   "valuation": "PER 37,9 y precio/ventas 13 con ventas +20 %: alto para un analógico, justificado solo si el ciclo sigue al alza.",
+   "entryConfidence": 55,
+   "watchFor": "Cierres estables por encima de 270,95 $ (38 % de la caída previa) con PER bajando de 36.",
+   "title": "Texas Instruments: −4 % hoy pese a resultados",
+   "reason": "Corrección en tendencia alcista (−10 % en 30 días). En el tercer trimestre las ventas subieron un 28 % hasta 6.100 M$ con centros de datos casi duplicados (+95 %) y guía de BPA 2,45–2,79 $ frente a 2,27 $ de consenso. En 3 caídas parecidas, 1 estaba peor a 10 sesiones; la muestra es pequeña.",
+   "news": "Los ingresos subieron un 28 % y los centros de datos casi duplican sus ventas (Futurum); la bolsa cae hoy un 4,2 % en la venta tecnológica.",
+   "risk": "Capex de 2.000-3.000 M$ presiona el flujo de caja.",
+   "thesis": "Analógicos con ventas +20 % y centros de datos casi duplicados, dividendo del 3,4 %.",
+   "breaks": "Guía de ingresos de enero por debajo de 5.800 M$ o cierre bajo 258 $.",
+   "valuation": "PER 36 y margen 34 % con ventas +20 %; frente a IBM (PER 23) cotiza con prima, pero crece el triple.",
    "catalysts": [
     {
      "d": "2026-12-09",
-     "e": "Decisión de tipos de la Fed (reunión del 8-9 de diciembre)",
-     "imp": "alto"
-    },
-    {
-     "d": "2026-12-09",
-     "e": "Resultados de Broadcom: termómetro del gasto en IA",
-     "imp": "medio"
-    }
-   ],
-   "sources": [
-    {
-     "t": "Oracle, Broadcom y Microsoft caen tras el informe de ingresos de OpenAI (TIKR)",
-     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPck0ta3JLUndPQjBGMWxjUkZTanJxSXB0UVg1c095SlZhYnhCSVNGdVE5TVVzODRUZkNnQllZWk5VcVBTdnA3S1RrV2E1WmhZMmhlNzZNZUxhNTNibzNGLWlVejZybWJaNDM1STEyNjBtcktYXzdOU29VTXF5SXU0SzJESElDM0t1SUtjeWh4ekZKd2R2STBBVDR0NGk4X2RXVkR4R2xYOTZnQXc0d2xXa2w2aEx0X1VaNmxnZkl1cFJWTVpFM1o0?oc=5"
-    }
-   ]
-  },
-  "KLAR": {
-   "verdict": "reducir",
-   "confidence": 55,
-   "entry": "evitar",
-   "entryConfidence": 60,
-   "watchFor": "Cierre sobre 14,5 $ (nivel previo a la caída) con ventas por encima de +40 %.",
-   "title": "Klarna: rebote débil sin beneficios",
-   "reason": "Rebote en tendencia bajista (−56,6 % desde máximos) tras la caída del 20-nov (−16,9 %, 5,1 σ) ya casi recuperada (82,8 %). En 2 casos parecidos ninguno estaba mejor a 10 sesiones (pRevert 0,41): aquí las caídas tienden a continuar, así que no se debe tranquilizar. Las ventas suben un 70,8 % pero el margen neto es −2,9 % y cae un 3,9 % hoy.",
-   "news": "Nintendo suma planes de pago con Klarna en EE. UU. y Canadá para la Switch 2 (games.gg): dato positivo pero menor.",
-   "risk": "Pérdida de impagos si el consumo se enfría y cierre bajo el mínimo de 52 semanas (11,97 $).",
-   "thesis": "«Compre ahora, pague después» con ventas +70,8 % y acuerdos con grandes comercios como Nintendo.",
-   "breaks": "Cierre bajo 11,97 $ o ventas creciendo por debajo del +40 % en el próximo trimestre.",
-   "valuation": "Precio/ventas 1,3 y precio/valor contable 8,1 con margen neto −2,9 %; barata frente a ventas, cara frente a patrimonio.",
-   "catalysts": [],
-   "sources": [
-    {
-     "t": "Nintendo suma planes de pago con Klarna para la Switch 2 (games.gg)",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaWZqMWo4ZExFampmb1d5aFZHOGtUelgzeFRSYXVfTjVxWXhraXNaSllLNFVEYndBLTJHdXVQd0htQkdRa2JtSElhbm9LTm83QUlSVFJKUUVMR09sNk1fSVBueVRRTElMQy1IWllyY2FIdGp1SFFYSXQ3TkxPNXN4VVRXai1BeG1Nd0Z4SGEtdnQ1NEdDaDVYQ2dVVmtUdw?oc=5"
-    }
-   ]
-  },
-  "ANT": {
-   "verdict": "mantener",
-   "confidence": 45,
-   "entry": "vigilar",
-   "entryConfidence": 40,
-   "watchFor": "Un retroceso desde los 125 $ antes del 21-dic o más historia de cotización; entrar justo antes de la inclusión suele pagarse caro si luego se vende la noticia.",
-   "title": "Anthropic: cotiza con poca historia",
-   "reason": "Sin historia suficiente para fase ni RSI: hoy +4,1 % hasta 125 $, cerca del máximo de 123,2 $ de 52 semanas, con precio/ventas de 47,7. La entrada en el Nasdaq-100 el 21-dic (compras pasivas de ~6.000 M$) da apoyo técnico a corto plazo, pero la valoración descuenta un crecimiento enorme y el mercado de IA está en venta.",
-   "news": "Nasdaq confirmó el 3-dic que Anthropic entra en el Nasdaq-100 el 21-dic con un peso estimado del 0,8 % y compras pasivas de unos 6.000 M$; la acción sube un 4,1 % hoy. Los minoristas vendieron 1.400 M$ en acciones, récord desde 2017.",
-   "risk": "Muy poca historia de precios y una valoración de 46 veces ventas.",
-   "thesis": "Ingresos anualizados superiores a OpenAI según informes de abril (30.000 M$) y demanda empresarial de Claude.",
-   "breaks": "Desaceleración del crecimiento de ingresos o salida de grandes clientes empresariales.",
-   "valuation": "Precio/ventas 45,9 y margen neto −343 %; el precio descuenta crecimiento muy superior al actual sin PER de referencia.",
-   "catalysts": [
-    {
-     "d": "2026-12-21",
-     "e": "Entrada en el Nasdaq-100 (regla de entrada rápida)",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
      "imp": "alto"
     }
    ],
    "sources": [
     {
-     "t": "Anthropic entrará en el Nasdaq-100 por la regla de entrada rápida (Yahoo Finanzas)",
-     "u": "https://sg.finance.yahoo.com/news/anthropic-join-nasdaq-100under-fast-021801711.html"
+     "t": "Texas Instruments supera previsiones con ventas de centros de datos casi duplicadas (Futurum)",
+     "u": "https://futurumgroup.com/insights/texas-instruments-q3-fy-2026-earnings-beat-as-data-center-sales-nearly-double/"
     },
     {
-     "t": "Anthropic y la volatilidad de la IA en bolsa (La Vanguardia)",
-     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPamhWaVl1YWVGMnpNM1dwNGlPR29zZjRLd24xM1QxYUF5QWJOMlVmMnR3b0FEUUhjcVlxVXFLaDR0LW1OeTVrOVY3dldUYWJONGptVDZzeVk2aXhXcGp2T2tjWjhDR1IzWU45a0JKQkN3a3VFYXBzbmxGTzk0VUdiNGhJUmp0c0VCQ1RYRWRuclFMdmPSAZgBQVVfeXFMT2tUNFBtLTA5Ynp5SWFPVTFUdXE1MXJVR0taMEstUi1jMGl6bGF1S1FmTTA3amFIZWFKQnlWN2N0cEpPZEQ1Q1gxMEQtcVBZRzBNUmlUWTJybGFHcnRyZlZjTmV6OGtrN2l1bVNtUDBVVVNNMzNJTFJFVGphdEhUc1hFTV9IbzNMb1dGd3AySmVtZG4tOEdkOUE?oc=5"
-    },
-    {
-     "t": "OpenAI y Anthropic detectan vulnerabilidades en criptografía de internet (Infobae)",
-     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1FsYXhyRHMtTHdhaGhpYzlWRjVEVUZJOEhJNENOMUxHeXdqOVh6RlJfTTlpb0U5dVdDaTVEWERrb0xrTlg5QmQwd2F3WHpmd2N0WFIyTTRmcTRQbjcwcTNoNllLeWdhU2d3d0FsNldKTnZKa3ZNUjR4bG9XRDdJVXc3SjdIVTQ0Rm1RQThTQWFiUGowN3FIb1d0SFRGQ2xBN0RzYU1MVmR4bWpOTVgzek5sQlk2VlJYRFhXVFRIYjNpQdIB3AFBVV95cUxNdmhfMXVTZVFVZDF4ZllDSWlXSHYzVGstS1dnYW9TN2xPMnc2NkU0TEVfbkJKWFlsTV9WWi1ZRVhnREltWkZhYnZoeW9iWFdrQzdtT0FfRTQ3TVhGckd5Y1QxN1hqbUNiWW1aVFZaWGdiN1JkRTBnc1F0U0cwY1BoY2ZOYkZYcHpkX0RuZnkwZzBaWGpFUXVuVlVoTWVmZERyeExTWTdET0JKMW9DdGgzQnZNR3luSEVYNG1BM2dRSlQ1aUFSTWlWRlFaeFF3VG5nSDl4SUdNUml5blNH?oc=5"
+     "t": "Texas Instruments eleva un 28 % sus ingresos (DiarioBitcoin)",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLVg2ZlBPN2poT08wa0JmZC00clhPbVN0Mkg4YmNfWkpaV2xjVjBDZllrcjlEcGhnNVh1d0pRWFZMMDJzRmFuamVmWlpRRENBNzg5dEVNenRIaTlRQ3RhQTBWakhtdkVwc0x6UF9BVTFKVFItei1YRHhMRVpReE9rc2I0cGhncHRWbEpZb0FzZDJERGZuWDg2T3MzcklrRklQYWRHeEJPekFRVkdRenJ6akZtN05PRnFZZDNOSWFKeVJLeExfTWJIdg?oc=5"
     }
    ]
   },
@@ -566,36 +466,99 @@
    "confidence": 65,
    "entry": "vigilar",
    "entryConfidence": 50,
-   "watchFor": "Un retroceso hacia la SMA50 o resultados que confirmen ventas por encima de +30 %.",
-   "title": "Eli Lilly: tendencia alcista cerca de máximos",
-   "reason": "Tendencia alcista (técnica 80/100), +2,4 % hoy y a solo un 1,4 % de su máximo de 1.475 $. Ventas +45,5 %, margen neto del 32 % y beta 0,3 sostienen la tesis, pero con PER 47 está cara para entrar sin retroceso. No hay titular propio en las últimas 48 horas que cambie el panorama.",
-   "news": "JPMorgan la sitúa entre sus acciones preferidas rumbo a 2027 (BitFinanzas); sin noticias propias recientes.",
-   "risk": "Presión de precios en fármacos de obesidad y múltiplo exigente.",
-   "thesis": "Ventas +45 % con los fármacos de obesidad y margen neto del 32 %; beta de 0,3.",
-   "breaks": "Ventas creciendo menos del +30 % o un cierre bajo 1.200 $.",
-   "valuation": "PER 47,5, precio/ventas 15 y BPA +50,7 %; prima sobre el sector farmacéutico justificada solo por el crecimiento.",
-   "catalysts": [],
+   "watchFor": "Retroceso de un 5 % desde 1.424 $ o datos detallados de retatrutide en una reunión médica.",
+   "title": "Lilly: +45 % en ventas y cerca de máximos",
+   "reason": "Tendencia alcista (score 80), a solo un 1,4 % del máximo de 1.475 $. Sube un 3,2 % el 4-dic por la demanda de tirzepatida y la fabricación ampliada. PER 48,6 con ventas +45,5 % y margen 31,9 %: justificado pero sin margen de error.",
+   "news": "Optimismo por orforglipron (Foundayo) y retatrutide, que perdió más del 28 % de peso en TRIUMPH-1 (TradingKey, Stocktwits).",
+   "risk": "Efectos adversos de retatrutide (disestesia en el 13 %) y presión de precios.",
+   "thesis": "Líder en obesidad con tirzepatida, orforglipron y retatrutide.",
+   "breaks": "Ventas creciendo menos del +30 % o rechazo regulatorio de orforglipron.",
+   "valuation": "PER 48,6 y precio/ventas 15,5 con ventas +45,5 %; PER mayor que AZN (26) y SNY (17) pero con triple crecimiento.",
+   "catalysts": [
+    {
+     "d": "2026-12-09",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
+     "imp": "alto"
+    }
+   ],
    "sources": [
     {
-     "t": "Las acciones que prefiere JPMorgan rumbo a 2027 (BitFinanzas)",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2NoWXMwSUJQTFd3MEM1blF4NGItQ3NtTXJ6aGN5bFFiejhBQS01Nllob3NscEdycGZwSFVKY1UxdzBCcGFiOVkwOW0zZTFkR045SExFZXJlblM3UHVNWmtZUVN2aHRzQlB1YnFQSnB0T21MUkJ0ZTlWaU1TSURMNW91ZnhWTTdDbHM1UjE4Z0FzR25uejZWTE05Sk8yQVhSRWp2T2dEc0otVnlx?oc=5"
+     "t": "Eli Lilly sube un 3,19 % el 4 de diciembre (TradingKey)",
+     "u": "https://www.tradingkey.com/news/market-movers/262335556-market-movers-lly-20261204"
+    },
+    {
+     "t": "Eli Lilly sube con los datos de retatrutide (Invezz)",
+     "u": "https://invezz.com/news/2026/06/08/eli-lilly-stock-rises-as-retatrutide-data-boosts-obesity-drug-lead/"
+    }
+   ]
+  },
+  "ANT": {
+   "verdict": "mantener",
+   "confidence": 45,
+   "entry": "vigilar",
+   "entryConfidence": 40,
+   "watchFor": "Más historial de cotización y ventas publicadas; hoy precio/ventas 47,7.",
+   "title": "Anthropic: en máximos y sin historia",
+   "reason": "Sin historia suficiente: sube un 4,1 % hoy y cotiza a 125,04 $, sobre su máximo de 52 semanas (123,2 $). Precio/ventas 47,7 y margen −343 %. Los artículos sobre criptografía han removido el mercado (bitcoin, ciberseguras), aunque la empresa los calificó de teóricos.",
+   "news": "El CEO pide una pausa global verificable en IA, incluida China (Investing.com); Musk dice que sus fundadores dejaron OpenAI por desconfianza (TIKR).",
+   "risk": "Sin datos de ventas ni historia: máxima incertidumbre.",
+   "thesis": "Ingresos anualizados superiores a OpenAI según informes de abril (30.000 M$) y demanda empresarial de Claude.",
+   "breaks": "Desaceleración del crecimiento de ingresos o salida de grandes clientes empresariales.",
+   "valuation": "Precio/ventas 47,7 con márgenes muy negativos (−343 %) y sin PER.",
+   "catalysts": [
+    {
+     "d": "2026-12-09",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
+     "imp": "alto"
+    }
+   ],
+   "sources": [
+    {
+     "t": "El CEO de Anthropic pide una pausa global verificable en IA (Investing.com)",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWlN3bEx2bUFFTVpLMWZHMDZuQmhTa3hBR0FuekwxMDZ2a1pQZFRSMVVzZjRORXYyZ1pXOXUyZ2JyLUU3WF85T2Z2ZHgzMTU4T1hPZGZ4VlBITjc3LWJuUWlucURFSFJpcGFkaTdCblpJa3FyUXNzalphVFFxN3hlU3VuTmN4MUtuNmhtSTNqc2tSTDVmSU5IcGN5X2VuOEN3djFiUjJySkEzTThIbFdqUXl5dzM0ZTFWSDRZbUNwZGU?oc=5"
+    },
+    {
+     "t": "Musk: los fundadores de Anthropic dejaron OpenAI por desconfianza (TIKR)",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQU1VdFNXTUNhVW9EcGhqTnJxY21XNHJ4aFNQeXN0a2MxSXM4TWxXcE9qdUJkNW95NDV5TUhaUmhEYW50RG9rVm5lbXNxeV9hU2VjaEJOOGl0bm5sZWpyWEYwY21Wd2d6RUV0UHE5UjE3V3lVWmpoU3o3dk1mQVo3MEpHU0JxOXk2ZlZCTnFGTUNncWMtYy03WVpvQ2YwT0ZxWXpJdU1pSHBwWmxJb1hjbTB0QTljdDkyMV9WOU5qeVVSTFVjMnNjbFZkUFRIajBITllVMG5JRkkyU1ZsaHc?oc=5"
     }
    ]
   },
   "TPG0.DE": {
    "verdict": "reducir",
-   "confidence": 75,
+   "confidence": 60,
    "entry": "evitar",
    "entryConfidence": 80,
-   "watchFor": "Retroceso hacia 0,42–0,39 € (38 % y mitad del salto) con una causa del alza confirmada.",
-   "title": "Platform Group: +83 % en un día, sin causa clara",
-   "reason": "Tendencia bajista (−92 % desde máximos) con un salto del +83,5 % el 4-dic (6,3 σ) y nada devuelto aún. En 7 casos parecidos, 6 devolvieron al menos la mitad y a 20 sesiones se devolvió de media el 85 %. Ningún titular explica la subida y no hay datos fundamentales: es el patrón que peor acaba.",
-   "news": "Sin titulares recientes que expliquen el salto; no hay datos de PER, ventas ni beneficios disponibles.",
-   "risk": "Devolución de todo el salto: el nivel previo era 0,278 €.",
-   "thesis": "Plataforma de comercio electrónico alemana, hoy sin datos fundamentales disponibles.",
-   "breaks": "Cierre bajo 0,278 € (nivel previo al salto) o pérdida de un cliente clave.",
-   "valuation": "Sin datos de PER ni ventas; cotiza a 0,51 € frente a un máximo muy superior, −92 %.",
+   "watchFor": "Retroceso hacia 0,39–0,42 € y noticia confirmada que explique el salto.",
+   "title": "The Platform Group: +83 % en un día, sin noticia",
+   "reason": "Tendencia bajista (−92 % desde máximos) y euforia de 6,3 sigmas: +83 % el 4-dic sin titular en las fuentes consultadas. En 7 episodios así, 4 devolvieron al menos la mitad (kHalf 6, giveBack20 0,85): no hay dato que lo justifique. Es un rebote en bajista, el caso que peor acaba.",
+   "news": "Sin titulares en las últimas 48 h; no se encontró motivo concreto del salto.",
+   "risk": "Devolución del 85 % del salto en 20 sesiones.",
+   "thesis": "Plataforma de comercio electrónico alemana, sin fundamentales disponibles.",
+   "breaks": "Cierre bajo 0,278 € (nivel previo al salto).",
+   "valuation": "Sin PER ni ventas disponibles; precio de 0,51 € tras caer un 92 %.",
    "catalysts": [],
+   "sources": []
+  },
+  "KLAR": {
+   "verdict": "vigilar",
+   "confidence": 45,
+   "entry": "evitar",
+   "entryConfidence": 60,
+   "watchFor": "Cierre por encima de 14,45 $ (previo al pánico del 20-nov) y ventas +40 % confirmadas.",
+   "title": "Klarna: rebote en tendencia bajista",
+   "reason": "Rebote en tendencia bajista (−57 % desde máximos). Tras el pánico del 20-nov (−16,9 %, 5,1 sigmas) devolvió el 83 %, pero en 2 episodios previos ninguno rebotó (pRevert 0,41). Ventas +70,8 %, margen −2,9 %, precio/ventas 1,3.",
+   "news": "Sin titulares en 48 h; cae un 3,9 % hoy en la venta general.",
+   "risk": "Pérdida del mínimo de 52 semanas de 11,97 $.",
+   "thesis": "«Compre ahora, pague después» con ventas +70,8 % y acuerdos con grandes comercios.",
+   "breaks": "Cierre bajo 11,97 $ o ventas creciendo por debajo del +40 %.",
+   "valuation": "Precio/ventas 1,3 y precio/valor contable 8,1; barata por ventas pero con pérdidas.",
+   "catalysts": [
+    {
+     "d": "2026-12-09",
+     "e": "Reunión de la Fed (decisión a las 20:00 hora peninsular; el mercado descuenta +0,25 pp)",
+     "imp": "alto"
+    }
+   ],
    "sources": []
   }
  }
