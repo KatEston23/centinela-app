@@ -1,9 +1,21 @@
 {
- "at": "2026-12-09T07:40:55.759Z",
+ "at": "2026-12-09T13:40:40.869Z",
  "market": {
   "regime": "neutral",
-  "summary": "Los mercados esperan la Fed de hoy (decisión a las 20:00 hora de Madrid): subida de 0,25 puntos hasta el 4,00-4,25 % con cerca del 95 % de probabilidad en CME FedWatch, y el IPC de noviembre sale mañana (consenso: 3,7 % interanual y subyacente del 2,9 %, con nóminas de noviembre en −6.000). Wall Street cerró en verde con Nvidia como foco de preocupación tras la acusación a un directivo de Megaspeed, y la ciberseguridad se dispara por la presión poscuántica (IBM, CrowdStrike, Palo Alto). Las criptos rebotan con cautela cerca de 47.000 USD con entradas en ETF de bitcoin de 214 millones el lunes.",
+  "summary": "Wall Street apunta a la baja antes de la Fed de hoy (20:00 hora de Madrid, subida de 0,25 puntos casi descontada): los futuros del Nasdaq-100 caen cerca de un 1 % y el foco está en las previsiones de 2027 y en el informe trimestral retrasado de Nvidia, cuyo plazo vence hoy. El IPC de noviembre sale mañana (consenso 3,7 % y subyacente 2,9 %). El Ibex 35 sube un 0,2 % hasta rozar los 19.500 puntos, Cloudflare se deja un 8 % por rumores de caída de servicios y Microsoft cede un 3 %. En cripto, los ETF de bitcoin recuperan 632 millones y el bitcoin rebota un 4 % tras mínimos, con la volatilidad implícita bajando desde el 170 % (CoinDesk, Cryptonews).",
   "events": [
+   {
+    "t": "Los futuros del Nasdaq caen cerca de un 1 % antes de la decisión de la Fed (XTB)",
+    "impact": "alto",
+    "affects": "Tecnología, bonos, cripto",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYU1ILW9LSUdhRy1nWDhBQVR2WmJzTjVBMTlJTDdudW1ybk5sT1o4VVNUTHdTYmxzMVloZjVDRDNYcVl5REtyaV9aRWdzS3luWTJpeG9yQk5ueVpoMWlLQ2NIOGd6MmJLR2hwbF9LdkdFckFRSUx5LUU5QjdGTkQ0MmR5dEVpdkFxYkZzZUkwZlRxSG1LQ1RxOWJGLWgzQVJjLTdRVk5YOVFHRWRJ?oc=5"
+   },
+   {
+    "t": "Nvidia vence hoy el plazo para presentar su informe trimestral 10-Q (Investing.com España)",
+    "impact": "alto",
+    "affects": "Nvidia, chips, IA",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVFzZGViZ3BGdVBpZ2FXZ1pYVUhoS0UtWGF1SEF2MFpIN1lMaXVqdUY4TFI2R3RzWVlEQlBIb2xoODJjNkF3ZjkycmlaSnpTcE43WF8yUGhpTkdGM2tDaXZJTXhmcUw2M1I0RFVtQ0FkUFY1b3hPOW91TXppSWhldEkzN2VnMnNHZGFYS0h2YU9xTk9hUjZPUllhdzhScVpi?oc=5"
+   },
    {
     "t": "Los mercados esperan la Fed con una subida de 0,25 puntos casi descontada (MarketScreener España)",
     "impact": "alto",
@@ -29,22 +41,16 @@
     "u": "https://www.themoscowtimes.com/2026/12/05/u-s-sec-sues-freedom-holding-and-founder-timur-turlov-for-fraud-a812458"
    },
    {
-    "t": "Microsoft sube un 3 % tras proponer su presidente una ley de IA y la UE designa Azure «guardián» (Investing.com)",
-    "impact": "medio",
-    "affects": "Software, nube, IA",
-    "u": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-climbing-today-93CH-5071379"
-   },
-   {
     "t": "IBM y Palo Alto suben tras elevar analistas objetivos por la demanda de cifrado poscuántico (FX Leaders)",
     "impact": "medio",
     "affects": "Ciberseguridad, IBM, software",
     "u": "https://fxleaders.com/news/2026/12/08/ibm-and-panw-stock-surge-as-analysts-upgrade-on-quantum-security-demand-increase"
    },
    {
-    "t": "Bitcoin se mantiene cerca de 47.500 USD con entradas de 214 millones en ETF antes de la Fed (BBN Times)",
+    "t": "Los ETF de bitcoin recuperan 632 millones, aunque el calendario fiscal podría explicarlo (Yahoo)",
     "impact": "medio",
     "affects": "Cripto, ETF de bitcoin",
-    "u": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-holds-near-47-500-as-etf-money-returns-but-options-traders-brace-for-the-fed"
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWWw5VmxUdF9UcWcxRDROZ28yTTdjSlYyR1dLVEtGd3lDenpnOUc1bU9BejN4ZVd6TlotRzBSYXhNMGtNT2RkcVlIVzBDMnJjbWt4SWdOTXhPVk1iYWhESEs0dW5PYmdTVU5jOGhfNTJrSVJuZUVqd05VcmNJSnZtY1liLTVuR1FaY3FBV2o0T2s?oc=5"
    }
   ],
   "scenarios": [
@@ -55,13 +61,13 @@
    },
    {
     "name": "Fed halcón con IPC alto el 10-12",
-    "prob": 25,
-    "effect": "Nuevas caídas de tecnología y cripto; refugio en energía y farma."
+    "prob": 30,
+    "effect": "Nuevas caídas de tecnología y cripto (el Nasdaq ya cae un 1 % en futuros); refugio en energía y farma."
    },
    {
-    "name": "Fed sube 0,25 con pausa en 2027",
-    "prob": 25,
-    "effect": "Rally de riesgo si el IPC sale con −0,1 % mensual; Bitcoin podría recuperar 50.000 USD."
+    "name": "Fed sube y sugiere pausa en 2027",
+    "prob": 20,
+    "effect": "Rally de riesgo si el IPC sale suave; el bitcoin podría recuperar 50.000 USD."
    }
   ],
   "catalysts": [
@@ -117,7 +123,7 @@
   ]
  },
  "crypto": {
-  "summary": "Régimen cripto en 11,8/100 (RISK_OFF): pesan la tendencia bajista de bitcoin (precio bajo SMA50 y SMA200), 0 % de 19 altcoins sobre su media de 200 días y una caída del 51 % desde máximos; sin datos de dominancia ni financiación. Bitcoin rebota hasta unos 47.500 USD con 214 millones de entradas en ETF el lunes tras sacar más de 1.800 millones la semana pasada (BBN Times, BigGo), pero el rebote llega con la Fed (hoy) y el IPC (mañana) por delante."
+  "summary": "Régimen cripto en 11,8/100 (RISK_OFF): pesan la tendencia bajista de bitcoin (precio bajo SMA50 y SMA200), 0 % de 19 altcoins sobre su media de 200 días y una caída del 51 % desde máximos; sin datos de dominancia ni financiación. El bitcoin rebota un 4 % (45.700 €) con 632 millones de entradas en ETF, aunque el calendario fiscal podría explicarlo (Yahoo); la volatilidad implícita baja desde el 170 % (Cryptonews), pero un artículo cuántico de Google sobre romper claves en 21 segundos mantiene el miedo al cifrado (BeInCrypto) y la Fed de hoy y el IPC de mañana siguen por delante."
  },
  "notes": {
   "AG": {
@@ -199,7 +205,7 @@
    "watchFor": "Que se concrete el alcance de la «pausa global verificable» y la compañía mantenga ingresos crecientes; sin historia de precios suficiente.",
    "title": "Anthropic: cae un 8 % por la propuesta de pausa",
    "reason": "Valor sin historia suficiente (no hay RSI ni fase) que cae un 8,2 % hoy, un 11 % bajo su máximo, tras apoyar su consejero delegado una «pausa global y verificable» en IA. Cotiza a 47,7 veces ventas con margen de −343 %: especulativo.",
-   "news": "TIKR: Anthropic cae un 6 % después de que Dario Amodei respalde una «pausa global y verificable» de la IA; el sector de chips también cae por dudas de rentabilidad.",
+   "news": "Cae por límites de cifrado anunciados para Claude y por nuevas polémicas: su consejero delegado admite que no leyó el borrador de ley de IA y que aprobó descargar LibGen, según editoras musicales (TradingView, Infobae, DiarioBitcoin).",
    "risk": "Una desaceleración de ingresos o la pérdida de grandes clientes empresariales; el rango de 52 semanas es 73,9–128,3 $.",
    "thesis": "Ingresos anualizados superiores a OpenAI según informes de abril (30.000 M$) y demanda empresarial de Claude.",
    "breaks": "Desaceleración del crecimiento de ingresos o salida de grandes clientes empresariales; cierre bajo 73,9 $.",
@@ -243,9 +249,9 @@
    "entry": "evitar",
    "entryConfidence": 65,
    "watchFor": "Recuperar 47.700–48.900 € (retroceso del 38 % y mitad de la caída) tras la Fed del 9-12 y el IPC del 10-12.",
-   "title": "Bitcoin cae un 26 % en 30 días antes de la Fed",
-   "reason": "Fase bajista con RSI 26,6 y caída del 19,7 % en 5 sesiones (3,2 desviaciones); en 8 episodios parecidos 4 rebotaron a 10 sesiones (52 %), lo que no da ventaja clara, y el régimen cripto (11,8) pide prudencia. EE. UU. ha aprobado las criptos en los planes 401(k), pero con la Fed subiendo tipos mañana pesa más el riesgo.",
-   "news": "Bitcoin cerca de 47.500 USD con 214 millones de entradas en ETF el lunes tras salidas de más de 1.800 millones la semana pasada; las ballenas acumulan (BBN Times, BigGo Finance).",
+   "title": "Bitcoin rebota un 4 % desde mínimos",
+   "reason": "Fase bajista con RSI 33,5 y caída del 19,8 % en 5 sesiones (3,2 desviaciones); en 8 episodios parecidos 4 rebotaron a 10 sesiones (52 %), sin ventaja clara, y el régimen cripto (11,8) pide prudencia. Hoy rebota un 4,2 % hasta 45.700 € con 632 millones de entradas en ETF, pero la Fed de hoy y el IPC de mañana pesan.",
+   "news": "Los ETF de bitcoin recuperan 632 millones aunque el calendario fiscal podría explicarlo; la volatilidad implícita baja desde el 170 %; un artículo cuántico de Google sobre claves en 21 segundos alimenta el miedo al cifrado (Yahoo, Cryptonews, BeInCrypto).",
    "risk": "Cierre bajo 43.600 € (mínimo reciente) llevaría a nuevos mínimos.",
    "thesis": "Reserva de valor digital con adopción institucional creciente (ETF y planes de jubilación 401(k)).",
    "breaks": "Cierre semanal bajo 43.600 € o salidas sostenidas de los ETF.",
@@ -281,7 +287,7 @@
    "watchFor": "Retroceso hacia 239–255 $ (nivel previo al salto del 3-12 y mitad del salto) manteniendo la tendencia alcista.",
    "title": "CrowdStrike: salto del 13,5 % aún sin digerir",
    "reason": "Tendencia alcista, pero el 3-12 subió un 13,5 % en una sesión (3,1 desviaciones) y solo ha devuelto el 45 %; en 11 episodios parecidos 6 devolvieron al menos la mitad y la devolución media a 20 sesiones fue del 52 %. Con precio/ventas 46,7 y margen neto del 1 %, conviene recoger parte de beneficios.",
-   "news": "Hoy sube un 4,8 % tras presentar su apuesta por la seguridad con IA en el Wells Fargo TMT Summit (Investing.com España).",
+   "news": "Cae un 2,6 % hoy; Michael Burry apuesta a la baja contra CrowdStrike y Palo Alto tras su rally de más del 100 %, y Gartner la reconoce como referente en seguridad de IA (Bolsamania, Invezz, TradingView).",
    "risk": "Devolución del salto hacia 239 $ si el mercado de ciberseguridad se enfría.",
    "thesis": "Ventas +24,3 % con demanda de seguridad en la nube y con IA, y beneficiaria de la presión poscuántica de la NSA.",
    "breaks": "Ventas creciendo menos del +20 % o cierre bajo 239 $ (nivel previo al salto).",
@@ -335,7 +341,7 @@
    "watchFor": "Recuperar 1.327–1.358 € (retroceso del 38 % y mitad de la caída) con cierre diario.",
    "title": "Ethereum: caídas que suelen continuar",
    "reason": "Fase bajista con caída del 17,7 % en 2 sesiones (5,1 desviaciones): en solo 1 de 7 episodios parecidos (33 %) estaba mejor a 10 sesiones y la mediana a 20 sesiones es −14 %, así que no hay que esperar rebote. Con régimen cripto 11,8 conviene reducir; límite de pérdida en 1.226 €.",
-   "news": "La banca europea estrena stablecoin en Ethereum (CriptoNoticias) y Vitalik Buterin advierte de que atacar Ethereum se vuelve rentable.",
+   "news": "Rebota un 2 % (1.359 €); la Fundación Ethereum pone la seguridad poscuántica como máxima prioridad y siete bancos españoles lanzan el euro en Ethereum (DiarioBitcoin, Observatorio Blockchain).",
    "risk": "Cierre bajo 1.226 € (mínimo de la caída) abriría nuevos mínimos.",
    "thesis": "Capa base de finanzas descentralizadas y stablecoins, con adopción bancaria en Europa.",
    "breaks": "Cierre bajo 1.226 € o fuga continuada de capital hacia otras redes.",
@@ -365,7 +371,7 @@
    "entryConfidence": 80,
    "watchFor": "Resolución o acuerdo con la SEC, o cierre sostenido sobre 190 $ (máximo de 52 semanas) con la demanda aclarada.",
    "title": "Freedom Holding: demanda de la SEC por fraude",
-   "reason": "Tendencia alcista en el gráfico, pero el 4-12 la SEC demandó a Freedom y a su consejero delegado Timur Turlov por un supuesto déficit de unos 4.000 M$ en valores de clientes y la acción cayó cerca de un 30 %. El rebote del 8-12 (+19 %) fue sin noticias de la empresa (GuruFocus) y con PER 54,6 y margen del 6,3 % la valoración no compensa un riesgo regulatorio de este calibre.",
+   "reason": "Tendencia alcista en el gráfico, pero el 4-12 la SEC demandó a Freedom y a su consejero delegado Timur Turlov por un supuesto déficit de unos 4.000 M$ en valores de clientes y la acción cayó cerca de un 30 %. El rebote del 8-12 (+20,7 % hoy hasta 172,6 $) fue sin noticias de la empresa (GuruFocus) y con PER 54,6 y margen del 6,3 % la valoración no compensa un riesgo regulatorio de este calibre.",
    "news": "La SEC acusa a Freedom y a Turlov de listar valores inexistentes en los extractos de clientes y usar al creador de mercado W-Empirical; la empresa lo niega y Turlov busca un acuerdo (Moscow Times, Times of Central Asia).",
    "risk": "Pérdida de licencias o sanciones por la demanda de la SEC: una caída hacia 120–140 $ sería plausible si no hay acuerdo.",
    "thesis": "Bróker y banco en Asia Central con ventas +29,2 %; la tesis queda en suspenso mientras la demanda de la SEC siga abierta.",
@@ -441,7 +447,7 @@
    "watchFor": "Retroceso hacia 265–270 $ (nivel previo al salto del 3-12) con RSI por debajo de 60.",
    "title": "IBM sube un 6 % por el cifrado poscuántico",
    "reason": "Recuperación con RSI 72,7 tras subir un 16 % en 30 días y un 6,3 % hoy hasta 285 $: el mercado paga ya el relato de cifrado poscuántico. PER 23, BPA +40 % y dividendo del 4,3 % la sostienen, pero con ventas de solo +6,8 % no conviene reforzar en sobrecompra.",
-   "news": "Sube tras elevar RBC y Bank of America su objetivo a 300 $ por la demanda de cifrado resistente a ordenadores cuánticos; Morgan Stanley lo recorta a 217 $ con «peso igual» (GuruFocus, MarketBeat).",
+   "news": "Sube tras elevar RBC y Bank of America su objetivo a 300 $ por la demanda de cifrado resistente a ordenadores cuánticos; Morgan Stanley lo recorta a 217 $ con «peso igual» (GuruFocus, MarketBeat). Hoy crea un grupo con AWS para IA empresarial y servicios de seguridad poscuántica (TradingView).",
    "risk": "Devolver el salto: cierre bajo 265 $ o recorte del dividendo.",
    "thesis": "Software, consultoría y computación cuántica con dividendo del 4,3 % y BPA +40 %.",
    "breaks": "Ventas por debajo de +4 % en los próximos resultados, recorte del dividendo o cierre bajo 230 $.",
@@ -566,13 +572,13 @@
   },
   "MSFT": {
    "verdict": "mantener",
-   "confidence": 55,
+   "confidence": 50,
    "entry": "vigilar",
    "entryConfidence": 55,
-   "watchFor": "Cierre sobre 500 $ o clarificación del contrato de Nebius de 17.400 millones de dólares.",
-   "title": "Microsoft rebota un 4 % con PER 23",
-   "reason": "Corrección en tendencia alcista: 472,6 $ (+4 % hoy, −10,9 % en 30 días, −15 % desde máximos). PER 23,4, BPA +36 % y margen neto del 41 % son atractivos frente a su historia, pero un contrato de 17.400 millones con Nebius depende de proyectos de centros de datos que se han retrasado.",
-   "news": "Sube un 3 % tras proponer su presidente Brad Smith una ley de IA en cinco puntos y elevar Tigress el objetivo a 710 $; la Comisión Europea designa Azure «guardián» bajo la DMA (Investing.com, GuruFocus).",
+   "watchFor": "Cierre sobre 500 $ o estabilización sobre 440 $ tras la Fed.",
+   "title": "Microsoft cede un 3 % tras rebotar ayer",
+   "reason": "Corrección en tendencia alcista: cae un 3 % hoy hasta 462,7 $ (−15 % en 30 días, −17 % bajo máximos) arrastrada por el Nasdaq antes de la Fed; los titulares no dan un motivo propio. PER 23,9, BPA +36 % y margen neto del 41 % siguen siendo atractivos frente a su historia, pero sin soporte claro aún.",
+   "news": "Cede un 3 % tras subir ayer por la ley de IA de Brad Smith y la designación de Azure como «guardián» en la UE; Microsoft Cloud supera los 214.000 M$ y devuelve 43.800 M$ a accionistas (TradingView, Investing.com).",
    "risk": "Cierre bajo 440 $ si se confirman retrasos de capacidad.",
    "thesis": "Nube Azure e IA con ventas +17,9 %, margen neto del 41 % y dividendo creciente.",
    "breaks": "Ventas por debajo de +14 % o cierre bajo 440 $.",
@@ -595,9 +601,9 @@
    "entry": "vigilar",
    "entryConfidence": 50,
    "watchFor": "Cierre sobre 300 $ o estabilización por encima de 270 $ con el margen bruto de nuevo sobre el 73 %.",
-   "title": "Cloudflare cae un 8 % con el margen bruto en 72,4 %",
-   "reason": "Corrección en tendencia alcista: cae un 8,3 % hoy hasta 278,5 $ y está un 23 % bajo su máximo, tras reportarse un margen bruto del 72,4 %. Las ventas +35,7 % y la alianza con Nebius apoyan la tesis, pero con precio/ventas 47 y pérdidas (margen −8,8 %) no es zona clara de compra.",
-   "news": "Cae por avisos de caída de servicios en Downdetector (458 reportes) mientras fallan servicios de Apple; Cloudflare niega una caída generalizada (Stocktwits, Investing.com España).",
+   "title": "Cloudflare cae un 8 % por rumores de caída",
+   "reason": "Corrección en tendencia alcista: cae un 8,3 % hoy hasta 278,5 $, un 23 % bajo máximos, por rumores de caída de servicios que la empresa desmiente; sin cambio en los fundamentales. Las ventas +35,7 % y la alianza con Nebius apoyan la tesis, pero con precio/ventas 47 y pérdidas (margen −8,8 %) no es zona clara de compra.",
+   "news": "Cae un 8,3 % tras reportes de interrupciones de servicio coincidiendo con fallos de Apple; Cloudflare confirma operaciones normales y rechaza los rumores de hackeo (Yahoo Finanzas, CriptoTendencia, Invezz).",
    "risk": "Cierre bajo 158,8 $ (mínimo de 52 semanas) rompería la tendencia.",
    "thesis": "Red global con ventas +35,7 % y demanda de seguridad poscuántica.",
    "breaks": "Ventas creciendo menos del +30 % o margen bruto por debajo del 70 %.",
@@ -651,12 +657,18 @@
    "watchFor": "Cierre diario sobre 141–145 $ (mitad del salto del 24-11 y retroceso del 38 %) o aclaración del 10-Q sin hallazgos legales.",
    "title": "Nvidia: el Departamento de Justicia acusa a Megaspeed",
    "reason": "Fase bajista: 130 $, un 30 % menos en 30 días y a solo un 4 % del mínimo de 52 semanas (124,5 $); devolvió el 86 % del salto del 24-11 (n=12, kHalf=6, giveBack20=0,52), así que la euforia ya se deshizo. Hoy el Departamento de Justicia acusa a un directivo de Megaspeed de desviar chips de Nvidia a China, un ruido legal que frena cualquier refuerzo aunque el PER sea 14,8.",
-   "news": "EE. UU. acusa a un directivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China; sigue pendiente la presentación del informe trimestral (Euronews, El País).",
+   "news": "Hoy vence el plazo para presentar el informe trimestral 10-Q y Huang vuelve al Congreso; además EE. UU. acusa a un directivo de Megaspeed de desviar chips a China (Investing.com España, Rankia, El País).",
    "risk": "Un cierre bajo 124,5 $ (mínimo de 52 semanas) abriría un nuevo tramo bajista.",
    "thesis": "Centros de datos con ventas +93 % y BPA +130 %, margen neto del 62,5 % y foso de software CUDA; cotiza a PER 14,8 frente a máximos de 243 $.",
    "breaks": "Que el informe trimestral no se presente en plazo o recoja hallazgos legales materiales sobre Megaspeed, o un cierre mensual bajo 124,5 $.",
    "valuation": "PER 14,8, precio/ventas 9,3, ventas +93 % y BPA +130 %: muy por debajo de su máximo de 52 semanas (243 $), pero con beta 2,4.",
-   "catalysts": [],
+   "catalysts": [
+    {
+     "d": "2026-12-09",
+     "e": "Plazo para presentar el informe trimestral 10-Q",
+     "imp": "alto"
+    }
+   ],
    "sources": [
     {
      "t": "Acusan al CEO vinculado a Megaspeed de conspirar para desviar chips de Nvidia a China (Euronews)",
@@ -697,7 +709,7 @@
    "watchFor": "Retroceso hacia 438–446 $ (mitad del salto y retroceso del 38 %) o resultados que justifiquen un precio/ventas de 31.",
    "title": "Palo Alto: +50 % en un mes y un directivo vende",
    "reason": "Máximos (472 $) tras un salto del 16,7 % el 3-12 y +50 % en 30 días, con RSI 72,8 y sin haber devuelto nada; en 6 episodios parecidos 2 devolvieron la mitad y la devolución a 20 sesiones fue del 33 %. Un consejero vendió el 30 % de su participación directa durante la subida y el BPA cae un 61 %.",
-   "news": "Sube un 31 % en 6 días por el aviso de la NSA sobre cifrado poscuántico; un consejero vendió el 30 % de su participación directa (TIKR.com).",
+   "news": "Sube un 31 % en 6 días por el aviso de la NSA sobre cifrado poscuántico; un consejero vendió el 30 % de su participación directa (TIKR.com). Michael Burry apuesta contra la acción tras su rally de más del 100 % (Bolsamania).",
    "risk": "Corrección hacia 404 $ (nivel previo al salto), un 14 % por debajo.",
    "thesis": "Plataforma de ciberseguridad con ventas +30 % y demanda por migración poscuántica.",
    "breaks": "Ventas creciendo menos del +25 % o cierre bajo 404 $.",
@@ -799,13 +811,13 @@
   },
   "SNY": {
    "verdict": "mantener",
-   "confidence": 55,
+   "confidence": 50,
    "entry": "vigilar",
    "entryConfidence": 45,
-   "watchFor": "Retroceso hacia 51 $ o RSI por debajo de 60.",
+   "watchFor": "Retroceso hacia 50–51 $ (RSI por debajo de 60) o claridad sobre el efecto de Insmed en el BPA de 2027.",
    "title": "Sanofi: dividendo 4,1 % pero RSI 72",
-   "reason": "Tendencia alcista (+15 % en 30 días) con RSI 71,9, sobrecomprada. PER 17,3, ventas +13,4 % y dividendo del 4,12 %, aunque el BPA cae un 55,6 %.",
-   "news": "Sin titular propio relevante; sube junto a la rotación a defensivos (Cinco Días).",
+   "reason": "Tendencia alcista (+14 % en 30 días) con RSI 70,4, sobrecomprada. Hoy avisa de una ligera caída del beneficio de 2027 por la compra de Insmed (41.000 M$); PER 17, dividendo del 4,1 % y ventas +13,4 % la sostienen, pero no es momento de reforzar.",
+   "news": "Sanofi prevé una ligera caída de su beneficio en 2027 por la compra de Insmed (41.000 M$, 175 $ por acción, cierre previsto en el primer semestre de 2027) mientras redefine su estrategia (MarketScreener España, Sanofi).",
    "risk": "Dividendo recortado o cierre bajo 47 $.",
    "thesis": "Farma europea de valoración baja (PER 17,3) con dividendo 4,1 % y ventas +13,4 %.",
    "breaks": "Dividendo recortado o cierre bajo 47 $ (−12 %, perdería la tendencia alcista).",
