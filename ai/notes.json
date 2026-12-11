@@ -1,11 +1,29 @@
 {
- "at": "2026-12-11T13:36:26.966Z",
+ "at": "2026-12-11T21:36:31.840Z",
  "market": {
   "regime": "risk-off",
-  "summary": "Wall Street encadena tensión tras la subida de tipos de la Fed del 9-dic (4-4,25 %, dos más previstas en 2027) y un IPC de noviembre del 3,7 %: el Dow cayó un 3,13 % el 10-dic hasta 49.148,59. Hoy los futuros de EE. UU. rebotan levemente en la preapertura, pero Asia y Europa siguen castigadas por las dudas sobre la financiación de la IA: el Ibex pierde un 1,3 % y los 19.000 puntos, y el petróleo ronda los 85 $. La Fed suaviza los requisitos de capital de los bancos, un apoyo menor, y todos miran al BCE del 17-dic. En cripto, Bitcoin acumula su décima semana seguida de caídas (43.220 €) con el régimen en 12/100.",
+  "summary": "Wall Street rebota el 11-dic (Nasdaq +1,1 % hasta 23.588) gracias a que el petróleo se hunde casi un 6 % (WTI ~77 $, Brent ~85 $, mínimos de cuatro meses) por las expectativas de tregua con Irán, pero la semana cierra en rojo: Dow y S&P 500 pierden en torno a un 3 % tras el IPC del 3,7 % y la subida de tipos de la Fed del 9-dic. El alivio favorece a aerolíneas y viajes (Delta +7 %) y a la tecnología, y castiga a petroleras (Chevron -5,5 %, Shell -5,4 %). Nvidia borra el rally del regreso de Huang y toca mínimos de 2026, y el Ibex pierde un 2,2 % semanal. Las miradas se dirigen a la cuádruple hora bruja del 18-dic y al BCE del 17-dic; en cripto, Bitcoin sigue en 43.300 € con el régimen en 12/100.",
   "events": [
    {
-    "t": "Fuertes ventas en Wall Street tras la Fed y una inflación pegajosa del 3,7 % (MarketScreener España)",
+    "t": "Wall Street rebota con la caída del petróleo y el repunte de la IA, pero cierra la semana en rojo (MarketScreener España)",
+    "impact": "alto",
+    "affects": "Bolsa de EE. UU., tecnología, aerolíneas",
+    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSXZOOW1YOXc2R0FUZ0RaY0RDUGZJdXZ6RFYtYTVPRHdPQ1hmNTZwQ2s4SG5zbXdvMWRZUFdsYkVvUEZ1eE82SjJ5RTBKVl9BeVhaUVlUQ1Y3UEtRRkxrX25PNXVvV2FySVBuTDk2ek55MWJtVFA1OHIxTzJ2NndCM1g0elg2TDFwXzdna3hCZGpxNzFka2s1ZlByX01rbTl3MWYzbVItMGthcnlXQnZLMXFGWnFUZUVZeTZZS2FOb3FJcnZCekZPcXV1b2hiRTlSOWhPTTlWWWVaRzFMZ3pVRQ?oc=5"
+   },
+   {
+    "t": "El petróleo cae a su menor nivel en cuatro meses por las expectativas de paz con Irán (Financial Times / DF)",
+    "impact": "alto",
+    "affects": "Petroleras (Chevron, Shell, Petrobras), aerolíneas, inflación",
+    "u": "https://www.df.cl/internacional/ft/el-petroleo-cae-a-su-menor-nivel-en-cuatro-meses-ante-las-expectativas-de"
+   },
+   {
+    "t": "La acción de Nvidia toca su nivel más bajo de 2026 con casi 2,8 billones de dólares perdidos desde octubre (Yahoo)",
+    "impact": "alto",
+    "affects": "Semiconductores, nube, IA",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVng5RURpUndoRFNxbDVHUUZPU1QzdVNvTmJoM2RQc2VET1BJRWg1YWtuckJzQkZKMlpDSlBYczM4UURMYm5YaUVYTWxURVIxeUR3ZEwxbnBOczloRUh3c0xta0xSVTVNTnlINE91SjVRQk5GVXJUVDJZTlZJVkU1TTUxaEs1V29Vd0NvTkVVdXdmbXdS?oc=5"
+   },
+   {
+    "t": "Fuertes ventas el 10-dic en Wall Street tras la Fed y una inflación pegajosa del 3,7 % (MarketScreener España)",
     "impact": "alto",
     "affects": "Bolsa de EE. UU., tecnología, bonos, euro",
     "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUzZVZFcwS3I1S1RUaVdCOWFkYW52c1JCSE9FT1dudWJuQ3c3a2pfMFBOcmNuYnNzbjNUNnN3M2s4OUx0aHl2Q1JFSjVUQ0lQeEJUMEFkcGJia1lzckRmMG1jUElGVUVEM3BLZFYzbEFGSUNLaUItZVl1WW1Sdk0tRG9vcG9CU0pIOWc5NjNkZzRjZHhUVXZCTkZOS0NXV1FkVGVKMzBvcGFMcVM4UzZNMWVOZjJaMng5X3gzMEhoRnVJQ2otdWRJRmkwV1VYYzlh?oc=5"
@@ -17,28 +35,22 @@
     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZnVDN3RROGt0NzZrY190SnNaYVFBR1A5VzA4azFOdXNEQ1RlS3lNODI5SmpJdmdMNkc5VmpSYThSMVFoOEpsZW12OXZYZmJHenN3OUh6V3c0WjZxSzNabDUycE5zVEVaZmFXU2NsM2tjRWdVVlZpTzJrZ1MwUHBwQm1HRlo3clRETG55ZVA1U1ZrLW00?oc=5"
    },
    {
-    "t": "Las Bolsas sufren fuertes caídas por las dudas sobre la financiación de la IA (Cinco Días)",
-    "impact": "alto",
-    "affects": "Semiconductores, nube, Nvidia, AMD, Nscale",
-    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdU1uVTd0NUdhc0VuZTlaMUNNcGN1eEJpUmc0UUFtbTY0eEdZTThnSHpjdDlZNlZ6OU04czg5OTBHNXZBTlVFUUEzZTE4dUN2blpxTUh2VHA0OXphX2NWOUd4SkdNMU1EOGlRU1BzUTE1dm9FRS05X2IwZFVndUw3Wjk1RkFMVzBQMG9aa0tnZnPSAaQBQVVfeXFMT3ZCc1A2aF90RmtRY1BuZ2ZRQnhDZGJYMzh5TGJUcTVpeHVYTVZVelp0RHJTRFRqUnpueTBNN1hHTXFKQVZxRnVJWmx3aTZ3TlVPZG5VY2FRYzlZTkstUDJ6QTJxNXJEcWF5bmFtckFIY3JvRjNGZDhnRHlfTzBOeFJJbzNEUGpzYmJEeXJHd1A5ZEV3alZzRW53dm16bG5qVkJxRWg?oc=5"
-   },
-   {
     "t": "Warsh avisa a Wall Street: no tendrá prisa por salir al rescate (Cinco Días)",
     "impact": "alto",
     "affects": "Renta variable, bonos, dólar",
     "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLUlWWGtDenZzSWpaa3pUNmZKRi1FZE4xS1lFMmJPb2dOMTFKbVFTdi00RXR3UmVXUGJMaEdMdlEtdjFwSGJaVXlpdTM2SzJnVGxKVDRKSjkyUjRkMlE2V1Rkal90a3VVRW1UNW9ESFJfeS14UTdYdFVQVk5yNkIxOWRQRklGSHRtd0JtRzRqM3M4d1A2MFVmWmg1MXJQUzNUOGEyMWxMd1FkTF9udGZNM3oxTDdIUldZb2NHZ29uaDBfaFlGQms3LXZyZHltZ055b3g2N0hVbkFUWGlTVlRsNWtQSERabHR3d1hKNjVIQjlTaWpzOG9YMHpR0gGOAkFVX3lxTE1oZlNKT0F2NGpGZ1JKWVUtYXFPOXFqYUtDTUt1a25CeklodjdHVjVUUFVSLW1remwxa1d3dDdpLVJvbmFzMEV0aXFlWnpPS0ZrSDFzTGo5ckFxeW9kX3ZNVk1kcGNDSURNZjREaTlLZ1lyRExkN0VHbkV3SkwtUjNDUXFLU0VlS2R6MGg3akVDWU9tbk05TFZXMDdNYXo5S3Z1WXJEWklTX3QxaHlFUjB4Y3loeks2aktJMkdiV3ZwRWdaQjdNb2JqT19zWXROLUdnMlgxSnZDaC1GVGpickZqVkE4S19sUTVTTFRhTWNtNjJrSFVXQW95UDg5dGVRWE84eVAxNnNReGJpcjBNUQ?oc=5"
    },
    {
-    "t": "La Reserva Federal suaviza los requisitos de capital de los bancos de EE. UU. (RFI)",
-    "impact": "medio",
-    "affects": "Banca estadounidense, financieras",
-    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZGVhQXZKTFA1dTlhUk1ud2E4V2c2bm8zTFplV1FrRUxZME9TbTQyMkRhcy15OXRHLUZGTWpyeVdpUXlwSGtnVU1Va3ltOTRnZmhNLW9uLURORUpLM2w5bzJaM1o1aEpQQnRSYWhoV1NWWEtLMlBWZk5jYlJtdnV5R3dSd0lIeEdxWk42WUJUdjh6eWdvQjdQcUVfcmdWSVJoLVNCVEg3eDN0Zl9kSFpMbmNLbFlJQ2ZmSjZyX09YRXU?oc=5"
-   },
-   {
     "t": "El BCE se reúne el 17-dic con una subida de tipos descontada (CapitalMadrid)",
     "impact": "medio",
     "affects": "Banca europea, Ibex 35, euro",
     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQejJUT2ZTb05VbWxHVW9hMVdKQ09ZZGZvY0J3Q3d0MGNQZFo1SkUtcEpJVDl0NVIzOEZ5Wl95Q3BieGVSVGN0bTBZT24yV2xYZGJTUWlxc1FFTWZoS1dTYlVWblVIMFRmb1RkSGxNX0liVEg4Mk8xZ1VUdTBMdFhrbG5pMHJRLTJCX3BIS3pjZDlHTnh6OXJ6d21XZDM0ZEdobm9SYV9CNmdfSjRZZDczWmxEdDlMR3VidXZzeE5WeWt3UFNVeXVtVldiQ01YcUxqZl9IdW9nR19CeEdodGc?oc=5"
+   },
+   {
+    "t": "TD Cowen recorta su meta de Bitcoin para 2027 a 104.038 $ en medio del debate cuántico (DiarioBitcoin)",
+    "impact": "medio",
+    "affects": "Bitcoin, Strategy, mineros, ETF cripto",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1V5UjFOQXpoNjdwN3I5REVlWVRMTGJJUzVNN0dJTjE1bDVQdGJQMUFBQzJBd3JKWG5od3VyTzgwWkdiZmRNSk1qQ3BCVVVydUpqNXlFVVFiWjhnWk54bFpJazFFZUxFNHhjMmxIRzhuNnFLR2VRbnB0LVAzLUYwN0J2UTBzUVhFT0ZYQksyaGJBNWd1bmc?oc=5"
    },
    {
     "t": "Bitcoin, a punto de marcar un récord con su décima semana consecutiva de caídas (CoinDesk)",
@@ -49,19 +61,19 @@
   ],
   "scenarios": [
    {
-    "name": "Giro restrictivo y sell-off continuado",
-    "prob": 45,
-    "effect": "Con IPC al 3,7 %, más subidas de la Fed y la IA sin financiación, la tecnología cara (PER > 50) y la cripto siguen cayendo; el Nasdaq 100 buscaría los 25.000 puntos."
+    "name": "Rebote técnico con petróleo a la baja",
+    "prob": 40,
+    "effect": "Con el crudo en mínimos de cuatro meses y el Nasdaq recuperando 1,1 %, un alivio de dos o tres sesiones es plausible si el BCE del 17-dic no sorprende."
    },
    {
-    "name": "Rebote técnico antes del BCE",
-    "prob": 35,
-    "effect": "Tras -3 % en una sesión y con el Kospi en capitulación, un rebote de dos o tres sesiones es habitual si el BCE no sorprende el 17-dic."
+    "name": "Giro restrictivo y sell-off continuado",
+    "prob": 40,
+    "effect": "Con IPC al 3,7 % y la Fed dejando abierta otra subida en enero, la tecnología cara (PER > 50) y la cripto siguen cayendo; el Dow ya cedió un 3 % esta semana."
    },
    {
     "name": "Estrés de crédito en la IA",
     "prob": 20,
-    "effect": "Más retrasos de centros de datos o de OPV como Nscale elevan el temor a una burbuja y arrastran a Nvidia, AMD y la nube."
+    "effect": "Nvidia en mínimos de 2026 y OPV como Nscale retrasadas elevan el temor a una burbuja y arrastran a AMD, Arista y la nube."
    }
   ],
   "catalysts": [
@@ -69,6 +81,11 @@
     "d": "2026-12-17",
     "e": "Decisión de tipos del BCE (subida del 2,50 % al 2,75 % descontada)",
     "imp": "alto"
+   },
+   {
+    "d": "2026-12-18",
+    "e": "Cuádruple hora bruja (vencimiento de opciones y futuros) en EE. UU. y Europa",
+    "imp": "medio"
    },
    {
     "d": "2026-12-21",
@@ -139,7 +156,7 @@
   ]
  },
  "crypto": {
-  "summary": "Régimen RISK_OFF 11,8/100: la tendencia de Bitcoin puntúa 5 (precio < SMA50 < SMA200), 0 de 19 altcoins superan su SMA200 y la caída desde máximos es del 52 %; el momentum marca capitulación (solo 5 % de 20 monedas positivas a 30 días) y dominancia y funding no tienen datos. Bitcoin cae a 43.220 € (-3,1 % hoy), encadena diez semanas seguidas a la baja (CoinDesk), perdió un 21 % en noviembre y terminó la racha de entradas en los ETF (TradingView); Goldman Sachs retira su ETF de ingresos en Bitcoin (DiarioBitcoin). Con score < 40 toca prudencia aunque haya pánico estadístico."
+  "summary": "Régimen RISK_OFF 11,8/100: tendencia de Bitcoin 5 (precio < SMA50 < SMA200), 0 de 19 altcoins sobre su SMA200 y caída del 52 % desde máximos; el momentum marca capitulación (5 % de 20 monedas en positivo a 30 días) y dominancia y funding no tienen datos. Bitcoin cotiza a 43.300 € (-1,3 % hoy) tras salidas de 716 M$ de los ETF al contado el jueves y el recorte de TD Cowen de su meta de 2027 a 104.038 $ (DiarioBitcoin); con score < 40 toca prudencia aunque el pánico estadístico invite a un rebote."
  },
  "notes": {
   "NVDA": {
@@ -148,9 +165,9 @@
    "entry": "vigilar",
    "entryConfidence": 40,
    "watchFor": "Cierre mensual sobre 124,5 $ (mínimo de 52 semanas) y recuperar 144,8 $; antes, que el 10-Q retrasado no traiga hallazgos materiales de exportaciones.",
-   "title": "NVIDIA: en el mínimo anual (126 $) y giro a alquiler",
-   "reason": "Tendencia bajista: 126,17 $ (+0,5 %) frente a 124,5 $ de mínimo de 52 semanas, RSI 31,5 y -47 % desde máximos; llegó a caer a 124,30 $ hoy por la financiación de la IA y el escrutinio regulatorio (Yahoo Finanzas). Huang admitió ante el Congreso el desvío de chips a China y El País destaca un giro hacia el alquiler de chips que afecta a sus cuentas. PER 14,2 con ventas +93 % es barato, pero sin catalizador confirmado y con el mínimo anual a un 1,4 % no se refuerza.",
-   "news": "Cae a 124,30 $ por la financiación de la IA y el escrutinio regulatorio (Yahoo Finanzas); su nuevo giro hacia el alquiler de chips impacta en las cuentas (El País) y Huang detalla el cambio ante el Congreso (Business Insider España).",
+   "title": "NVIDIA: 127,9 $, borra el rally de Huang",
+   "reason": "Tendencia bajista: 127,9 $ (+1,6 %) a un 3 % del mínimo de 52 semanas (124,5 $), RSI 32,9 y -47 % desde máximos; el rally del regreso de Huang se ha evaporado y casi 2,8 billones de dólares han desaparecido desde octubre (Yahoo). El CEO de AWS dice que Trainium 3 rinde el doble que la GB300 (TIKR), lo que erosiona su poder de precios. PER 14,2 con ventas +93 % es barato, pero sin catalizador confirmado y con beta 2,4 no se refuerza.",
+   "news": "Toca su nivel más bajo de 2026 con casi 2,8 billones de dólares perdidos desde octubre (Yahoo) y borra el rally por el regreso de Huang (20 Minutos); AWS asegura que Trainium 3 rinde el doble que la GB300 (TIKR).",
    "risk": "Un cierre bajo 124,5 $ con beta 2,4 en un mercado risk-off abriría hueco hacia 100 $.",
    "thesis": "Centros de datos con ventas +93 % y BPA +130,5 %, margen neto del 62,5 % y foso de software CUDA; cotiza a PER 13,8 frente a un máximo de 52 semanas de 243 $.",
    "breaks": "Multas o hallazgos materiales de exportaciones en el 10-Q, o un cierre mensual bajo 124,5 $.",
@@ -158,20 +175,16 @@
    "catalysts": [],
    "sources": [
     {
-     "t": "Nvidia sorprende con un giro de su modelo de negocio hacia el alquiler de chips que impacta en sus cuentas (El País)",
-     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZDVhVVpCeHZVRVNGWnFsclF4cTVwS01JVVJiRGVCVTI1QzFaTlhuZmpINjA0VDdLUWJ5dFJLR0YzZ3Jsdk1MOF91S1hJR1BtNzFIU3dvbXFVMkdQU2hiUHJVS1NpUjNaajJxS3hhRG03VnkxcndKSUFwZlhsQjRlYXpxdUtiWWYycTNxOC00ZHBoTUJVcmc4WXFGZUM0RmNUX0o0UVJtb3E1VXpTOXRWOFVnLWsyRTFSZk9GWE1wOXJQUEw1Nkh2Vmg0R1dlS2ZYTXlSMGRWN3hic3RTeVhHbjBSRkjSAfgBQVVfeXFMTnFTSmVicUIyS1JmMWNTa2dNcGF2bl9wR0tmeHJwYzJCUUtZSlBlUjM2UXhIVDB1SGtLc05GaVZoa3FOeEJZN3JaZ1JrVUNDSzkxd1M0eVpaY0o2RFViWFh4Z0h1NG5KcEFuaHUtSmJkZS1MM293SmhmaTYwWC1Sa1N5UG5yYWV0d0N6MThKSTgxbFdNR3R5N1E5eDkzYzBja3N0OXdNUnBmU09QS2YxbmtPb3kzQ1VsQ3YzeHdZOU85VGZFOWpPekFCR3VyMWU5YnBTMG15NDRWdTRjU2ItQlNQZk5vUGxVdmppeWlhQXBHMW40ZDZsYnA?oc=5"
+     "t": "La acción de Nvidia alcanza su nivel más bajo de 2026 mientras casi 2,8 billones de dólares desaparecen desde octubre (Yahoo)",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVng5RURpUndoRFNxbDVHUUZPU1QzdVNvTmJoM2RQc2VET1BJRWg1YWtuckJzQkZKMlpDSlBYczM4UURMYm5YaUVYTWxURVIxeUR3ZEwxbnBOczloRUh3c0xta0xSVTVNTnlINE91SjVRQk5GVXJUVDJZTlZJVkU1TTUxaEs1V29Vd0NvTkVVdXdmbXdS?oc=5"
     },
     {
-     "t": "Las acciones de Nvidia caen a 124,30 dólares ante las preocupaciones sobre la financiación de infraestructura de IA y el escrutinio regulatorio (Yahoo Finanzas)",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3h6TkU5aXFWZlBoNDBpaXItYTdVeHItdGZLVkxJQWZJUEp1WEt4M0lqUzZKUjJaS2JyR3FZUFB4a2d1WDJKRWpTWDlrUXgzbm16TGdlZnZ3aHZKLU5ZRElUempOUzA3bU92MkhGaVZwWGxic1N3UEF6SERySUxEaThNdTFWV255SG1yXw?oc=5"
+     "t": "Nvidia borra el rally por el retorno de Jensen Huang y llega a tocar mínimos de más de año y medio (20 Minutos)",
+     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVmNkcGFmeHNKS2RYbUM1WnRpeVh0Tm4wNlJzY3RjMVJOdVlsSFFxbDNpVzgwckpjX0ZPS3RZVlM2ODdacmFOaVpRWnN5OVNacFVsZHYzWm8yeEZGQWk4TVJpYnJsZ3dFeXNRX1EtWlFCQnd4VHZxUDhIbHI4MzU5bnhkalhPdkJfekdXSDM4NFI5M1Z2UGFQV3hZVFdQZEtCbVBNQ1JNQWlnR0NCTW5ZTDhYTGpvS284QnBPUmtaMGk5cFhIcTFJTTdtX1J5UUFEVzN1eW1qdnRZYkpyamlHR0J1LTJuQQ?oc=5"
     },
     {
-     "t": "Las acciones de Nvidia prueban mínimos tras temores sobre la IA (Investing.com España)",
-     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRnR3Mjc3N1cxa1NvVVRxUk5RdG1aRlhpVjN1emVLWm9Pb2pGb0xhczlicktjbWY4S3Z6YnFUeGtIWklkdUFJQUV3d25nUE52R1RyMjlsbHY3SlVUS2hxeUtlemxSenY1WDZESW05SmJmVk5SN01KWkRWTW9fZHVsazdfdU5FMnJ1eXZiVTJlaWpYa3VyU2UwMHA5Wm0wZFAzQ1hCWnFGT0FhVWk3bUZzcUE4TFNjX1gyTWxV?oc=5"
-    },
-    {
-     "t": "Acciones de Nvidia hoy: se desploman un 5,46 % hasta 125,57 dólares (The Officer)",
-     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMEhraDRFbzQ4OGthbFFUVnlrbUJvMTl1MHllT1NNSG5mQWtBemdZc0NMWFIyYTF4U0dDNzJvQlkxUzNVSWxGdFpfVVhTTU1IcEVMX01yRnJ2LURqUC1OWGljRVNHYU1Nemk2RFFxZFJzMWkwZUZKQnVEZ1pNcWNWSWJ3YjU0OFFua00weW9R?oc=5"
+     "t": "Trainium 3 rinde el doble que la GB300, según el CEO de AWS: el poder de precios de Nvidia, en duda (TIKR.com)",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQVdXYWVPckExTVRacVZ6UGNhTm5LdUg5aE16MF9mYjYwUmd5MFpEbkpZN19uN2RWX3RxVXVrSWJ4SE5PM2huR2dTWUpwemp6Y04yUjFxcEdOSEJOTmY2VGt6aWZLbFB3Wkx2ZnNoNUNIMnZILXVGMzlLSGFHNUowdk5seVNNS3JEaFVTNk1SSDRWdHFjb3BnekZzWEJDS0ZMaUszT1JQbjYxZkNZSXBtVlBBVkNvQnN1TmNaRzRjcWxqYVo5VDJ4a2tSTQ?oc=5"
     }
    ]
   },
@@ -181,9 +194,9 @@
    "entry": "vigilar",
    "entryConfidence": 35,
    "watchFor": "Cierre diario sobre la SMA200 (444,7 $) o retroceso con soporte en 380 $ y que el mercado deje de castigar a los chips de IA.",
-   "title": "AMD: -25 % en 30 días, PER 92 bajo la SMA200",
-   "reason": "Fase lateral dañada: 411,97 $ (+1,1 % hoy, -25,5 % en 30 días), un 37 % bajo su máximo y bajo la SMA50 (511,5 $). Pierde un 17 % en una semana por los temores de gasto en IA, aunque Citi mantiene un objetivo de 720 $ (TIKR). PER 92 con ventas +41,9 % deja poco margen si el ciclo de inversión se frena.",
-   "news": "AMD cae un 17 % en una semana por los temores al gasto en IA y Citi sigue viendo 720 $ (TIKR.com); el Dow pierde 1.447 puntos el jueves (Quartz).",
+   "title": "AMD: 419,7 $, bajo SMA200 y PER 89",
+   "reason": "Fase lateral: 419,66 $ (+3,2 % hoy, -24 % en 30 días), bajo la SMA200 (445,8 $) y un 35 % bajo máximos, con RSI 43. Un invitado de CNBC cree que las estimaciones de beneficio de chips para 2027 están «demasiado altas» (TIKR), con riesgo para Nvidia y AMD. PER 88,8 con ventas +41,9 % y BPA +127 % sigue exigente en un mercado risk-off.",
+   "news": "Las estimaciones de beneficios de chips para 2027 son «demasiado altas», según un invitado de Closing Bell (TIKR.com); rebota un 3,2 % con el repunte de la IA.",
    "risk": "Beta 2,6: en un mercado que rompe soportes puede perder 380 $.",
    "thesis": "Chips de IA y centros de datos con ventas +41,9 % y BPA +127 %, además de margen neto del 16,8 %.",
    "breaks": "Ventas por debajo de +30 % en el próximo trimestre o cierre bajo 380 $.",
@@ -191,12 +204,8 @@
    "catalysts": [],
    "sources": [
     {
-     "t": "AMD pierde un 17 % en una semana por los temores de gasto en IA; Citi sigue en 720 $ (TIKR.com)",
-     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXhHQkc4dTVieEdSa2JwaDV0YlpUUDluLWhTQVQ0OUlDaURMSGR4NVhwV1hHd3hLSWprNG9Ia0VvUW1rdVVRRU8xNHlKMjFkZlRkTnFDcHFDNDh5bVhPSDVMdS1abFE5a0pveVc0ZEdUb0R2THpZR1VZSVdMSm42OE9TeURLX0ZLcVBCVE9YeVN1MnBxalE?oc=5"
-    },
-    {
-     "t": "El Dow cae 1.447 puntos y va hacia su peor día desde el 5 de noviembre (Quartz)",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDSmdnOFJCbnNBWURaTS1Hb0pPc2VrRXZMV3pOZmFTQW1WX3BXamNWUjlnYXZBNkNnbEVQZWNmM2tJRlJqX0tlWWo0eG9ya3Q5MTF6dzVVN1pyTnA1V1NmTXZuTzZDbUc0VkFYYk4xU3JMX0tEVEFV?oc=5"
+     "t": "Las estimaciones de beneficios de chips para 2027 son «demasiado altas»: Nvidia y AMD tienen más caída (TIKR.com)",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbDRSUjV5YlplSTBJaDFkSkw0TENVcXlXbUs4TG5MMHZnbnE3TFpXU1Vycy1LTUFJejQ4NXI5M01WcjFRSkNTZWlXT1FkT2J2ZnJZMk9sU0RNVnZxeFk4ME1VZVdwaFhWVzN1OWdSYTBpMWM4VVFwZVM0TG1rZGRKZFd4RkstUG1DbkNTTDI2WGxwMkNyeWxnNmhNazgxV1Y0bm9tNjd2N0prWmRNSndRckV0R3dEX3poNjViVzFvT190ajc2MFBHMDJBcFBKRWQwSXhrZQ?oc=5"
     }
    ]
   },
@@ -235,9 +244,9 @@
    "entry": "vigilar",
    "entryConfidence": 40,
    "watchFor": "Retroceso hacia 100 $ sin pérdida del mínimo de 73,9 $, o confirmación de la entrada en el Nasdaq-100 el 21-dic.",
-   "title": "Anthropic: 117,7 $, un 42 % sobre su OPV",
+   "title": "Anthropic: 121,4 $, Amodei persona del año de TIME",
    "reason": "Salió a bolsa a 83 $ el 18-nov y cotiza a 117,7 $ (+1,3 %), un 42 % sobre el precio de salida (DiarioBitcoin) y un 6,6 % bajo el máximo de 128,3 $ del 4-dic, con RSI 63. Entra en el Nasdaq-100 el 21-dic por la regla de entrada rápida, lo que añade demanda de fondos indexados. Precio/ventas 45 y margen neto -343 % la hacen muy dependiente del crecimiento y del ánimo hacia la IA.",
-   "news": "Afronta el veredicto de Wall Street con las acciones un 40 % sobre el precio de salida (DiarioBitcoin); Amodei, «persona del año» de Time; admite que no puede impedir que los atacantes más poderosos le roben su IA (Infobae).",
+   "news": "Dario Amodei, CEO de Anthropic, es la persona del año 2026 de TIME (DiarioBitcoin); la compañía advierte de riesgos catastróficos de la IA y su CEO critica a Huang y Zuckerberg (Forbes Centroamérica).",
    "risk": "Un cierre bajo 100 $ con precio/ventas de 45 y mercado risk-off abriría la puerta a devolver buena parte del 42 % ganado desde la OPV.",
    "thesis": "Ingresos anualizados en rápido crecimiento y demanda empresarial de Claude; entrada al Nasdaq-100 el 21-dic.",
    "breaks": "Desaceleración del crecimiento de ingresos o cierre bajo 73,9 $ (mínimo histórico del 25-nov).",
@@ -251,20 +260,12 @@
    ],
    "sources": [
     {
-     "t": "Anthropic afronta el veredicto de Wall Street con sus acciones 40 % sobre el precio de salida (DiarioBitcoin)",
-     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcnBZVmxvUGpudDRhek5LYTFXWk5GUW04aGpJUXo5RElsalE4RG9yeHRqdGNNd1VyMGc0R3ZxUnRHTHRaX0ZDYUJub2l1elFlY09IMVdQbktvMnBJR281TS1wZHZjLVo2cHYwSVhQeVU1RjNlMXJqNGU0MEJjVHZ1WVY4al9xU28xcU80ZHdUcWxVamlzaUQ1dm9fZXFyNnZGY2psODJJQmd1dzVyS05rX2hTenltSzhHYjMtbGx0UGRRc01PaG5FczIwTQ?oc=5"
+     "t": "Dario Amodei, CEO de Anthropic, es la persona del año 2026 de la revista TIME (DiarioBitcoin)",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWN6SUFieFdMYW5lbG9kRkl1RXY0NkRscXo3OFRYUDdoRmFRRW9vRWFEaDBSMHQ1N1B4UmliWHRVcUU0SnNsOGcxTXNtWmJhU2ZtYUFDWDVid3hLS3d6TVpuNUI3ZVVlNi1EejJZNjVxWmQ4N2k3dWl6a2RoXzFLTmpQRS1aRFhMbHVrMnlNUGtCNUZGdkw1YXJoTzJIWWpZMmdRWGVXaXczb3NkbGdSMmF2R3Vmdw?oc=5"
     },
     {
-     "t": "Anthropic admite que no tiene cómo impedir que los atacantes más poderosos le roben su IA (Infobae)",
-     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM01WYzVSZXVMWnhqbEN2cldieGpBM1M5V3djc21raWJZMTAweUZqekUxWnpmYjU1UnkxdTdsQ1hUdncwWnZIYWxQZEhlcElXU2NETlk0NW1rVTBSRlQwYUhVSm9KMHlodWdhSGR3N0ZtLTJvclBkaHBuVjAxYnU3QjFtZlBUTFVvMWlIaVJ5OG5tLWlCcmFTeDlsdE1nT0pTY1gtQXJkcnVFcDJwa2ZfcnFSNzNoOUlwMXdYRzdHNE9RZ1JxNDlGTTFSQVdDejV4QjBVWjdUc9IB8gFBVV95cUxPYnZPMkdEdGdnMFBuX2MzMlpPbV9Sa0NsbDFpY0JQTmpkdmVNUG55QUsxbGo1WDdvWTlocVh6dDBjbHphU0RBU2hwZ1JGX3YzcFFvbmhXQ1FkTThHaU1MUG1vTWF5UmdWWkNYTkhTak5oellMcS1CSjREa29EcVljZ0lYSmIyNldZSVB1ZVptUVMweGIxSTZJenVHcS1VVUpsYnQwa25NMkhmYmxhR1c4UjlBRnZOTFNncHk4ckdHQVBNa3dRWnd0aW5FT2JXMTBIZ3dBeElyVWozeE03dmF3OHhvMC1uWGs0SXdOaWNEVEl5UQ?oc=5"
-    },
-    {
-     "t": "Las acciones de Anthropic suben tras anunciarse su entrada en el Nasdaq-100 el 21-dic (Yahoo Finanzas)",
-     "u": "https://es-us.finanzas.yahoo.com/noticias/acciones-anthropic-suben-anunciarse-incorporaci%C3%B3n-110043823.html"
-    },
-    {
-     "t": "Anthropic advierte que quizá no pueda impedir que la IA se despliegue sola (TradingView)",
-     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sQjN0WXBhN014eXFHcHdTMDE4VGV4dzhWMWc0X3g5SVBBNGR6VjBMNFRoWHRjXzV0M2gzSEp0S1lBemJJSVRTejJxSE1WdVN5ZXliaVNHNXA0bHFuRXg2bnYzT2Z6MGF6ejdYUWhERQ?oc=5"
+     "t": "Anthropic advierte sobre crecientes riesgos catastróficos de la IA; su CEO critica a Huang y Zuckerberg (Forbes Centroamérica)",
+     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLWFSSWNhRUxfbklxNXdSUGFqSXZHYkFYWXlFSEd1WEVPaFZfeFlteE1LUldqZkxtWGg4dkxDT3I1a25COXRBdzZMZlBJWEl1RlZfa24yTjlFNjZHYXQwcXRIX3QwLWYxdmtNckE4Q3plcENqOXVWbU05MGhzYnFCOUpWMDZPTkNNd3JfMzlmWVA4NS1pY0RVMWxFTTNhR2s4X2pYSko4SGlINkxlTnVQdzNieERIUlNjWU13ZVg5SUZYa1NTWlA5WVVVOGx0dFZ1REVwUU8zMTFQLUE?oc=5"
     }
    ]
   },
@@ -404,30 +405,30 @@
   },
   "CVX": {
    "verdict": "mantener",
-   "confidence": 45,
+   "confidence": 40,
    "entry": "vigilar",
-   "entryConfidence": 45,
-   "watchFor": "Cierre diario sobre la SMA50 (216 $) tras la rebaja de Morgan Stanley, o soporte en la SMA200 (198,5 $) con el petróleo cerca de 85 $.",
-   "title": "Chevron: -2,9 % tras la rebaja de Morgan Stanley",
-   "reason": "Corrección en tendencia alcista: 204 $ (-2,9 %, RSI 35), un 13 % bajo máximos y cerca de la SMA200 (198,5 $). Morgan Stanley cambia su recomendación a vender (MarketScreener), pero la compañía compra la participación de Lukoil en el yacimiento West Qurna 2 de Irak. PER 15,4, BPA +93 %, dividendo del 4,17 % y beta 0,57: sigue siendo defensiva, aunque la rebaja frena la entrada.",
-   "news": "Morgan Stanley pasa a vender Chevron (MarketScreener España); compra la participación de Lukoil en West Qurna 2, en Irak (MarketScreener España).",
-   "risk": "Un cierre bajo la SMA200 (198,5 $) con más bancos rebajando la recomendación abriría hueco hacia 185 $.",
+   "entryConfidence": 40,
+   "watchFor": "Cierre diario sobre la SMA50 (216 $) o un Brent estable sobre 85 $; antes, la SMA200 (198,5 $) es el último soporte.",
+   "title": "Chevron: -5,5 % con el petróleo en mínimos de 4 meses",
+   "reason": "Corrección en tendencia alcista: 198,75 $ (-5,5 % hoy), justo en la SMA200 (198,5 $), RSI 30 y z20 de -2,7 (sobreventa). Cae con el crudo (WTI ~77 $, Brent ~85 $, mínimos de cuatro meses por las expectativas de paz con Irán) y Bernstein recorta su objetivo de 248 a 233 $ manteniendo «Market Perform» (Investing.com). PER 15,4, BPA +93 % y dividendo del 4,17 %: sigue sólida, pero sin soporte del petróleo no hay prisa.",
+   "news": "Cae un 4,5 %-5,5 % con el petróleo en mínimos de cuatro meses por las expectativas de paz con Irán; Bernstein recorta su objetivo de 248 a 233 $ (Investing.com España); compra la parte de Lukoil en West Qurna 2 (Irak).",
+   "risk": "Un cierre bajo la SMA200 (198,5 $) con el Brent bajo 80 $ abriría hueco hacia 185 $.",
    "thesis": "Flujo de caja con dividendo del 4,17 % y crecimiento exterior (Venezuela); beta 0,57.",
    "breaks": "Dividendo recortado o BPA cayendo más de un 20 %.",
    "valuation": "PER 15,4 y precio/valor contable 2,1 con BPA +93 %: razonable frente a su historia y por encima de Shell (PER 8,5) en múltiplos.",
    "catalysts": [],
    "sources": [
     {
-     "t": "Chevron: Morgan Stanley cambia a vender (MarketScreener España)",
-     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFJvZlhmdnl1QzlCUUpXYnUxZGhBN3EteE01YjNwOVNsS3pWdk92cGJtV0xhTEdQVVNIRXE5V1FKT2FhbUlRQ2xRcVh2NnNWbFFsNmxnSXczSkFRYTlGTk0wRGJQeGFObGwwd3VFa1FHcUhZZGFwWXQ1UXNZM0ItaS1PSWVIbmdJcWdPU2lVWVV4OWdLZmJJWEhmUmxOczZBSzllWFVnTGZNdw?oc=5"
+     "t": "¿Por qué cae hoy la acción de Chevron? (Investing.com España)",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSWFLMjRIYW1ScXl6cnZqRVJQRUVvZnpkV0FZTVhNeXNucFpqZVpLdFU2NDA4X0xhaERTSUl6WVhwbHIyNGt5d1pXRmpvYU1KN1BoekdvTkJ5TU5icFJ3NDZ5Wl9WYjZ6MUtHd1NtVmMydURLNGs0UEtldldwX000S0JYbXdYUEpESkt5V0lKRXRvZkFlY21IYm1aeUp1Zw?oc=5"
     },
     {
-     "t": "Chevron compra la participación de Lukoil en el yacimiento petrolífero de West Qurna 2, en Irak (MarketScreener España)",
-     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeE5iUHhYVWhmZWp1VnFLNDZSSm50cWFRaExoXzkyNEZYZS1jXzhrXzFsVUIzcHZPMk1oazhTOVNjZWpnd2hqbGZ5aG1Fam5IRm5SR2xNVXo4MlMtR2dlVzN2QlFTMWR2Nk9SVWYzVVQ4d0trUm1iLVNHb3p2ZVdaeHRIb0tzQ3hrQnZodl9GeHNIWU41cW5Idi1aMEJlRlhfZzQyX3VYSVFIR2ZXQTlabEd0LWhtLWNfZElKTjd0aXZvMllFc18yOTZLeWRQeGZRZ01qTEt3ZzhqZ1hPeFNkOUFiWTE?oc=5"
+     "t": "Chevron compra la participación de Lukoil en el yacimiento de West Qurna 2, en Irak (MarketScreener España)",
+     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPX19kZ2tIcFhnVmVqdmxCYkxjYzlCcnR3SXA4eU1nc2ZfdUtLQUVhOUtKS3lMeDJsMDlhLVJ3eXpmcjl3MXZQejVzaUhySHV3Mm9RZnZLcjVVVUxfNzJQQVhMOTF5SHJLTkZjU2dEMVVPVWxOZzhFeDJNQ3pFNXp0Nm9xbEtKd0ZldDQzenlRbmJkcmtVRV9JSHRqZmJrRGJvc0c1bWJYS1NoNmFJdElkc3FnZzhSUk0zNXNaR1ZqM0JlNzdXcDI4aUV3VEFzQ0k0V1V3dkhlbmo3eGMyS3ZlYm1CcEw?oc=5"
     },
     {
-     "t": "Wood Mackenzie estima en 1 billón de dólares el beneficio de la industria petrolera en 2026 (DiarioBitcoin)",
-     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmFCODdfcHNlbjBjcjRXbENyUTNVNFcyakwyY1EtRG5rYU1kb2FwTXQ5RDlrLUZuVWZQOXhaNTZPTURIRjVlOTFSYU5SdG5OV1dTMWdweHJOSXByejEyMTJrSjJTOVN2YUdnSndBYjVkanBaU1JvM1RfV0NHY3gyV051cFdYZHBSZUJ3UFhYWnZqOTktdWdreldvZUh4ZmFpT1J5QUlqQ0U2YS1WNTVTVTBZeXFjaEpxNzdjUXhwVFB5QQ?oc=5"
+     "t": "El petróleo cae a su menor nivel en cuatro meses ante las expectativas de paz con Irán (Financial Times / DF)",
+     "u": "https://www.df.cl/internacional/ft/el-petroleo-cae-a-su-menor-nivel-en-cuatro-meses-ante-las-expectativas-de"
     }
    ]
   },
@@ -537,7 +538,7 @@
    "entry": "vigilar",
    "entryConfidence": 40,
    "watchFor": "Cierre diario sobre la SMA200 (15,25 $) o beneficios positivos en los próximos resultados.",
-   "title": "Klarna: 14,9 $, 4 millones de miembros, sin beneficios",
+   "title": "Klarna: 15,2 $, +4,2 % sin beneficios",
    "reason": "Rebote en tendencia bajista: 14,9 $ (+1 %, +10,6 % en 30 días), un 54 % bajo su máximo y bajo la SMA200 (15,26 $). La membresía supera los 4 millones y firma con BESTSECRET (16 mercados). Precio/ventas 1,4 con ventas +70,8 %, pero margen neto -2,9 % y beta 1,9 en un mercado risk-off.",
    "news": "El programa de membresía llega a 4 millones de miembros (Business Wire); alianza con BESTSECRET para 16 mercados europeos (Business Wire).",
    "risk": "Cierre bajo 11,97 $ (mínimo anual) o pérdidas crecientes por provisiones.",
@@ -780,30 +781,26 @@
   },
   "SHEL": {
    "verdict": "mantener",
-   "confidence": 55,
-   "entry": "comprar",
-   "entryConfidence": 58,
-   "watchFor": "Entrada escalonada cerca de la SMA200 (91,3 $); vigilar que el Brent no caiga de 80 $ de forma sostenida.",
-   "title": "Shell: -4 % hacia 94 $, PER 8,6 y dividendo 3,9 %",
-   "reason": "Corrección en tendencia alcista: 94 $ (-4 %, RSI 38), por debajo de la SMA50 (100 $) pero sobre la SMA200 (91,3 $), con beta 0,15. PER 8,6, BPA +137 %, ventas +19,4 % y dividendo del 3,88 % con recompras; con el petróleo en 85 $ la valoración es barata frente a Chevron (PER 15). Brunei Shell Petroleum adjudica a Aker Solutions un contrato de mantenimiento y construcción (MarketScreener).",
-   "news": "Aker Solutions se adjudica un contrato de mantenimiento y construcción de Brunei Shell Petroleum (MarketScreener España); sin noticia propia que explique el -4 %, que sigue al mercado.",
-   "risk": "Brent bajo 80 $ sostenido o recorte de dividendo o recompras.",
+   "confidence": 50,
+   "entry": "vigilar",
+   "entryConfidence": 50,
+   "watchFor": "Cierre diario sobre la SMA50 (100 $) o un Brent que se estabilice sobre 85 $; el soporte es la SMA200 (91,3 $).",
+   "title": "Shell: -5,4 % con el Brent en mínimos de 4 meses",
+   "reason": "Corrección en tendencia alcista: 92,55 $ (-5,4 % hoy), a solo un 1,4 % de la SMA200 (91,3 $) y con RSI 35. Arrastrada por el petróleo, que cae a mínimos de cuatro meses (Brent ~85 $) por las expectativas de paz con Irán (Financial Times / DF). PER 8,6, dividendo del 3,9 % y ventas +19 % son atractivos, pero su propia tesis se rompe con un Brent sostenido bajo 80 $, que ya está cerca.",
+   "news": "Las petroleras caen con el Brent en mínimos de cuatro meses por las expectativas de paz con Irán; Equinor se hunde un 7 % (TIKR.com).",
+   "risk": "Un Brent sostenido bajo 80 $ o un cierre bajo la SMA200 (91,3 $) rompe la tesis.",
    "thesis": "Caja, dividendo del 3,9 %, recompras y gas natural licuado; PER 8,5 con ventas +19,4 %.",
    "breaks": "Recorte del dividendo o de recompras, o Brent bajo 80 $ sostenido.",
    "valuation": "PER 8,5 y precio/valor contable 1,3: la más barata de las petroleras de la lista (Chevron PER 15) con dividendo del 3,88 %.",
    "catalysts": [],
    "sources": [
     {
-     "t": "Aker Solutions se adjudica un contrato de mantenimiento y construcción de Brunei Shell Petroleum (MarketScreener España)",
-     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMVhUVjgwTTdUU1dJSnRKVEFIa0R2OUk2OWJXdDVVVW5fMDljamhnM0toSjFLbHZ1TTIzYW9xYUlhVzdoQUpPcWdNQVhSQ2h6SUpHY3JCNExZbGVyLXRoOUlobzRPaGcyTnRRUFlJN0xDb2szZUdwYTN0bGhJcFRpTFNkTFNqRFQxUklZbWFyM2xReGJ1djY5Z3lkSVBXaURXMnFrY1BBYXEwOUFKXzdDMGNFenFJUkYxZG93dWh0a3RmYVpmSHdDWHk3ZmdIUHl0REZBY21ieHBuOEZXampMRXB3QUY2a1U?oc=5"
+     "t": "Equinor cae un 7 % con el petróleo en su nivel más bajo desde agosto por la esperanza de paz con Irán (TIKR.com)",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPakFKMV9QZ0RibXdGMlhzSVlJejkzRERRS1R4UHoyRUtzbFBxckZRdFp2M3pRcXpsWE9jZWpGWV9tQkJCOGRGZWpsanY2V1F0aklsX0JveXJDaWtodWZ0MTctSjYtNGVwWFBVY04yVENpeXk0MUZiYjRLb015bGtEQWt3VVNIbzlYWTl0Q29qWUpOQzJNdzRZaVNrV3B0VGEyU1E?oc=5"
     },
     {
-     "t": "Quaker State duplica capacidad para producir anticongelantes (Info Transportes)",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVd6ODdvaGNFelEyRDZpcUxPQ3dmMkJ6Yy1FakVJcnc4WjNJcF9iSnpuc1BwWVphWmU4eUFFZ2JONFNTUWI3dmRCSHdsZmVCS2pCZm5NZ1BHUmw4Q0RkamFyVDhRQ2Y1VVhtd0YwYTdvWVdacFJHZzQwSmZYVFVJTW54QVBnX2IxdTVmWUFyRG9nVTZoY2ttOV9SQ1Y3ODBHZ2JGcUlUWXFMWW9k?oc=5"
-    },
-    {
-     "t": "Gasolineras internacionales ajustan modelo en México (Excélsior)",
-     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSFdmRTlvMzljbXBIc1lCbVhIZWQ5WnNROWVPSzNzeUJUVnFMNGlob1NyeE83SjFWeXA0c0ZxWkpqSzlLeXdMTXVXWU9rSmctUFgteU15WEVyMnBwOTV2akJsUklRY3J1dXBDS3pSUHFKdHJacnUyb0JXMnJtemszU3NoRmJuMzFwSDJoVEQ0cnY0Q0xMcE9ENFM3TUpiZnJONzdYQ19xRmxJN1hxNE5N0gG0AUFVX3lxTE1YVEJwcDFfeFJoVjJZa1dfT1dkUWpEd1Jib3ZXTDFCdm9wTDBlVUZzakNiUDR2REFBMjQ0TkZCVldVeGk5RlNrUUZkZHRrY0xfdEtCYUJhU2FFSUhTR1VSNWtEQ1FkOWd2MDRNMVBjRmFMcWZUQjdFTEl1Qk1fSUpyYlE5YmhqNC1Obm9zeDRDazc2SDFlMVNxajY4Tk01eWNHbEJNT2VUOEVtX0ZWdXpScXlERQ?oc=5"
+     "t": "El petróleo cae a su menor nivel en cuatro meses ante las expectativas de paz con Irán (Financial Times / DF)",
+     "u": "https://www.df.cl/internacional/ft/el-petroleo-cae-a-su-menor-nivel-en-cuatro-meses-ante-las-expectativas-de"
     }
    ]
   },
@@ -974,6 +971,133 @@
     {
      "t": "VVV a 22,97 $: el movimiento del precio y del volumen (CoinMarketCap)",
      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Qc1pCb1IxS1Y2SXJzTzhLYVVqdFlIanZNU3M5RVhQQ1RDT1AtZ29GU05zUDBIWWRGYTlpUjhscS0wZFA4LUxlcmM5UHctX1Jqei0zdFZHVnJ1TTZibUVhaF9VQTZra3h1QzdJN3VWcTZMb3Bj?oc=5"
+    }
+   ]
+  },
+  "BIDU": {
+   "verdict": "mantener",
+   "confidence": 40,
+   "entry": "vigilar",
+   "entryConfidence": 40,
+   "watchFor": "Cierre diario sobre la SMA50 (74,9 $) con ventas de nuevo en positivo en los próximos resultados.",
+   "title": "Baidu: +7,2 % por su primer dividendo en efectivo",
+   "reason": "Tendencia bajista: 66,02 $ (+7,2 %), por debajo de la SMA50 (74,9 $) y la SMA200 (103,5 $), un 59 % bajo máximos. Sube porque su consejo aprobó el primer dividendo en efectivo de su historia (Investing.com España), un giro hacia la retribución al accionista. PER 17,4 y precio/valor contable de 0,72 son bajos, pero las ventas caen un 2,7 % y el BPA un 2,7 %: un rebote en bajista sin mejora de fondo.",
+   "news": "El consejo aprueba el primer dividendo en efectivo de Baidu y las acciones suben cerca de un 6 % (Investing.com España); la Fuerza Aérea de EE. UU. restringe una plataforma de software tras hallar código chino (Infobae).",
+   "risk": "Un cierre bajo el mínimo de 52 semanas (60,1 $) con ventas aún en caída confirmaría la tendencia bajista.",
+   "thesis": "Valoración baja (PER 17,4, valor contable 0,72 veces) y nuevo dividendo en efectivo como señal de retorno al accionista, con margen neto del 6,3 %.",
+   "breaks": "Ventas cayendo más de un 5 % en el próximo trimestre o cierre bajo 60,1 $ (mínimo de 52 semanas).",
+   "valuation": "PER 17,4, precio/ventas 1,1 y precio/valor contable 0,72 con ventas -2,7 %: barata frente a su historia (máximo de 165 $), pero sin crecimiento que lo justifique.",
+   "catalysts": [],
+   "sources": [
+    {
+     "t": "¿Por qué las acciones de Baidu se disparan hoy? (Investing.com España)",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXdreXE1dG9MSFV5eGFRcEdqTHVkMnIwaUJ0WXVTdjNMNnBFTmhmSGtqUG1LMk5uQ1BEczNiLWx6M0ZrLUw2TFdFVzNjbkxMdmwyMW55c21mbGV0bkNSZ1ZEakJWVFN5aEtVekRka0Q1eDJscW5zekE5S1RYRlZaNGNWT0lUazE2eU0xOGtkWnFUdWczMkNjUWN4V005Ti1MSm5DWUxRT1dzQQ?oc=5"
+    },
+    {
+     "t": "La Fuerza Aérea de Estados Unidos restringió una plataforma de software tras hallar código chino (Infobae)",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUFpMQWoxWDdPeFNQSUl4cGZ4dWZuRURUeWtXQWFYN2FOUUxWMktzZkJYOTUyUE1YNDRaS2JibFdJaFdhVVpUb1ZVMzJiRXVINTNxVERsU0wwQ3paX0x0LWo4SHpwYmV4N25XR0s5dHlTMWdsNk1vbXJKWjgwaDRVRkdFRm1HMTUzQjlHTG0tbzFzVVUxSmFudGxxRmxkckhqbjNPbkdEbnlGY3d2djFwSk0xZDNleWpvZjBpY0NQeF8xeXF3ZS1kVk9rTEl0OTlIR1dEYdIB7wFBVV95cUxNZnRiN0p3bFZpcTktZFJiRnp2YWRZSGdqUFFZU3JvdkNHWlBEdjU3cThYTG91bFdfV1JqRGJOcW5wYnhuWldLZkhXZmJsdTZuS0xiZkVMR2ZDR0JIZU56U2lkVWoyTFlTVHNEd3g1WVRhZEFZNnpoT1IxVlZFSnFmREdidk1kMVNqT2gzNnJwUTdoRDljcVZ5b3lIUlpTUkg1LUREdU1oOGk5VlA4QUVFSW9PeDd5ZnAxMm1vS1ZkR19EWnhRR0V2UmNJMU1TejBnTHhfUjRmMkNWcm02WXQ0RjdTZ0lIODE2SWxBM2k2NA?oc=5"
+    }
+   ]
+  },
+  "NIO": {
+   "verdict": "mantener",
+   "confidence": 35,
+   "entry": "evitar",
+   "entryConfidence": 60,
+   "watchFor": "Cierre sobre la SMA50 (3,05 $) y márgenes netos mejores que -4 % en los próximos resultados.",
+   "title": "NIO: +6,3 % en un rebote bajista a 2,64 $",
+   "reason": "Tendencia bajista: 2,635 $ (+6,3 % hoy, -18,7 % en 30 días), bajo la SMA50 (3,05 $) y la SMA200 (4,61 $), un 62 % bajo máximos y cerca del mínimo de 52 semanas (2,25 $). Los titulares solo hablan de compradores que mantienen el control en el rebote (Traders Union), sin noticia de fondo. Ventas +64 % pero margen neto -4,2 % y sector eléctrico chino presionado: es un rebote sin catalizador confirmado.",
+   "news": "Las acciones de Nio suben mientras los compradores mantienen el control (Traders Union); en el sector, Stifel recorta el objetivo de Lucid de 17 a 3 $ (TIKR.com).",
+   "risk": "Un cierre bajo 2,25 $ (mínimo de 52 semanas) abriría la puerta a nuevos mínimos.",
+   "thesis": "Coches eléctricos de lujo con ventas +64 % y precio medio al alza por los SUV; precio/ventas de 0,32.",
+   "breaks": "Cierre bajo 2,25 $ o margen neto peor que -4 % en el próximo trimestre.",
+   "valuation": "Precio/ventas 0,32 con ventas +64 % y margen neto -4,2 %: barata en ventas pero sin beneficios; un 62 % bajo su máximo de 7 $.",
+   "catalysts": [],
+   "sources": [
+    {
+     "t": "Las acciones de Nio suben mientras los compradores mantienen el control y se fortalece el impulso (Traders Union)",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVV6cnVMeTRuTFBCaS1BOFBiQkpZQ19fRldlWnNtMkpCcE5rVFlGTFBnZkE3MjZsWHk1MWE0SVJJXzhtRFJzWmNWZFZ3R24xZTZoN1FrSU10SV9KTmpsOVNIb2pKeHRLVldkVldobFdjdzFUVlhubGdVQkRRdHdOU29tZVNlSkR6TjRsOA?oc=5"
+    },
+    {
+     "t": "Stifel recorta el objetivo de Lucid de 17 a 3 $ y la acción ya había llegado (TIKR.com)",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3RjBVc2ZpcEIwUmtPRTBIMWRfMG9YVVlMZk9kc0J4T1VVMmRRSG1Wc2JqRElGYVZiWEl2RUlrZmZYZWtaaHhzZGpsRnRjRmNJQzc4Sjk5YWxXbURxN0xnN2Nzd1JYU0dYbU1yX3hUWUhtSHRi?oc=5"
+    }
+   ]
+  },
+  "STUB": {
+   "verdict": "mantener",
+   "confidence": 40,
+   "entry": "vigilar",
+   "entryConfidence": 40,
+   "watchFor": "Cierre sobre la SMA50 (5,46 $) y que la ruta hacia el objetivo de 7 $ de Susquehanna se confirme con resultados.",
+   "title": "StubHub: +5,3 % tras la cobertura de Susquehanna",
+   "reason": "Tendencia bajista: 5,055 $ (+5,3 %), bajo la SMA50 (5,46 $) y la SMA200 (7,55 $), un 68 % bajo máximos. Susquehanna inicia cobertura con «positivo» y objetivo de 7 $ (TradingView), un 38 % sobre el precio. Ventas +152 %, precio/ventas 0,56, pero margen neto -13,4 %: barata en ventas y sin beneficios.",
+   "news": "Susquehanna inicia la cobertura de StubHub con «positivo» y objetivo de 7 $ (TradingView).",
+   "risk": "Un cierre bajo el mínimo de 52 semanas (4,46 $) confirmaría la tendencia bajista.",
+   "thesis": "Mercado de entradas con ventas +152 %, precio/ventas de 0,56 y respaldo de analistas (Susquehanna, objetivo 7 $).",
+   "breaks": "Cierre bajo 4,46 $ (mínimo de 52 semanas) o ventas creciendo por debajo del +50 %.",
+   "valuation": "Precio/ventas 0,56 y precio/valor contable 1,0 con ventas +152 % y margen neto -13,4 %: barata en ventas, aún sin beneficios.",
+   "catalysts": [],
+   "sources": [
+    {
+     "t": "Susquehanna inicia la cobertura de StubHub con «positivo» y fija un precio objetivo de 7 $ (TradingView)",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0WjhVYWs1S0J4TUNnY1o4dTBwZkRrZGNBRkFXWi1mbUFMS1ZCTVI3VjFSb3RUZGI2UFk4RERDZ2xTdlhSLUc1eE5hNHNJeERDTEdlblJMVGJHX0VhZEpxellpeFlIMERVUzlJNQ?oc=5"
+    }
+   ]
+  },
+  "TRIP": {
+   "verdict": "reducir",
+   "confidence": 50,
+   "entry": "evitar",
+   "entryConfidence": 60,
+   "watchFor": "Cierre sobre la SMA50 (8,24 $) y ventas que dejen de caer (hoy -11,6 %) en los próximos resultados.",
+   "title": "Tripadvisor: +7 % con relevo de CEO y viajes al alza",
+   "reason": "Tendencia bajista: 7,915 $ (+7 %), bajo la SMA50 (8,24 $) y la SMA200 (10,37 $), un 49 % bajo máximos. Sube con el repunte de aerolíneas y viajes (Booking +3,8 %, Expedia +3,6 %) y el anuncio de Alex Dichter como CEO interino desde el 4-ene-2027 en lugar de Matt Goldberg (GuruFocus). Ventas -11,6 % y margen neto -21,6 %: es un rebote en bajista, no un cambio de fondo.",
+   "news": "Alex Dichter será CEO interino desde el 4-ene-2027 tras la salida de Matt Goldberg y las acciones saltan un 8 % con el rally de viajes (GuruFocus).",
+   "risk": "Un cierre bajo 6,78 $ (mínimo de 52 semanas) con ventas aún cayendo.",
+   "thesis": "Marca de viajes con precio/ventas de 0,52 y posible giro con un nuevo equipo directivo.",
+   "breaks": "Ventas cayendo más de un 15 % o cierre bajo 6,78 $.",
+   "valuation": "Precio/ventas 0,52 y precio/valor contable 1,96 con ventas -11,6 % y margen neto -21,6 %: barata, pero sin beneficios ni crecimiento.",
+   "catalysts": [
+    {
+     "d": "2027-01-04",
+     "e": "Alex Dichter asume como CEO interino",
+     "imp": "medio"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Tripadvisor sube un 8 % al nombrar a Alex Dichter CEO interino (GuruFocus)",
+     "u": "https://www.gurufocus.com/news/9252891/tripadvisor-trip-jumps-8-as-alex-dichter-named-interim-ceo"
+    },
+    {
+     "t": "Tripadvisor sube un 8 % tras tres días de caída (Seeking Alpha)",
+     "u": "https://seekingalpha.com/news/4681696-tripadvisor-climbs-8-rebounding-after-a-three-day-decline?feed_item_type=news"
+    }
+   ]
+  },
+  "PBR": {
+   "verdict": "mantener",
+   "confidence": 40,
+   "entry": "vigilar",
+   "entryConfidence": 40,
+   "watchFor": "Brent estabilizado sobre 85 $ y cierre sobre la SMA200 (19,5 $).",
+   "title": "Petrobras: -3,9 % con el Brent en mínimos de 4 meses",
+   "reason": "Fase lateral: 15,6 $ (-3,9 % hoy, -12 % en 30 días), muy bajo la SMA200 (19,5 $), un 40 % bajo máximos y con RSI 27,7 (sobreventa). El Brent cae de 116,7 a ~85 $ en un mes (Rankia) y Petrobras decepcionó el 23-nov con dividendos por debajo de lo esperado pese a un extraordinario de 15.600 M de reales (XTB). PER 4,0, dividendo del 9,4 % y ventas +20 % son muy baratos, pero la política de dividendos y el crudo mandan.",
+   "news": "Brent a mínimos de cuatro meses por las expectativas de paz con Irán (Financial Times / DF); en noviembre, dividendos inferiores a lo esperado pese a un extraordinario de 15.600 M de reales (XTB).",
+   "risk": "Un Brent bajo 80 $ o un recorte de dividendos o del plan de inversión rompe la tesis.",
+   "thesis": "PER 4,0 con dividendo del 9,4 %, ventas +20 % y margen neto del 23,8 %, apoyada en el crudo brasileño.",
+   "breaks": "Brent sostenido bajo 80 $ o recorte del dividendo ordinario.",
+   "valuation": "PER 4,0, precio/valor contable 1,3 y dividendo del 9,4 %: muy barata frente a su historia, pero el mercado descuenta menos dividendo con el crudo a la baja.",
+   "catalysts": [],
+   "sources": [
+    {
+     "t": "El petróleo cae a su menor nivel en cuatro meses ante las expectativas de paz con Irán (Financial Times / DF)",
+     "u": "https://www.df.cl/internacional/ft/el-petroleo-cae-a-su-menor-nivel-en-cuatro-meses-ante-las-expectativas-de"
+    },
+    {
+     "t": "Petrobras: dividendos por debajo de lo esperado por el mercado (XTB)",
+     "u": "https://www.xtb.com/lat/analisis-y-noticias/analisis-de-mercado/petrobras-mejora-sus-ganancias-pero-cae-en-bolsa-tras-decepcionar-al-mercado"
     }
    ]
   }
