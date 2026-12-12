@@ -1,9 +1,15 @@
 {
- "at": "2026-12-12T07:36:03.903Z",
+ "at": "2026-12-12T13:35:31.919Z",
  "market": {
   "regime": "risk-off",
-  "summary": "El 11-dic Wall Street rebota (Nasdaq +1,1 %, con Shopify +10 % por ser la mejor idea de 2027 de JPMorgan y Meta +5,9 %) gracias a un petróleo en mínimos de cuatro meses por las expectativas de tregua con Irán, pero la semana sigue en rojo: el 10-dic el S&P 500 cayó un 2,9 % (a 7.046,6) y el Dow un 3,1 % tras el IPC del 3,7 % y la subida de la Fed al 3,75-4 %. El crudo barato castiga a Chevron (-5,5 %) y Shell (-5,4 %) y favorece a aerolíneas (Delta +7 %). Persisten dudas sobre el techo de la IA (un inversor en Bloomberg: «ya pasamos el pico de aceleración de la demanda») y Nvidia sigue en mínimos de 2026. Bitcoin rebota un 1,8 % a 44.180 € pero con el régimen cripto en 11,5/100; las miradas van al BCE del 17-dic.",
+  "summary": "Wall Street cierra el viernes 11-dic con rebote parcial (Nasdaq +1,09 % a 23.588, S&P 500 +0,28 % a 7.066, Dow -0,31 % a 48.994; semiconductores PHLX +4,2 %) gracias al petróleo en mínimos de cuatro meses por las expectativas de tregua con Irán (United +11 %, American +9 %), pero la semana deja un -3,16 % en el S&P 500 y un -3,5 % en el Dow tras el IPC del 3,7 % y la subida de la Fed del 9-dic, con el jueves 10 en -2,9 %. El crudo barato castiga a Chevron (-5,5 %) y Shell (-5,4 %); Shopify sube un 10 % por JPMorgan. Persisten las dudas sobre la inversión en IA y sobre más subidas de tipos en 2027. Bitcoin se mantiene cerca de 44.300 € con ETF en salidas (-86 M$ el 11-dic) y el régimen cripto en 11,5/100; la próxima cita es el BCE del 17-dic.",
   "events": [
+   {
+    "t": "Anthropic entrará en el Nasdaq-100 el 21-dic y JPMorgan estima 12.700 M$ de compras de fondos indexados (Yahoo Finanzas / Nasdaq)",
+    "impact": "medio",
+    "affects": "Anthropic (ANT), Nasdaq-100, CoreWeave (sale del índice)",
+    "u": "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html"
+   },
    {
     "t": "Shopify se dispara un 10 % tras ser elegida mejor idea de 2027 por JPMorgan y el Nasdaq 100 gana 300 puntos (TIKR / FXStreet)",
     "impact": "medio",
@@ -63,6 +69,12 @@
     "impact": "alto",
     "affects": "Bitcoin, ETH y altcoins, mineros, ETF cripto",
     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOGREd0lmZ1NWWXF1SmNmSFE1eU9RNDR3SzlLalJOQ3NMc0EtbXV5eWdjQk5Fd2libnBpNE4wbTc3Tk1GNlBCb3dIdXVMLVVvRVc1SkhfNzVBZFpfbmVwSjhUWGwzb1hjdWpnNWIwQ2VFY0tjY2l0WlVBQjlzNl82Y05jcy1VckZZM0RjWEZ3SnFvWlVUNHEzdU5UQWkzd19VTzZURzVZU0IxQndiOEd6b1B3QllVZVJTNjg5UUJYWWMzWWlEZ2hfUw?oc=5"
+   },
+   {
+    "t": "Los ETF de bitcoin pasan a salidas netas (-86,3 M$ el 11-dic, Fidelity -121,4 M$) tras la subida de la Fed (BeInCrypto)",
+    "impact": "medio",
+    "affects": "Bitcoin, ETH, mineros, ETF cripto",
+    "u": "https://beincrypto.com/fidelity-bitcoin-etf-outflows-fed-hike/"
    }
   ],
   "scenarios": [
@@ -83,6 +95,11 @@
    }
   ],
   "catalysts": [
+   {
+    "d": "2026-12-15",
+    "e": "Posible desbloqueo de acciones de Anthropic tras la OPV (según BigGo Finance; sin confirmar por la compañía)",
+    "imp": "medio"
+   },
    {
     "d": "2026-12-17",
     "e": "Decisión de tipos del BCE (subida del 2,50 % al 2,75 % descontada)",
@@ -162,7 +179,7 @@
   ]
  },
  "crypto": {
-  "summary": "Régimen RISK_OFF 11,5/100: tendencia de Bitcoin 5 (precio < SMA50 < SMA200, SMA200 bajando), 0 de 19 altcoins sobre su SMA200, caída del 51 % desde máximos anuales y momentum en capitulación (5 % de 20 monedas en positivo a 30 días); el funding no tiene datos. Bitcoin rebota un 1,8 % a 44.180 € (47.400 $ según CryptoTicker) tras otra caída de Strategy del 6 % con la Fed restrictiva; el motor marca pánico desde el 7-dic (-19,9 %, 3,2 σ) con 4 de 8 episodios parecidos peor a 10 sesiones, así que con score < 40 toca prudencia."
+  "summary": "Régimen RISK_OFF 11,5/100: tendencia de Bitcoin 5 (precio < SMA50 < SMA200), 0 de 19 altcoins sobre su SMA200, caída del 51 % desde máximos anuales y momentum en capitulación (5 % de 20 monedas en positivo a 30 días); el funding no tiene datos. Bitcoin ronda 44.300 € (+2,5 %) pero los ETF registran salidas (-86,3 M$ el 11-dic) y MARA vende bitcoin para amortizar deuda; el motor marca pánico desde el 7-dic (-19,9 %, 3,2 σ) con 4 de 8 episodios parecidos peor a 10 sesiones, así que con score < 40 toca prudencia."
  },
  "notes": {
   "NVDA": {
@@ -249,10 +266,10 @@
    "confidence": 45,
    "entry": "vigilar",
    "entryConfidence": 40,
-   "watchFor": "Retroceso hacia 100 $ sin pérdida del mínimo de 73,9 $, o confirmación de la entrada en el Nasdaq-100 el 21-dic.",
+   "watchFor": "Retroceso hacia 100-105 $ tras el posible desbloqueo del 15-dic sin perder el mínimo de 73,9 $, o confirmación de la entrada en el Nasdaq-100 el 21-dic.",
    "title": "Anthropic: 121,3 $, +4,7 % antes del Nasdaq-100",
-   "reason": "Salió a bolsa a 83 $ el 18-nov y cotiza a 117,7 $ (+1,3 %), un 42 % sobre el precio de salida (DiarioBitcoin) y un 6,6 % bajo el máximo de 128,3 $ del 4-dic, con RSI 63. Entra en el Nasdaq-100 el 21-dic por la regla de entrada rápida, lo que añade demanda de fondos indexados. Precio/ventas 45 y margen neto -343 % la hacen muy dependiente del crecimiento y del ánimo hacia la IA.",
-   "news": "Entra en el Nasdaq-100 el 21-dic (El Boletín) y TIME elige a Dario Amodei Persona del Año 2026 (La Razón); precio/ventas de 44,9 con margen neto de -343 %.",
+   "reason": "Salió a bolsa a 83 $ y cierra el viernes a 121,3 $ (+4,7 %), un 46 % sobre el precio de salida y un 5 % bajo el máximo de 128,3 $ del 4-dic, con RSI 65. Entra en el Nasdaq-100 el 21-dic por entrada rápida (JPMorgan calcula 12.700 M$ de compras pasivas), pero un posible desbloqueo de acciones hacia el 15-dic podría añadir oferta justo antes. Precio/ventas 44 y margen neto -343 % la hacen muy dependiente del ánimo hacia la IA.",
+   "news": "Cierra a 121,3 $ (+4,7 %) y el 21-dic entra en el Nasdaq-100 con CoreWeave saliendo (Yahoo Finanzas); BigGo Finance avisa de un desbloqueo de acciones hacia el 15-dic; OpenAI planea salir a bolsa a principios de 2027 (Business Insider España).",
    "risk": "Un cierre bajo 100 $ con precio/ventas de 45 y mercado risk-off abriría la puerta a devolver buena parte del 42 % ganado desde la OPV.",
    "thesis": "Ingresos anualizados en rápido crecimiento y demanda empresarial de Claude; entrada al Nasdaq-100 el 21-dic.",
    "breaks": "Desaceleración del crecimiento de ingresos o cierre bajo 73,9 $ (mínimo histórico del 25-nov).",
@@ -265,6 +282,10 @@
     }
    ],
    "sources": [
+    {
+     "t": "Anthropic entrará en el Nasdaq-100 el 21 de diciembre (Yahoo Finanzas)",
+     "u": "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html"
+    },
     {
      "t": "Dario Amodei, CEO de Anthropic, es la persona del año 2026 de la revista TIME (DiarioBitcoin)",
      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWN6SUFieFdMYW5lbG9kRkl1RXY0NkRscXo3OFRYUDdoRmFRRW9vRWFEaDBSMHQ1N1B4UmliWHRVcUU0SnNsOGcxTXNtWmJhU2ZtYUFDWDVid3hLS3d6TVpuNUI3ZVVlNi1EejJZNjVxWmQ4N2k3dWl6a2RoXzFLTmpQRS1aRFhMbHVrMnlNUGtCNUZGdkw1YXJoTzJIWWpZMmdRWGVXaXczb3NkbGdSMmF2R3Vmdw?oc=5"
@@ -310,9 +331,9 @@
    "entry": "evitar",
    "entryConfidence": 60,
    "watchFor": "Recuperar 47.600 € (retroceso 38 % del salto) con el régimen cripto por encima de 25; el BCE del 17-dic es el siguiente evento de riesgo.",
-   "title": "Bitcoin: 44.180 €, rebote del 1,8 % en régimen 11,5",
-   "reason": "Tendencia bajista con RSI 33 y -47 % desde máximos; el motor marca pánico desde el 7-dic (-19,9 %, 3,2 σ): en 8 episodios parecidos 4 estaban peor a 10 sesiones (pRevert 52 %, mediana a 10 sesiones -0,5 %) y solo han devuelto ya un 6 % de la caída. Con régimen cripto en 11,5/100 y Strategy cayendo un 6 % tras la Fed (TIKR), no se refuerza; tampoco se vende por la caída en sí.",
-   "news": "Rebota un 1,99 % el 12-dic pero con tendencia bajo presión (DiarioBitcoin); Strategy cae un 6 % tras la Fed (TIKR) y se mueven 30.000 M$ de direcciones expuestas a la amenaza cuántica (CriptoNoticias).",
+   "title": "Bitcoin: 44.290 €, rebote del 2,5 % con ETF en salidas",
+   "reason": "Tendencia bajista con RSI 33 y -47 % desde máximos; el motor marca pánico desde el 7-dic (-19,9 %, 3,2 σ): en 8 episodios parecidos 4 estaban peor a 10 sesiones (pRevert 52 %, mediana a 10 sesiones -0,5 %) y solo han devuelto ya un 6 % de la caída. Con régimen cripto en 11,5/100, ETF con -86,3 M$ de salidas el 11-dic y Strategy cayendo un 6 % tras la Fed (TIKR), no se refuerza; tampoco se vende por la caída en sí.",
+   "news": "Rebota un 2,5 % a 44.290 € pero los ETF pasan a salidas netas (-86,3 M$ el 11-dic, Fidelity -121,4 M$; BeInCrypto) y TD Cowen recorta su objetivo de 2027 a 104.038 $.",
    "risk": "Un cierre semanal bajo 43.500 € (ya en 43.381 €) abre la caída hacia 40.000 €; define un límite de pérdida.",
    "thesis": "Reserva de valor digital con adopción institucional (ETF y planes 401(k)), hoy sin flujos que la respalden.",
    "breaks": "Cierre semanal bajo 43.500 € o salidas sostenidas de los ETF.",
@@ -325,6 +346,10 @@
     }
    ],
    "sources": [
+    {
+     "t": "Los inversores metieron 769 millones de dólares en el ETF de bitcoin de Fidelity. Luego la Fed subió tipos (BeInCrypto)",
+     "u": "https://beincrypto.com/fidelity-bitcoin-etf-outflows-fed-hike/"
+    },
     {
      "t": "Bitcoin recupera un 1,99 % el 12 de diciembre, pero la tendencia sigue bajo presión (DiarioBitcoin)",
      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVBGYXdpc0lUZWtuNEdFam95ME13ekIwQzd4QWFSMVFXWjVlQ0YxY3NKZHFTNmpfbmZWVjVZRjhRM0FTX3oxMUUyYlR5azQtQVdBNGd3NXM2SGFSeDJLN1p2cXlzRko1d2oxVENZZlFKb2daTFpPcXZGUlVLdDJxZkl1YUFJb1M3WlNvVEtOcW01TlhEUUNSSFhWUUtkM1dUZjB1eG9Dc0hIc2J6OXN6OXZEeGhmVXFLdzNrLURXSVFXZE1tZGhN?oc=5"
