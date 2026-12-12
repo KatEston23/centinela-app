@@ -1,6 +1,6 @@
 {
- "at": "2026-12-11T06:10:30.822241+00:00",
- "score": 11.8,
+ "at": "2026-12-12T06:10:25.125001+00:00",
+ "score": 11.5,
  "zone": "RISK_OFF",
  "guidance": "Defensive market conditions observed; review existing risk controls",
  "components": {
@@ -15,9 +15,9 @@
    "ok": true
   },
   "dominance": {
-   "score": 50,
-   "signal": "NO DATA: Need >= 31 daily dominance points",
-   "ok": false
+   "score": 10,
+   "signal": "DE-RISKING (BTC down, dominance falling); dominance 54.3% (-6.2pts / 30d)",
+   "ok": true
   },
   "funding": {
    "score": 50,
@@ -26,7 +26,7 @@
   },
   "drawdown_vol": {
    "score": 10,
-   "signal": "Drawdown 52.0% from 1y high; volatility elevated (top third of 1y range)",
+   "signal": "Drawdown 51.0% from 1y high; volatility elevated (top third of 1y range)",
    "ok": true
   },
   "momentum_thrust": {
