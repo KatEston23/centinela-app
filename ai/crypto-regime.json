@@ -1,6 +1,6 @@
 {
- "at": "2026-12-12T06:10:25.125001+00:00",
- "score": 11.5,
+ "at": "2026-12-13T06:11:26.701535+00:00",
+ "score": 9.7,
  "zone": "RISK_OFF",
  "guidance": "Defensive market conditions observed; review existing risk controls",
  "components": {
@@ -11,12 +11,12 @@
   },
   "alt_breadth": {
    "score": 10,
-   "signal": "0% of 19 tracked alts above 200DMA (5% above 50DMA)",
+   "signal": "11% of 19 tracked alts above 200DMA (11% above 50DMA)",
    "ok": true
   },
   "dominance": {
    "score": 10,
-   "signal": "DE-RISKING (BTC down, dominance falling); dominance 54.3% (-6.2pts / 30d)",
+   "signal": "DE-RISKING (BTC down, dominance falling); dominance 54.5% (-4.5pts / 30d)",
    "ok": true
   },
   "funding": {
@@ -26,12 +26,12 @@
   },
   "drawdown_vol": {
    "score": 10,
-   "signal": "Drawdown 51.0% from 1y high; volatility elevated (top third of 1y range)",
+   "signal": "Drawdown 50.0% from 1y high; volatility elevated (top third of 1y range)",
    "ok": true
   },
   "momentum_thrust": {
-   "score": 35,
-   "signal": "WASHOUT (contrarian: near-total negative momentum): 5% of 20 coins positive over 30d",
+   "score": 20,
+   "signal": "BROADLY NEGATIVE: 10% of 20 coins positive over 30d",
    "ok": true
   }
  }
