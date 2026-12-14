@@ -1,9 +1,21 @@
 {
- "at": "2026-12-14T07:36:12.203Z",
+ "at": "2026-12-14T13:35:49.961Z",
  "market": {
   "regime": "risk-off",
-  "summary": "El lunes 14-dic las bolsas europeas abren sin rumbo y a la espera del BCE del jueves 17-dic (consenso 2,75 %; Candriam ve hasta el 3 %), tras una semana en la que el S&P 500 cayó un 3,2 % y el Nasdaq un 2,5 % por la subida de la Fed (4-4,25 %) y las dudas sobre la IA. A la presión se suma la caída global de Azure del domingo 13-dic (Storage afectado en decenas de regiones, con IndiGo entre las empresas afectadas) y el desbloqueo de 303 M de acciones de Anthropic el martes 15-dic. El Brent, bajo 85 $ desde el viernes, sigue lastrando a las petroleras, y el bitcoin ronda 47.300 $ con miedo extremo.",
+  "summary": "El lunes 14-dic los futuros de Wall Street rebotan tras la peor semana del semestre (el S&P 500 cierra un 9,6 % bajo su máximo de octubre) con la vista en los resultados de Oracle hoy y de Micron el jueves, y con el BCE el 17-dic (consenso 2,75 %). A la presión se suman la subida de la Fed (4-4,25 %), el desbloqueo de 303 M de acciones de Anthropic el 15-dic (hoy ANT cae un 3,9 %) y las dudas regulatorias sobre Nvidia tras su 10-Q (investigaciones de la SEC, el DOJ y Comercio; arancel del 25 % al H200). El bitcoin (43.524 €) sigue con régimen cripto de 9,7/100, aunque los ETF de bitcoin rompen seis semanas de salidas.",
   "events": [
+   {
+    "t": "Wall Street busca rebotar con Oracle (hoy) y Micron (jueves) tras perder un 9,6 % desde el máximo de octubre (Reuters)",
+    "impact": "alto",
+    "affects": "S&P 500, Nasdaq, semiconductores y nube",
+    "u": "https://www.kitco.com/news/off-the-wire/2026-12-11/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week"
+   },
+   {
+    "t": "AstraZeneca estaría cerca de comprar Rhythm por unos 10.000 M$ (MarketScreener España)",
+    "impact": "medio",
+    "affects": "Farmacéuticas europeas, obesidad y enfermedades raras",
+    "u": "https://www.marketscreener.com/news/latest/AstraZeneca-cerca-de-un-acuerdo-para-adquirir-Rythm-Pharmaceuticals"
+   },
    {
     "t": "El BCE subirá tipos esta semana: consenso 2,75 %, Candriam ve hasta el 3 % (Finect)",
     "impact": "alto",
@@ -33,12 +45,6 @@
     "impact": "alto",
     "affects": "S&P 500, Nasdaq, Dow Jones",
     "u": "https://www.mibolsillo.com/noticias/wall-street-cierra-su-peor-semana-del-semestre-ante-el-endurecimiento-de-la-fed-y-dudas-sobre-la-ia-20261212-0013.html"
-   },
-   {
-    "t": "Los ETF de bitcoin rompen la racha de salidas (+571 M$ semanales), pero los de Ethereum siguen sangrando (CryptoPotato)",
-    "impact": "medio",
-    "affects": "Bitcoin, Ethereum, mineras",
-    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckVROHlMem51SENDRjJzM3g1bFBzU1VyckRLRFZZWmxFTHNUVmxUYnd4Q05PYUItQUtSdnRNZ0RpVlpvXzR1dWhLX010a1pvcmJNbVQwR3RUbU5jRVJwVnJJdlVfaDRzSkdJNFNSZGhlSURrb3NnTE9jSndkRlBmbFVjekZLSW5pUFMtRnN4UmxDRHZwcEJLTUxzSWFVbTBLTUlfOVRWY3RYZw?oc=5"
    }
   ],
   "scenarios": [
@@ -60,6 +66,11 @@
   ],
   "catalysts": [
    {
+    "d": "2026-12-14",
+    "e": "Resultados de Oracle (nube y financiación de centros de datos)",
+    "imp": "alto"
+   },
+   {
     "d": "2026-12-15",
     "e": "Desbloqueo de 303 M de acciones de Anthropic (primer tramo)",
     "imp": "medio"
@@ -68,6 +79,11 @@
     "d": "2026-12-17",
     "e": "Decisión de tipos del BCE (consenso: 2,75 %)",
     "imp": "alto"
+   },
+   {
+    "d": "2026-12-17",
+    "e": "Resultados de Micron (márgenes y cartera de pedidos)",
+    "imp": "medio"
    },
    {
     "d": "2026-12-21",
@@ -108,7 +124,7 @@
   ]
  },
  "crypto": {
-  "summary": "Régimen RISK_OFF con 9,7/100: bitcoin bajo sus medias de 50 y 200 sesiones, solo el 11 % de las 19 altcoins sobre su media de 200 y el 10 % de 20 monedas al alza en 30 días; sin datos de financiación. Los ETF de bitcoin captaron 571 M$ en la semana (fin de seis semanas de salidas) pero los de Ethereum siguen en rojo, y el bitcoin ronda 47.300 $ con miedo extremo (índice 5): prudencia aunque haya rebotes puntuales. Ledger pide mover fondos Taproot por un fallo en versiones antiguas de su app."
+  "summary": "Régimen RISK_OFF con 9,7/100: bitcoin bajo sus medias de 50 y 200 sesiones, solo el 11 % de las 19 altcoins sobre su media de 200 y el 10 % de 20 monedas al alza en 30 días; sin datos de financiación. El bitcoin (43.524 €, -22 % en 30 días) sigue en pánico estadístico tras la caída del 20 % del 7-dic y los ETF de bitcoin rompen seis semanas de salidas, mientras en Ethereum Binance y los ETF siguen vendiendo y el éxodo de 2.200 M$ de staking deja 27 días de espera (Cryptonews): prudencia aunque haya rebotes puntuales."
  },
  "notes": {
   "NVDA": {
@@ -118,8 +134,8 @@
    "entryConfidence": 70,
    "watchFor": "Cierre mensual por encima de 124,5 $ y un 10-Q aclarado sin multas materiales; hasta entonces, esperar.",
    "title": "Nvidia: 10-Q retrasado y pérdida de la subida de Huang",
-   "reason": "Fase bajista (-46 % desde máximos, -26 % en 30 días) y el titular de fondo es negativo: el 10-Q presentado con retraso reconoce debilidades materiales de control interno y la empresa admite investigaciones sobre exportaciones. El PER de 13,5 con ventas +93 % es barato, pero con el precio (128,3 $) a solo un 3 % del nivel que rompe la tesis, conviene recortar una parte en vez de aguantar todo.",
-   "news": "La acción (128,3 $, +1,6 %) sigue sin recuperar la subida de Huang: Cathie Wood continúa vendiendo y la prensa cuestiona el gobierno corporativo de la junta («Huang, el paciente cero», TIKR). El 10-Q retrasado admite debilidades materiales de control y hasta 668.000 M$ en compromisos (cifra de una sola fuente: verificar en la SEC); StoneX recortó su objetivo a 200 $. Resultados fiscales a finales de febrero de 2027.",
+   "reason": "Fase bajista (-47 % desde máximos, -24 % en 30 días) y el titular de fondo sigue siendo negativo: el 10-Q confirma probes de la SEC, el DOJ y Comercio, una citación de gran jurado y multas por exportaciones «razonablemente posibles y materiales». El PER de 13,5 con ventas +93 % es barato, pero con el precio (127 $) a solo un 2 % del nivel que rompe la tesis (124,5 $), conviene recortar una parte en vez de aguantar todo.",
+   "news": "La acción (127 $, -0,4 %) sigue 47 % bajo máximos: el 10-Q revela probes de la SEC, el DOJ y Comercio, una citación de gran jurado, ocho demandas de accionistas y un arancel del 25 % al H200 con un cargo de 400 M$ (The Next Web, StockAnalysis). Hoy Bill Ackman dice evitar la acción y Trump admite «siempre hay límites» a su apoyo a Huang (TIKR). Resultados fiscales a finales de febrero de 2027.",
    "risk": "Una multa o restricción a las exportaciones a China, o un cierre mensual bajo 124,5 $, puede abrir una nueva caída.",
    "thesis": "Centros de datos con ventas +93 % y BPA +130 %, margen neto del 62,5 % y foso de software CUDA; cotiza a PER 13,5 frente a un máximo de 52 semanas de 243 $.",
    "breaks": "Multas o hallazgos materiales de exportaciones en las investigaciones, o un cierre mensual bajo 124,5 $.",
@@ -127,16 +143,16 @@
    "catalysts": [],
    "sources": [
     {
-     "t": "Nvidia cae por debajo de 125 $ y pierde toda la subida tras el regreso de Huang (Demócrata)",
-     "u": "https://democrata.es/economia/nvidia-cae-por-debajo-de-125-dolares-y-pierde-toda-la-subida-tras-el-regreso-de-huang"
+     "t": "Nvidia revela investigaciones de la SEC, el DOJ y Comercio en su 10-Q retrasado (The Next Web)",
+     "u": "https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury"
     },
     {
-     "t": "Cathie Wood sigue vendiendo Nvidia mientras la acción devuelve su rally del 31 % (BeInCrypto)",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TWjVwNVQ0MFJDMFBzZ2NWMVA1SlpoOEtfdjFvUUx6UFA1VWlXdVg4Y3M5U2ZhOE1hYUMzd2tFS1FtaG9MR20wSUthMUdmXzFzSllxdVBRV2x6WWdqbU5rbFNfTGstLTYtUjdVeURKOXF3V1IySUVv?oc=5"
+     "t": "Nvidia, 10-Q: pocos envíos del H200 a China, arancel del 25 % y cargo de 400 M$ (investingLive)",
+     "u": "https://investinglive.com/stocks/nvidia-s-10-q-small-print-few-china-h200-shipments-a-25-tariff-hit-and-a-0-4bn-charge"
     },
     {
-     "t": "Nvidia: «el paciente cero» de sus problemas, según Rampell; la junta tiene un problema (TIKR)",
-     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMUI4eDlnNzZWdWx2WXVLc2s3dS1OQkZiZldIcWRSQ2hvOElJZVJSTFhsX0ZLX3hhMXpiSGZfeFBRajMtY29PMkZ1aDNvci1DUmN3MWRYak9OTnZSTmRIa1lQUFFfSFBqc3lZYUU3WmxHTFZEaEcwaHhKSnJWVF8xR1NiTEI5NkRNUHE3WG5DOEVDdHpySE5PT1pxN1ljcDR6NncwZHY2eTM0NlJwUTRLQzg0ZmZsaXdyTXVDSjZCdlo5Vm1rcE55d2liMTRrZ09UWEFGRQ?oc=5"
+     "t": "Nvidia: citación del gran jurado, posibles multas de exportación y 8 demandas (StockAnalysis)",
+     "u": "https://stockanalysis.com/news/nvidia-10-q-grand-jury-subpoena-export-fines/"
     }
    ]
   },
@@ -147,8 +163,8 @@
    "entryConfidence": 55,
    "watchFor": "Que aguante un cierre semanal por encima de 440 $ (hoy 441,5 $) o que Azure confirme crecimiento en los próximos resultados.",
    "title": "Microsoft: caída global de Azure con la acción en 440 $",
-   "reason": "Corrección en tendencia alcista (-20,6 % desde máximos, RSI 32, -15 % en 30 días) por las dudas sobre la burbuja de IA y OpenAI, ahora con el fallo global de Azure del 13-dic como ruido adicional. Con PER 23 y BPA +36 % la valoración es razonable, pero el precio (441,5 $) está justo sobre el nivel de ruptura de 440 $.",
-   "news": "Azure Storage sufrió una caída global desde el 13-dic (~17:30 UTC) que afectó a decenas de regiones, con IndiGo cancelando vuelos; Microsoft la atribuye a un componente de software y descarta un ciberataque. Antes, Gensler hablaba de «burbuja» de IA y se estimaba la valoración de OpenAI en 1,1-1,2 billones.",
+   "reason": "Fase de corrección (-21 % desde máximos, -16 % en 30 días, RSI 31) con la acción (438 $) ya por debajo del umbral de 440 $ de la tesis y una segunda caída de Azure en un mes (domingo 13-dic: IndiGo canceló más de 250 vuelos). El PER de 22,9 con ventas +17,9 % y margen del 41 % es la valoración más baja en meses, pero conviene esperar a que cierre la semana antes de decidir.",
+   "news": "Azure sufrió el domingo 13-dic su segunda caída global en un mes, con IndiGo cancelando más de 250 vuelos en India (Aviación Digital, The Officer); Microsoft la atribuye a un componente de software y descarta un ciberataque. Hoy pide acelerar la regulación de la IA (Estrategias de Inversión).",
    "risk": "Cierre semanal bajo 440 $ o frenazo del gasto en IA de empresas.",
    "thesis": "Azure e IA con ventas +17,9 %, margen neto del 41 % y BPA +36 %, con dividendo creciente (0,79 %).",
    "breaks": "Ventas por debajo de +14 % en el próximo trimestre o cierre semanal bajo 440 $.",
@@ -310,7 +326,7 @@
    "watchFor": "Retroceso hacia 146-150 $ (cierre previo al salto del 11-dic, 146 $) sin perder 132 $.",
    "title": "Shopify: +10 % por ventas récord del Black Friday",
    "reason": "Tendencia alcista (puntuación técnica 93) y salto del 10,3 % el 11-dic, con 87,4 M de títulos frente a una media de 9,7 M, por ventas del fin de semana del Black Friday de 18.100 M$ (+24 %), la mejora de Morningstar y el impulso de las compras con agentes de IA. Tras +6,7 % el 7-dic, la valoración (PER 94, precio/ventas 14) está estirada y el RSI sube a 61: mejor esperar retroceso que entrar ahora.",
-   "news": "Ventas de mercancía de 18.100 M$ en el fin de semana del Black Friday (+24 % interanual), Morningstar mejora el foso competitivo y Meta amplía su agente de compras con IA en Europa.",
+   "news": "Shopify sube un 10 % tras entrar en las tres mejores ideas de JPMorgan para 2027 (objetivo de 200 $ según Goldesel) y tras el lanzamiento en la UE del agente de IA Muse de Meta; cotiza a unas 70 veces beneficios futuros (TIKR, XTB). Cierra en 161 $, a un 11 % de su máximo de 52 semanas (180,9 $).",
    "risk": "Devolver el salto del 11-dic si el Nasdaq vuelve a caer con la Fed al alza.",
    "thesis": "Comercio electrónico con ventas +32 % y expansión de pagos.",
    "breaks": "Ventas por debajo de +25 % o cierre bajo 132 $ (SMA200).",
@@ -318,16 +334,12 @@
    "catalysts": [],
    "sources": [
     {
-     "t": "Mercado hoy, 11-dic: Shopify sube por las ventas navideñas y el crecimiento (Yahoo Finanzas)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-221342622.html"
+     "t": "Shopify se dispara un 10 % por ser la apuesta de JPMorgan para 2027 (TIKR)",
+     "u": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts"
     },
     {
-     "t": "Shopify entre los líderes del Nasdaq-100 con el rebote tecnológico (Unusual Whales)",
-     "u": "https://unusualwhales.com/news/shopify-stock-jumps-nasdaq-rebound-sales-tax-2026-12-11"
-    },
-    {
-     "t": "Shopify sube porque Meta amplía su agente de compras con IA en Europa (Benzinga)",
-     "u": "https://www.benzinga.com/trading-ideas/movers/26/12/63927245/shopify-stock-rises-as-meta-expands-ai-shopping-agent-in-europe"
+     "t": "Shopify: JPMorgan mantiene «Top Pick» con objetivo de 200 $ para 2027 (Goldesel)",
+     "u": "https://goldesel.de/aktien/news/shopify-a-aktie-jpmorgan-bleibt-top-pick-und-nennt-200-dollar-als-kursziel-fur-2027"
     }
    ]
   },
@@ -393,7 +405,7 @@
    "watchFor": "Esperar al desbloqueo del 15-dic y a la entrada en el Nasdaq-100 del 21-dic: comprar solo si retrocede hacia 110 $ sin perder 73,9 $.",
    "title": "Anthropic: desbloqueo de 303 M de acciones el 15-dic",
    "reason": "Sube un 4,7 % hasta 121,3 $, a un 4 % del máximo de 128,3 $, tras las primeras recomendaciones de la banca (Jefferies Buy con objetivo 165 $, Bernstein SocGen Outperform 140 $, pero HSBC Hold con 90 $). El martes 15-dic quedan libres 303 M de acciones y los fondos indexados compran por el Nasdaq-100 el 21-dic: choque de oferta y demanda que suele terminar en «vender la noticia». Precio/ventas 46 y margen neto -343 % no dejan margen de error.",
-   "news": "La acción cae algo fuera de horario ante el desbloqueo de 303 M de acciones del 15-dic (hay más tramos en enero y febrero). Jefferies (165 $), Bernstein (140 $), BMO (150 $) y Evercore (160 $) inician con compra; HSBC (90 $) y CLSA (105 $) con mantener.",
+   "news": "La acción (116,9 $) cae un 3,9 % hoy a un día del desbloqueo de 303 M de acciones del 15-dic, aunque BMO fija objetivo de 150 $ (titular de Yahoo Finanzas; otras casas: Needham 150 $, Wolfe 135 $). La entrada en el Nasdaq-100 está prevista para el 21-dic según un análisis (no confirmada por Nasdaq) y otro tramo de 1.700 M de acciones se libera tras los resultados de 2026.",
    "risk": "Perder 73,9 $ (mínimo del 25-nov) o una desaceleración de ingresos.",
    "thesis": "Ingresos anualizados en rápido crecimiento y demanda empresarial de Claude; entrada al Nasdaq-100 el 21-dic.",
    "breaks": "Desaceleración del crecimiento de ingresos o cierre bajo 73,9 $ (mínimo histórico del 25-nov).",
@@ -412,16 +424,16 @@
    ],
    "sources": [
     {
-     "t": "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo (Investing.com España)",
-     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMnd3dG5kS0lFTzhVQ1l3RVkxYzdYXzNkODV5N1BpWXE0bWdJVnd3NHdZSHJKVVowTWw5bVg5UHY5bHdtMFVFZ2dUV2RPZ2E0SzBqeGdWZXA1am5jZHc0ZTQxNFdqMzBMajY4enNCVVVNd0NzTWZyTXNSb1phU29kM1BYZ1haYng5X3UzQWZkd0ljVmx3QWs1eEtqUVRWMnR0czZqQnBwQVVadFl6MXBOY3RPSTZ1Z0JvanU0bUZldVp0R1R4bFN5Mi1ZNmNfZTdubmc?oc=5"
+     "t": "Acciones de Anthropic caen ante el vencimiento de restricciones de venta; BMO fija objetivo de 150 $ (Yahoo Finanzas)",
+     "u": "https://es.finance.yahoo.com/"
     },
     {
-     "t": "Jefferies inicia Anthropic en compra con potencial del 36 % (Investing.com)",
-     "u": "https://investing.com/news/analyst-ratings/jefferies-initiates-anthropic-stock-at-buy-sees-36-upside-93CH-5084354"
+     "t": "Se desbloquean 303 M de acciones de Anthropic: ¿cuántos insiders venderán? (The Wealth Advisor)",
+     "u": "https://www.thewealthadvisor.com/article/303-million-anthropic-shares-are-about-unlock-how-many-insiders-will-cash-out"
     },
     {
-     "t": "Anthropic: fechas clave de la entrada al Nasdaq-100 y del desbloqueo (Admiral Markets)",
-     "u": "https://admiralmarkets.com/analytics/traders-blog/anthropic-stock-nasdaq-100-inclusion-lock-up-key-dates"
+     "t": "El desbloqueo de Anthropic, prueba para su rebote del 43 % tras la OPV (NAI500)",
+     "u": "https://nai500.com/blog/2026/12/anthropic-lockup-expiry-presents-a-critical-test-for-its-43-post-ipo-rebound/"
     }
    ]
   },
@@ -518,7 +530,7 @@
    "watchFor": "Anuncio oficial de la compra de Rhythm (≈10.000 M$) y reacción del precio sin perder 174 $.",
    "title": "AstraZeneca: ultima comprar Rhythm por 10.000 M$",
    "reason": "Recuperación tras un mínimo (-12 % desde máximos, RSI 54): el FT informa de que ultima la compra de Rhythm Pharmaceuticals por unos 10.000 M$, con financiación bancaria. PER 26, ventas +7,3 % y BPA +17,4 % hacen que el acuerdo sea la clave para acelerar el crecimiento.",
-   "news": "Los datos a largo plazo respaldan Calquence en la leucemia linfocítica crónica (MarketScreener, 14-dic); el FT informa de que ultima la compra de Rhythm por 10.000 M$ con financiación bancaria.",
+   "news": "AstraZeneca estaría cerca de comprar Rhythm Pharmaceuticals por más de 10.000 M$: según el WSJ ofreció 124 $ por acción y una propuesta no vinculante llegó a 134 $ con hitos; Rhythm sube un 28 % (110,68 $, unos 7.600 M$ de capitalización) y ni AstraZeneca ni Rhythm lo han confirmado. RBC mantiene recomendación de compra.",
    "risk": "Pagar demasiado o endeudarse en exceso con el crecimiento de ventas en solo +7,3 %.",
    "thesis": "Cartera oncológica (Imfinzi, Enhertu) con aprobaciones frecuentes y BPA +17,4 %.",
    "breaks": "BPA creciendo menos del +10 % o cierre bajo 174 $.",
@@ -526,16 +538,16 @@
    "catalysts": [],
    "sources": [
     {
-     "t": "AstraZeneca ultima la compra de Rhythm por 10.000 M$, según el Financial Times (MarketScreener)",
-     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRGNBdThSbXU0N0dacjlERmdqZEhhRFNBS2p6eGRWN0w0eFdaWmJRR1FYZHRCWUU1WDJSVXk3aGNzODdpdHpZdmhLVGdiWkt6M2ppaTJTbVNXVzFDZ1QyRktkNWF0Mjh6QlAxMWgtZXJXcG95TXBWZVRZWERSb09KLUt2QkczZWY4aUdpanptYlhKUDhneU5zMUU4aXhWYVZmazNpSzJDVTQwR2gwY29YWXdVSlYxeUtpVTZfZTRqVXl3S1BoRjkwUHBTSlNIZEprVW5qZHkzVy1MZjNnZlQ2YnZzQnotc2lTWjhZWg?oc=5"
+     "t": "AstraZeneca, cerca de un acuerdo para adquirir Rythm Pharmaceuticals (MarketScreener España)",
+     "u": "https://www.marketscreener.com/news/latest/AstraZeneca-cerca-de-un-acuerdo-para-adquirir-Rythm-Pharmaceuticals"
     },
     {
-     "t": "AstraZeneca estudia la compra de Rhythm por 10.000 millones de dólares (Investing.com)",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQU5SeVk3anBPSEgwSUgzbk1fSWNWZ205S01UblBlUWhfRl9PMnY5eFRXb19jdzlpUk4yQmJTUWhwMlNUZ1UzYTh4NWVHV0VLMGRjNDJJc2x0V3lWcDZDVXBiN1R2WUtYVFJ0My1EdWZjdF9Xb014QnhzSC16ZXJGc1lOcnRCbURXNmRPM1VHWGR3NGp0Qi0wN3NWVC1LWk80S3J3SG5oWWVpWFhONWpzVjlzSW8xMjRLNTd2dA?oc=5"
+     "t": "AstraZeneca presenta una oferta de 10.000 M$ por Rhythm, según el WSJ (investingLive)",
+     "u": "https://investinglive.com/stocks/astrazeneca-makes-10-billion-offer-for-obesity-drugmaker-rhythm-wsj-reports/"
     },
     {
-     "t": "Los datos a largo plazo respaldan Calquence de AstraZeneca en la leucemia linfocítica crónica (MarketScreener España)",
-     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQnZ0eFRWalpoQ3FXTkJRUmExZFg4X0lWUUJqVHExM2tUZ0FneVVtUXVtWk9Lb19ORERVWHB4XzNKWXlLMmFobTItOHZhWnpQQnludDRDaHNZcWU4LUxlQV9UM1g0NjNvRHBGeU5HRkhQWUtyWlFCNmpvdzdpM3BRenRybVpmOGl4Mllya2JrcUJoM3RmcVdweC1VT2NXVVZrcUQ4bDJnLXE5a2UyZ1pTYzdNdHZ6NXpGZ3NueE1RWHFzQV9CTlR6TW9DZHZKR3Q3anFmLWtXMk92ZUd5T1Vod09nUQ?oc=5"
+     "t": "AstraZeneca sopesa una oferta de 10.000 M$ por Rhythm (Finimize)",
+     "u": "https://finimize.com/content/astrazeneca-weighs-a-10-billion-bid-for-rhythm-pharma"
     }
    ]
   },
