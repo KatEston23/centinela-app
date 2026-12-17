@@ -1,74 +1,64 @@
 {
- "at": "2026-12-17T13:37:08Z",
+ "at": "2026-12-17T21:36:40Z",
  "market": {
   "regime": "neutral",
-  "summary": "Wall Street prolonga el rebote de la IA: los futuros del Nasdaq suben casi un 2 % por segundo día y los chips lideran a la espera de Micron (MarketScreener, Quartz). Hoy el BCE sube 25 pb los tipos al 2,75 % (EFE, El Economista) y las bolsas europeas ganan terreno; el Ibex 35 recupera los 18.800 puntos. La Fed subió el 9-dic al 4–4,25 % y anticipa dos alzas más en 2027 (Business Today). En cripto, Bitcoin sigue en régimen de riesgo (21/100) con cuatro sesiones de salidas de ETF.",
+  "summary": "Wall Street se dispara: el Nasdaq sube cerca de un 4 % por el rally de chips liderado por Nvidia, tras la comparecencia de Lutnick sin pruebas incriminatorias (TradingView, CNN en Español). El BCE sube 25 pb hasta el 2,75 % con tono moderado (RTVE, BBVA Research) mientras los bonos del Tesoro escalan (MarketScreener). Bitcoin pierde atractivo frente a bonos que rinden cerca del 5 % y el régimen cripto sigue en 21/100.",
   "events": [
    {
-    "t": "El BCE sube los tipos 25 pb hasta el 2,75 % por la inflación (EFE)",
+    "t": "El Nasdaq sube cerca de un 4 % con los chips liderando (TradingView)",
     "impact": "alto",
-    "affects": "Bancos europeos, bonos, euro y valores de crecimiento",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclBVdGc3OTZJRE5qdEFfUFMtX1BBYnJILVlGUUY4T1pUbERMVENyRTVxNmhobXNpUi0xYlpIU3FFd3N3SFM0bl9MbkJoSkhLTmdUYzJuOUcyZndJN2MzZkFscGdOc1Z3NFhUeGdSNGw3LU1qMGctUkc1NE1xem15NVdoa2d4MmFaSXBMbHI3NVlrQVllNXoyMlhVWmRfOTF2QkRj?oc=5"
+    "affects": "Semiconductores, tecnología y IA",
+    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByNXozaDVfUEtMQlJFX0dheTBqczk5dVlIcHpjSjhSajlWNFRrcnp1SnlSamNONHQtcjl5QU1Ta3FUcTI3Q0xZMFliVjFkcGRNYThkZGNIYkU5NlBVcFVla0FaNUVSMXZ0akxmWlVxZnJPN1Z0WG00?oc=5"
    },
    {
-    "t": "Los futuros del Nasdaq saltan por segundo día con los chips liderando antes de Micron (Quartz)",
+    "t": "El BCE sube los tipos 25 pb hasta el 2,75 %, el nivel más alto en casi dos años (RTVE)",
     "impact": "alto",
-    "affects": "Semiconductores, nube e IA",
-    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GQi1weUhyQWxUVXdSSmZhV3l6dUFFVWJ4bUZSMEp0SVhOelU1eVNVS3VTUTZ0Rk9uSXRManZsVnpWaEh1SVJHWFM0Q0JiMF9ObDFLMURRc25TMzNYaHpyMjN4RDR4eGNzT21jZ3VRd2RPclJwTU5aRw?oc=5"
+    "affects": "Bancos europeos, bonos y euro",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSkJtTlJLUHRGaGpIQkE0SGNtX2E4SE5VcDBVdjZnNkJ1bF96aW1uckFadHpESWZoSDlXSHhjQVFmTEUtejZfSTVJZ0VMck5majJmOVBISl9aWUtuRjM5NHV2aHlfR1BxZVFKeDNQdkE5S05NTFI4NFlfT1RMUmRHak9kU2tKbUlnaC1Na1h0b0FUdklhT2ZjckUyVEsyR2VWRU5UTWduQUFHbTBnYVhNUEtsM3Z4dWkyVDNzZy1GdEpvanlIMzRsZUZBQQ?oc=5"
    },
    {
-    "t": "La Fed subió los tipos el 9-dic al 4–4,25 % y anticipa dos alzas más en 2027 (Business Today)",
+    "t": "Nvidia repunta hasta un 10 % tras la comparecencia de Lutnick (Vozpopuli)",
     "impact": "alto",
-    "affects": "Bolsa en general, valores de crecimiento, bonos y cripto",
-    "u": "https://www.businesstoday.com.my/2026/12/10/wall-street-barely-budges-after-fed-hikes-rates-signals-two-more-in-2027/"
+    "affects": "Nvidia, AMD y semiconductores",
+    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZXpSRlBPVmpOTUJtXzNlV21xUDVQTzkycGZCTEo5cS1OUUJLcFhUOEtRa21pMjBGNnB2UkNPYzZ4ajZ2emVvc1REQkdDaUtuQ1d6eVM0UFk5QmZ5SloxVFJCM3BhUlQ2NENueDU3N3hVeUM5cWpfVXVsUlAwUGtkWldMV2dEUTFOOFo5TEJBd2FaYU5fRktSdDhKZDQ3NTJtb1FMbmxWczRQWVRPcU1qendkTGFfNUR3VTVTTHJvT2hNUENfTk1PT1NjTG9leTNHLTZZblpKaV85UkV0a2hlYm5jY2Uweml4S0Z2QlpiVENUQWhjelVqUlVR0gH_AUFVX3lxTE10WmpHcXBqeDNPR1VUdEdKYkJkNDBHUW5hQTdrWjdfUkRIcmVua3NLRUZ2N2dMeWxtQ0tMaDNhR1BqYm51b2hweElSSTZQaTNIRWhiWlhXY0Z6TFotMzZHSTlTZk9IUlhmUnllSG9qSnp0dkI5OHhaOWJvemtsajZEeWFoY0xOdmFVYWozMk83VjR2cEV5YWN4cVdrN3I4YlBMTFZCVGtpbnh4V09nMGh1LW9NR1Q4My1FNVhQMTB4WnVxanU5WDVCSWdsRGRZTks3ZTZGOHNsYUN6UFVGbnFvZlpFWTNlQ0N1U01RRlpIY2pIYUI5UXBPaFZobEJOaw?oc=5"
    },
    {
-    "t": "Se disparan las salidas de ETF de Bitcoin durante cuatro sesiones, con récord en el fondo de BlackRock (TradingView)",
+    "t": "Los chips impulsan Wall Street en plena escalada de bonos del Tesoro (MarketScreener)",
     "impact": "medio",
-    "affects": "Bitcoin, Ethereum y Strategy",
-    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NYklzWGNIbmFaWGcxeXVlOFlEQm1PeUczeG15aTNuRDZUNm9LQkItc2hFUjFRQ3JWaHkyOWVDSkhQYUtjaUVnb21iTkN6SzBhQ0dQYkpQdktKdDlDZDhWdlhtQTlvQUZQUVdTQw?oc=5"
+    "affects": "Tecnología y bonos",
+    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSlJ2MnU1dlR1QnlWeHFrX0dGQ2I4bUM3eW1PdHB3T1FfMnJKU1JoT3Nzc094UnNYNVNXZWVjUnNJOFlHUzZaM0oya3FzLXFsQjUweXpPcFNFXzB1UUkwVUxXX0xiVXMtRU83NHRaWlpnTkVrVlNTVHRTeUhzSlRSd204aVFyZGtVelhFanpTdFJVVDF1SlEtYUp4NV9sTFM3MjRBc3B3UGZ2VGZNZWRkN00tMEdDR2JxY0dCd1NsOGZHeVFoTTNKXzJYQW1rZzQ0X0NCZnczU2tOVGM?oc=5"
    },
    {
-    "t": "Stellantis aplaza pagos a proveedores y cae con temores de producción (MarketScreener España)",
+    "t": "Bitcoin pierde atractivo frente a bonos de EE. UU. cercanos al 5 % (Bloomberg Línea)",
     "impact": "medio",
-    "affects": "Automoción europea y proveedores",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMi1kR0RhUWRPSy1wS3R1RHNEb3lfRkFIYTFEVWpEbGN6bk1CTXdIdHgzOHNRc3hxZEZIUW5tU3J1clkyVzFwQUdETzduUGlYN3VXc21lVlJHcktfTXNvcGF1azJweEdqdlpvaHQ4S1BnRHo5ejJ4eUJ0bWpTdDZDUnc0UVp0cDlVVThfT0Rxamo1N2piVEdtUVVoYmFPRXZrVlJ0N2xLeXl5QXZQendESm00VzM1bU0tajZHTg?oc=5"
+    "affects": "Bitcoin y cripto",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORkViUWF5cWktQTFWQ0JORlFmQng0MkZOTkZQbW1ET2lYZnA2YUc0N1FpYy1raHRwUXdRRDF0OTlOcmRZdHV6b01sa2R0b3FjWU9NMjVZWEVJZWhodURKU3c3N3RTUEVXcVBqVkNIcFh5RkNTUjBNQnh2R3hHZjdFTFdXREpUNzYweHlvaV8xRjJnT0FSdHVlVmNDMGZTRFRxQnFhZl81S3BpVzg4QUZBdERUQmIwWGZ3Z3hHRV9ZVG9YajZ5ZFY2YdIB3AFBVV95cUxNRTEwMUFzNnZmdGdHaWtvQnVwYXAteE01bWphQmFHemJQNjZkQkhJMC01N3FYaXVDcnhxWU1jQ0l0bDluM2R3bmhadm5wNUJPZEhmaTA1dC16cHRFWkx4eWRNdng1U19sTUlDTl9nQ1pyYlNOQW5uT2FnWXVVbGJYam40aC1JWWlfMzdKdWxhdkdXTHJ3Xzg2anh0ZjZHcFNlN3A2VXFjcmtkRjdpUTFWejdPUVhSdU5YbVltZzZlcl8ySDBMQTVmSkZZWUhqOHZhQTFRT3dZTTlJN2dX?oc=5"
    },
    {
-    "t": "Anthropic supera a Meta y Tesla y negocia 17.000 M$ para comprar chips de Nvidia (Cryptonews, Business Insider)",
-    "impact": "medio",
-    "affects": "Nvidia, semiconductores y centros de datos",
-    "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvTV84ZFFqbUhGMGtERUVabG92Z2c4c21HUkdQYWhJbnBTdE1MYnFJRlZZS1dHR3dmaDVzY3VxS1dheXVfbWxzdWdHOHBJdmlrampMVlctWjRfel9Z?oc=5"
+    "t": "El robo de cripto alcanza un récord de 10.000 M$ en 2026 (CoinMarketCap)",
+    "impact": "bajo",
+    "affects": "Cripto y exchanges",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDdKYS1iUHhoR0s2dG1XTTdHUmNYQjc1azFqRkJ0OEhsNEw3RUxIUUs2WERmdnpHdFpIZkE4NVFaNlpIa1IxenBjN01mZUoyQVdYMnczYlNJMmRMU21rVExOODAyLU55NzdzaTlEYUtoNUNfRnVFbWxBMHp1VTNpc056N2RZcmJrLUFReVNiLWhhNVI5OW1v?oc=5"
    }
   ],
   "scenarios": [
    {
-    "name": "Rebote de IA con tipos bajo control",
+    "name": "Rebote de IA sostenido",
     "prob": 40,
-    "effect": "El BCE sube 25 pb sin sorpresas hawkish y los chips siguen liderando con el Nasdaq cerca de +2 %."
+    "effect": "El rally de chips continúa mientras los tipos del Tesoro no suban más."
    },
    {
-    "name": "Lateral entre tipos al alza y petróleo",
+    "name": "Lateral entre tipos y petróleo",
     "prob": 35,
-    "effect": "Con la Fed subiendo en 2027 y el crudo en alza, el mercado oscila sin dirección hasta fin de año."
+    "effect": "La subida de rendimientos y la tensión en Ormuz frenan el rebote."
    },
    {
-    "name": "Giro hawkish y caída de riesgo",
+    "name": "Giro de riesgo por bonos",
     "prob": 25,
-    "effect": "Un BCE más duro o la inflación por petróleo hunden los valores de crecimiento y las cripto, que ya están en riesgo."
+    "effect": "Rendimientos cerca del 5 % hunden los valores de crecimiento y las cripto."
    }
   ],
   "catalysts": [
-   {
-    "d": "2026-12-17",
-    "e": "Decisión de tipos del BCE (subida de 25 pb al 2,75 %)",
-    "imp": "alto"
-   },
-   {
-    "d": "2026-12-17",
-    "e": "Decisión de tipos del Banco de Inglaterra",
-    "imp": "medio"
-   },
    {
     "d": "2026-12-21",
     "e": "Anthropic (ANT) entra en el Nasdaq-100",
@@ -81,7 +71,7 @@
     "ticker": "",
     "market": "Por determinar",
     "revolut": "desconocido",
-    "note": "Un reporte apunta a una salida a bolsa en la primavera de 2027, pero algunos bancos muestran cautela; sin fecha ni precio confirmados.",
+    "note": "OpenAI crea un puesto para acercarse a inversores minoristas antes de su posible salida a bolsa (DiarioBitcoin); un reporte apunta a la primavera de 2027, sin fecha ni precio confirmados.",
     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdjlRSU92VFBuQUxQbWRBX212Z0RUcTFFeTZnNmRwSThScWpFcm9GNDMwbVJkbXJQX3cyOHQxU29UTW5IaXpfYWhVMlFQclhRdlBCMERrelE5QXlMVDlyNEFRcDdfNWt4ak40SlFsOEJCVDBJU3Y0WTVaS0l4T2tpS3BXYy10eEY0bmc1LWIzSF9XUWZJOHpwdXk0SHBwdDY3OG42LWhjeXlmUUN4NGswemJRTUd2NDli?oc=5"
    },
    {
@@ -89,7 +79,7 @@
     "ticker": "ANT",
     "market": "Nasdaq",
     "revolut": "no",
-    "note": "Debutó el 19-nov a 83 $ y hoy cotiza a 135,1 $; no figura en la lista de acciones de Revolut y Coinbase ofrece exposición tokenizada fuera de EE. UU. (DiarioBitcoin).",
+    "note": "Debutó el 19-nov a 83 $ y hoy cotiza a 137,4 $; no figura en la lista de acciones de Revolut (DiarioBitcoin).",
     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOajJwVUdxQ0Y4SzhjMWczOW5EcTA5bnhGU0pmejJDRXlFd2h2RF9rc3hFRHdxV3V0SndPbXVHWkpOQXVfOWZQUEJhbjVzQ3FOZjFnSUF2aWRqOXhVNVczZk9LTXZVZVRXTDhLOHNWRURoY3ZiMjFRclB4U2U5Z2pKVHR5b0lrVC00WGhCM0FGS1VaYnRwUHY3enpCVlBuTEV2bV9fSThWQTdWdTlacVRVSXBLUHFSUk9CRzJWektaRmt0bkhjLWMyWWFpRHR0Z1BZY2sxRUxLOEFRX0ht?oc=5"
    },
    {
@@ -103,7 +93,7 @@
   ]
  },
  "crypto": {
-  "summary": "El régimen cripto marca 21/100 (RISK_OFF): Bitcoin en pila bajista (5/100), 0 % de 19 altcoins sobre su media de 200 sesiones y drawdown del 53,5 %; solo la financiación (75/100) está neutra y el momentum en «washout» (35) apunta a agotamiento. Los ETF de Bitcoin suman cuatro sesiones de salidas con récord de BlackRock (TradingView) y USDT supera a Ethereum en capitalización (Cryptonews): prudencia hasta que el régimen supere 40."
+  "summary": "El régimen cripto marca 21/100 (RISK_OFF): Bitcoin en pila bajista (5/100), 0 % de 19 altcoins sobre su media de 200 sesiones y drawdown del 53,5 %; la financiación (75/100) está neutra y el momentum en «washout» (35) apunta a agotamiento. Bitcoin pierde atractivo frente a bonos cercanos al 5 % (Bloomberg Línea) aunque rebota; prudencia hasta que el régimen supere 40."
  },
  "notes": {
   "NVDA": {
@@ -111,55 +101,51 @@
    "confidence": 45,
    "entry": "vigilar",
    "entryConfidence": 40,
-   "watchFor": "Que aguante el mínimo de 52 semanas (119,1 $) y se aclare la comparecencia de Lutnick ante el Senado sobre exportaciones de chips.",
-   "title": "Nvidia rebota un 4,8 % pero sigue un 46 % bajo máximos",
-   "reason": "Fase de tendencia bajista: cotiza a 129,2 $, un 46 % bajo máximos y por debajo de sus medias de 50 (175,8 $) y 200 sesiones (199,1 $), con un rebote del 4,8 % hoy dentro del repunte de chips del Nasdaq. Los titulares siguen cargados por el escándalo del CEO Jensen Huang (Cryptonews) y la venta de acciones de un directivo por 3,92 M$ (Investing.com). El PER de 12,7 con ventas +93 % y margen neto del 62,5 % es muy bajo para su historia, pero mientras la tendencia sea bajista no toca reforzar ni vender en el suelo.",
-   "news": "Marketscreener se pregunta qué hace falta para que remonte la acción y Invezz recuerda la comparecencia de Lutnick ante el Senado; un ejecutivo vendió 3,92 M$ en acciones.",
-   "risk": "Un cierre bajo 119,1 $ (mínimo de 52 semanas) abriría un nuevo tramo bajista; la beta es de 2,43.",
-   "thesis": "Ventas +93 % y beneficio por acción +130,5 % con margen neto del 62,5 %; demanda de IA confirmada por compradores como Anthropic, que negocia 17.000 M$ para comprar chips; PER 12,7 frente a un máximo de 243 $.",
-   "breaks": "Cierre mensual bajo 119 $ o un crecimiento de ventas de centros de datos inferior al 60 % en los próximos resultados.",
-   "valuation": "PER 12,7, precio/ventas 7,9, ventas +93 % y BPA +130,5 %: muy barata frente a su pico de 243 $, pero con beta 2,43 y la sombra reputacional del CEO.",
+   "watchFor": "Cierre semanal sostenido sobre 150 $ o un retroceso hacia 125–130 $ sin nuevas noticias de contrabando de chips.",
+   "title": "Nvidia salta un 11,8 % tras la audiencia de Lutnick",
+   "reason": "Fase de tendencia bajista: 137,2 $, un 42,7 % bajo máximos, tras un +11,8 % hoy que el motor no marca como euforia (state normal). El salto se debe a que la comparecencia de Lutnick no aportó pruebas incriminatorias contra Huang y a las conversaciones de Anthropic para comprar chips por 17.000 M$; el 23-nov un salto parecido se devolvió en dos sesiones, así que no se refuerza. Valoración muy baja (PER 12,7) pero el gráfico sigue roto.",
+   "news": "Lutnick defendió al CEO de Nvidia ante el Senado y anunció que la presunta espía china vinculada a Huang será imputada «muy pronto» (Expansión); Nvidia llegó a subir un 10 % (Europa Press).",
+   "risk": "Un giro político sobre las exportaciones a China o la imputación de la presunta espía puede devolver el salto en pocas sesiones.",
+   "thesis": "Ventas +93 % y beneficio por acción +130,5 % con margen neto del 62,5 %; Anthropic negocia 17.000 M$ en chips; PER 12,7 frente a un máximo de 52 semanas de 243 $.",
+   "breaks": "Cierre mensual bajo 119 $ (mínimo de 52 semanas) o un freno del crecimiento de ventas por debajo del 60 % en los próximos resultados.",
+   "valuation": "PER 12,7, precio/ventas 7,9 y margen neto 62,5 % con ventas +93 %: barata frente a su historia y a AMD (PER 97), pero con beta de 2,4.",
    "catalysts": [],
    "sources": [
     {
-     "t": "¿Qué hace falta para que remonten las acciones de Nvidia? (MarketScreener España)",
-     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSVNxd2E2eGliSmNVZzFyY05HLXhNajRweFktVktMQXg0MHJaRGxzOGNsai1QTmk0VjMzT2ZFOVRKNXFIeTdINkZvVHFIUTd2bVRBejZ5NEQ4UGtxNVBpT3JHUGFOd0ZEOG1GUlh0aURyUGE5WFh4azFoeURZRmJvT2FybDNYRjAwVC1ka0dWcFZYRE5yWmgwbjhDbVpCTG15aHpSNWxtM2N3RUwtZmg1NA?oc=5"
+     "t": "Lutnick defiende al CEO de Nvidia por el contrabando de chips a China (ANSA Latina)",
+     "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPUHNvZFcxR2tKYzNiVTVRdXJ3T3NiUmlnXzlKeXdGblBNdU4tdFJURlpmWGN0RFlWaDRVbEE1QXFXNzBuU21mWmpmRERiSkw5THJaaTRGaXVya0tJR0dsZ3NEUVZiakJuWGphNkJwUG0tVzFnbW5HUU1TMEh0LUdrbkZvRlMtYUxpU204Nk8ybWxJOXhVTDZwZklSTmx2OHlVckstVlI0aEc4TXlLVXltTWpMay1wTmF6TVdaMDVXQXVPMEtBUXZ1LThUeFc0bXItaWphM0JIZlBrUm5mcFFnb04tMml0cEx0blZZU1JTNEJRcFp5M1haX0dMM09wVV9hRmNfLWoxOWpOZHl1Tkd1b29jWnUzODd3U0hOUg?oc=5"
     },
     {
-     "t": "Nvidia pierde el 50 % desde su máximo mientras el CEO Jensen Huang revela más amoríos (Cryptonews.net)",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JT3E0MnZLNXJTU1B5TzBZV1o4VmNheFp4V1VXS0Z3MmJGNWF2S1lneXlzZ3M0ZUZ4SExiX1VzeFdTZlc3ZGxmU1JMd192Z19ybmF6VFg1R19EUWVt?oc=5"
+     "t": "Nvidia repunta un 10 % en Bolsa ante la comparecencia de Lutnick y posibles planes con Anthropic (Europa Press)",
+     "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVWc1eHpUZDFJUjZVLUxzZ3ZPakY2WTBCcHR6bXJubzZWWm9HS1FrOXdTNllsaV9rbl8yN05vemtnR2Zyakw1WHc5Rm1iMGRPMzRyZzNKd1B6encyMXpQQnVibE9qSDQ5M2swMWE4am1Wd08xa1NBOXhfRUZpZ0c1a0tZM2U0N0pVYkRkd3hPR0R0R0NoX3cwbkpkQi1UNFhaQ1p4RkwtaGE0akRESEx6Z21mNVNXWFl2cGhNU0p6bXlBQWNYX2ctczg2eXVOdkRtOXBXTUxuX3ZqQmxRVUd2RmxUMEdpNWpWOXZQMzBGVUhQd25z?oc=5"
     },
     {
-     "t": "Ejecutivo de Nvidia vende acciones por 3,92 millones de dólares (Investing.com España)",
-     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWndYRnJ0SUQ0MmRjY2VXSzFSSDVZckMzeGxHRS1CUEZvR3p0WWlkaXlFUFN5bjUybUVLeHZEWFZYUEhNYnpqQ2Z4N3JSZHBkbU1OaEVLZGwzbWx0Y29pU0EweFI0YUdmTWJJajdtZndZb2dNMDluc1FiN3hucFpsZ244RVlWYWJOTmtsbThsNWQxRzBVVmU2VUJqUlFpRXdNUnpoX0ZYUEJqNS14ZVJPYm9iYnBzTnBZbHgwSzJJVm9zdE9o?oc=5"
+     "t": "Lutnick anuncia que la presunta espía china será imputada «muy pronto» (Expansión)",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd2s0TkE4UkI5S21qZ0NWMnJsZ2s4MXVoS1VCNkh5RE9fYkRFUTlqUk10MW9VU1RobnFiS095NjRSWk5reGVyLXQxM1VTZ2VkZWp4a2dGT0ZwTEg1WURqZ0hOdWNzWHNKYmJieUhHTUkybXhHem5lQ29fWGtGc2taUFRHU3VFelVVRUd1VlpGYm9uRUJRUXJtenQ5RlpXd0llcDFvN0YxZi1LRXpFTlpXcFZ6SlhCcEpZS1FaU1JzaGtqUHFM0gHEAUFVX3lxTE01S3hJcnVoRkhwc0oxSlNubHJjak81VEZpVnQ0dFRmSFNFZG5jX1FoYUE5UDUxMkp5SVY4WUpRdnc5a1JrN1R1ZUJMeU1IODg3aG1UMHlid1VVLUVXZHUzVUNxNC1wTUZMQXg2cERGTnVQU3BzLTJNQ095V3Jqd0VQb243WkRIYzNhLUZtdWRmNXJWa0JvZi1QcTF6ZFpneG5VaGswVEZjTko3eWxUSWdkN1pIbTVvLXdNbk9ndWxuZWw1TDg?oc=5"
     }
    ]
   },
   "AMD": {
    "verdict": "mantener",
-   "confidence": 55,
+   "confidence": 50,
    "entry": "vigilar",
-   "entryConfidence": 50,
-   "watchFor": "Retroceso hacia la media de 200 sesiones (450,6 $) o cierre sobre la media de 50 (495,5 $) con confirmación de la apertura de exportaciones a China.",
-   "title": "AMD sube un 3,5 % por el deshielo de exportaciones a China",
-   "reason": "Fase de corrección en tendencia alcista: 470,5 $, un 27,6 % bajo máximos pero sobre su media de 200 sesiones (450,6 $). Sube un 3,5 % porque China dice que Trump está dispuesto a exportar más chips (TIKR, XTB) y por el rebote del Nasdaq. El PER de 91 con ventas +41,9 % es exigente, aunque el beneficio por acción crece un 127 %.",
-   "news": "AMD sube alrededor de un 4 % tras la expectativa de una apertura en las exportaciones de chips a China (XTB, TIKR).",
-   "risk": "Si Washington no concreta la apertura, el rebote se diluye y el precio vuelve a buscar la media de 200 sesiones.",
-   "thesis": "Ventas +41,9 % y BPA +127 % con aceleradores de IA; acceso a China como opción extra; sigue sobre su media de 200 sesiones.",
-   "breaks": "Cierre por debajo de 450 $ (media de 200 sesiones) o un crecimiento de ventas inferior al 30 % en el próximo trimestre.",
-   "valuation": "PER 91 y precio/ventas 15,3: muy por encima de Nvidia (PER 12,7) y de su media; solo se sostiene con crecimiento de BPA superior al 100 %.",
+   "entryConfidence": 45,
+   "watchFor": "Retroceso hacia 450 $ (zona de su media de 200 sesiones) o confirmación de ingresos de centros de datos en los próximos resultados.",
+   "title": "AMD sube un 11,6 % con el rally de chips",
+   "reason": "Fase de tendencia alcista: 496,8 $, un 23,5 % bajo máximos y con un +11,6 % hoy arrastrada por Nvidia y el rebote del sector de chips (Benzinga: EE. UU. mantiene las restricciones a China). Con PER de 97 la valoración es exigente, así que tras un salto diario conviene esperar un retroceso en lugar de perseguir.",
+   "news": "AMD llegó a subir un 9,3 % en preapertura aunque EE. UU. mantiene las restricciones a China (Benzinga España).",
+   "risk": "PER de 97 y beta de 2,6: un giro del sector de chips la castigaría más que a la media.",
+   "thesis": "Ventas +41,9 % y beneficio por acción +127 %; demanda de aceleradores de IA y rebote del ciclo de semiconductores.",
+   "breaks": "Cierre bajo 450 $ (media de 200 sesiones) o un crecimiento de ventas inferior al 30 % en los próximos resultados.",
+   "valuation": "PER 97 y precio/ventas 16,3 con margen neto del 16,8 %: muy por encima de Nvidia (PER 12,7) para un crecimiento menor.",
    "catalysts": [],
    "sources": [
     {
-     "t": "Las acciones de AMD suben tras la expectativa de una apertura en las exportaciones de chips a China (XTB.com)",
-     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQmowbmF3aXdPbWZIV2N2TTVuWm0yM1BJcWotVEF5QWtYNmR5c3pYYXJzUkJFcHBGdWczSXNnZi16eUttaE8zWjNscjVkbUZwWmpfczBzMzhDTFhHZ0lMX0hOUGZudFJFY200M0dJdG9mYjJ1MmVPM2dPMlpKaG5BdmdKUjlDdWlZY05DOFA0ZkdpMGhVUlRNaHR6NDd2bkdGY0pGSzB6cDU5UEtPYXlpUWFaM1B6WF90NjBWWDAxMTlVMnZkRFAxdDVmcE1hV0hmd0lJU1JzNXo1dw?oc=5"
+     "t": "AMD sube en preapertura tras dispararse un 9,3 %, aunque EE. UU. mantiene las restricciones a China (Benzinga España)",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNDdVZ0NYUk9iMVZna2xtMDl4d0Z0MEwtMHh6anVDdjJGYVAwejEzQVpZTk52UGt1Vi1MQUVhMDd4SE9uNV9zU0Zib21RVF9iT3BvcThuZ0huQWkzUlpuZnpJcWUzR3c1TnkwTlg1a0FHaENSM2IwUU9jalFyVmw5cTUwTGQ5SXJlTkZmSmk1SQ?oc=5"
     },
     {
-     "t": "AMD sube un 4 % tras decir China que Trump está dispuesto a exportar más chips (TIKR.com)",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPREE0dG5sNUIxYnBXNU5jSjQwUDBmbmxSM05wZi1QMkFfM2dJVC1DMEtKM2VLRDlfcGN6MFE3dldJMG52cjVxamJsQ202aG1QcWRsMU5Jd3FDdW8xVEppVnQ0Y1RnWHdlZVBxdUJid3I4VktfQnlJS0NHcl94bzNwZW50cGlUa3NueTg4WlVGNnA4bGUyMGNvcEpMa3d6eUdoaDU5Zw?oc=5"
-    },
-    {
-     "t": "Los futuros del Nasdaq saltan por segundo día mientras los valores tecnológicos intentan recuperarse (Quartz)",
+     "t": "Los futuros del Nasdaq suben por segundo día mientras las tecnológicas intentan un regreso (Quartz)",
      "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GQi1weUhyQWxUVXdSSmZhV3l6dUFFVWJ4bUZSMEp0SVhOelU1eVNVS3VTUTZ0Rk9uSXRManZsVnpWaEh1SVJHWFM0Q0JiMF9ObDFLMURRc25TMzNYaHpyMjN4RDR4eGNzT21jZ3VRd2RPclJwTU5aRw?oc=5"
     }
    ]
@@ -169,110 +155,44 @@
    "confidence": 55,
    "entry": "vigilar",
    "entryConfidence": 55,
-   "watchFor": "Recuperar la media de 200 sesiones (449,1 $) o que el RSI (31,5) salga de sobreventa con cierre sobre 450 $.",
-   "title": "Microsoft: Azure +48 % pero la acción cae un 15 % en 30 días",
-   "reason": "Fase lateral: 428,5 $, un 22,9 % bajo máximos y con RSI de 31,5 (sobreventa), tras caer un 15,4 % en 30 días. Los datos de negocio acompañan —Azure crece un 48 % (TradingView) y Trump permite que Microsoft y Amazon firmen el acuerdo de la Casa Blanca sobre superinteligencia (El Economista)—, pero un posible ataque a sus sistemas suma ruido. PER 22 con ventas +17,9 % y margen neto del 41 %: razonable para su historia.",
-   "news": "Azure crece un 48 % y la empresa se suma a un acuerdo de IA, aunque sus sistemas habrían sido atacados (TradingView).",
-   "risk": "Una desaceleración de Azure por debajo del 40 % rompería la narrativa de crecimiento que sostiene el múltiplo.",
-   "thesis": "Azure +48 %, margen neto del 41 % y beneficio por acción +36 %; alianza con el Gobierno en IA; PER 22 bajo su histórico reciente.",
-   "breaks": "Azure creciendo menos del 40 % en el próximo trimestre o cierre bajo 349 $ (mínimo de 52 semanas).",
-   "valuation": "PER 22, precio/ventas 9,1, ventas +17,9 % y BPA +36,2 %: barata frente a su máximo de 559 $ y a Nvidia o AMD en crecimiento ajustado.",
+   "watchFor": "Cierre diario sobre 460 $ (nivel que siguen los analistas) o fuerza de Azure en los resultados de finales de enero.",
+   "title": "Microsoft rebota un 4 % pero Copilot pierde impulso",
+   "reason": "Fase de corrección en tendencia alcista: 439,9 $, un 20,9 % bajo máximos, con RSI de 37 y –13,1 % en 30 días. Rebota un 4 % con el mercado, pero The Information apunta a que las licencias de pago de Microsoft 365 Copilot pierden impulso. Con PER 22 es la gran tecnológica más barata frente a su historia.",
+   "news": "Las licencias de pago de Microsoft 365 Copilot pierden impulso, según The Information; la acción sube un 3,9 % y los analistas miran los 460 $ (Traders Union).",
+   "risk": "Si Copilot no convierte en ingresos la inversión en IA, el margen del 41 % puede comprimirse.",
+   "thesis": "Ventas +17,9 % y beneficio por acción +36,2 % con margen neto del 41,2 %; Azure y suscripciones de Microsoft 365.",
+   "breaks": "Que el crecimiento de Azure caiga por debajo del 35 % o que se confirme el estancamiento de licencias de Copilot en los próximos resultados.",
+   "valuation": "PER 22,0 frente a máximo de 52 semanas de 559 $ (hoy –21 %), con margen neto del 41 %: barata frente a su historia.",
    "catalysts": [],
    "sources": [
     {
-     "t": "Datos clave: Microsoft Azure crece un 48 % y sus sistemas habrían sido atacados (TradingView)",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HcFJ3VG5TZ05QVS0zXzI0TFdFUk9Xc2hjWWhxaURSYXZsWTlSNV9KY3FsOTZpb01vT0dzYWZibDYxeTdvTEhWd3F2TnpybGVFUmFVR2NCWEdJdGhUUm85bjUwLTBBd3pXTm0tOA?oc=5"
+     "t": "Las licencias de pago de Microsoft 365 Copilot pierden impulso, según The Information",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pWDJzZ2hDT3R6ZnlvcmdBNEExcEVRYWJfSGRGMnJsSzBaaGNKWTBLaEtMcDJwczAtR2lTUExucEViREQ1ZVVaT0VBUzJrdlNHbGlCTkF6dEVKUnlhSnhGanI3MzdtME4zYnZselpyOHg?oc=5"
     },
     {
-     "t": "Trump dice que Amazon y Microsoft podrán suscribir el Acuerdo de la Casa Blanca sobre Superinteligencia (El Economista)",
-     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSHJQNHphOW5jUklUekNpc0gxSndHTU9kX0lwWEN4U2JEd3JoZGhxZTJDOW5tanhLUk92UVpzTlVJci1iT3NydVJ0SGlxQmVVZDJkQ1ZLWTRDbjYtSkk5T0ZnU1NxS1h2WnphQ2M1MWc5TjNQU2VWUmp4UWkzbnpocUtFZ29sbFVNVFRNQy1NbUFqOWlhbjlncm5qOElpUC1MSVRWVHNfMlpXZzJ1R20tSmZoTjNXd0o5Tl9aVlBON2h2bHB6SGlhVnRWMUF3REU1ZnNBNzJGRl9ZMnkwUlZvZmdNSkJyQzRGa1dXUjd30gHzAUFVX3lxTE9ZRXdYbHAtb2h1ZlpHcWVGVUZDN0FrMEZYUEZKYjZ0UVYwM0ZOaHFDMDRsRlVJczhoVlo5TXgwMHNxaTY0WGRhMHZ3RTA3bmdfS3NHZC1WWWczOFRUczZwTzRCeFlfRE11REtlbGRPMjRoNHhTYUhKeGZCbzZZblhRZ3RMQ25LSmZ3M01pMFJNM1V6NWExRGdtWFg1ZmdLamsySkRfeGVodUgtSU43MmJGYmhKc19DdlNUWjdHRXdtXzdvWVNMYmRyRmZ5SjAtdWJwa2YzNDFfRXNxYTZlaXROUmFrd3NqZFcxSmR5Znloay0yZw?oc=5"
-    }
-   ]
-  },
-  "NET": {
-   "verdict": "mantener",
-   "confidence": 40,
-   "entry": "vigilar",
-   "entryConfidence": 45,
-   "watchFor": "Que aguante la media de 200 sesiones (256,3 $) y vuelva sobre 300 $ en las próximas semanas.",
-   "title": "Cloudflare cae un 8,3 % pese al contrato de 8.600 M$",
-   "reason": "Fase de corrección en tendencia alcista: 278,5 $ tras caer un 8,3 % hoy, aunque los titulares son positivos: acuerdo de 8.600 M$ en siete años con una empresa líder de IA y JPMorgan sube su objetivo a 435 $ (TIKR). No he encontrado un motivo concreto de la caída de hoy: puede ser recogida de beneficios y venta de directivos (Katrin Suder, 285.608 $). Con precio/ventas 45 y margen neto de -8,8 % es cara y sensible a los tipos.",
-   "news": "Cloudflare anuncia un contrato de 8.600 M$ y JPMorgan eleva su objetivo a 435 $; la directora Katrin Suder vende 285.608 $ en acciones.",
-   "risk": "El importe del contrato se reparte en varios años y apenas mejora la guía de 2026; un cierre bajo 256 $ rompería la tendencia.",
-   "thesis": "Ventas +35,7 % y un contrato de 8.600 M$ que aporta visibilidad; demanda de infraestructura de IA en el borde.",
-   "breaks": "Cierre bajo la media de 200 sesiones (256,3 $) o crecimiento de ventas inferior al 30 % en el próximo trimestre.",
-   "valuation": "Precio/ventas 45 con ventas +35,7 % y margen neto de -8,8 %: sin PER; muy exigente frente a Microsoft (precio/ventas 9).",
-   "catalysts": [],
-   "sources": [
-    {
-     "t": "Cloudflare anuncia un acuerdo con una empresa líder en IA (ecommerce-news.es)",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkozSkxkN3Uwb3BhZ2UzazM5eUU4bnpuOG5RcVJhQmxCMF9NWGE5Uzh2ZzRBdEJSSGxvd2h1MHBsTFpuZ2RQRThSekRzV0Z1S0FlX0R2bkt5SjQtWVV5ZmhuUEp6aERrXzF2YzZteWdRSV9XOW1uOVN4M1A1bVhaa3JjWWxPbDRRekZFblVpMnJHZlRfaWZSZUNhX0pmVk9PX21sQlFzblYtcVIzaDZfemlR?oc=5"
-    },
-    {
-     "t": "JPMorgan eleva su objetivo para Cloudflare a 435 $ tras un acuerdo de 8.600 M$ en IA (TIKR.com)",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT3FldG0xTzc5V0RMaTgyMTBWbU1aTjhVZTk1emNjOV8xTGN4WDh3QzB5SWp5Y0hPOG1teVAzSGVNTFVEcTllSkdheGNoUjQtWk12cjJEaUJDbGNwRGx2S281al8yZXdMRmM0T2FlV1hpNUVHY2lmYW5LV3VYZDhTcXZNT2tJdGlwUVFSTi1TMTE3Z0ppNUttSDBvMmJDRnkteF9VWkVJeVFRektSMG14eU1EVW94VnNOZ2tPelRBTWU?oc=5"
-    },
-    {
-     "t": "La directora de Cloudflare Katrin Suder vende 285.608 dólares en acciones (Investing.com España)",
-     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMnZqb3FRMmF6NUQtVnhSbnRNU1BZaktRUjdaS3Y1RVY1VmowdU5OT2prNDFnbW5lbDJQY1RNN1pNMWFmdHVSeTNBelRvTHktUFRfVTJueWJDRUE0QlRxN1RSUzVEbkZQemE5UmozeTRJZnFEVXp2eVNSNl9HeU5NQ3NjTkVnQjRkRG5OU2FCS2tTdndCVmpYWW15NEtsc294ZWJ4bWpqbUVfaWgwT1BoTTh5amNpaXF1VlR6bFVyX09QVmhiSkF5dXRJNG05dw?oc=5"
-    }
-   ]
-  },
-  "STLA": {
-   "verdict": "reducir",
-   "confidence": 65,
-   "entry": "evitar",
-   "entryConfidence": 80,
-   "watchFor": "No entrar hasta que se aclare la reunión con el Gobierno italiano de enero y la empresa deje de aplazar pagos a proveedores.",
-   "title": "Stellantis se hunde un 9,6 % por temores de producción",
-   "reason": "Fase de tendencia bajista: 2,73 $, un 76,6 % bajo máximos y con RSI de 25. Cae un 9,6 % porque aplaza pagos a proveedores y hay temores de producción en Italia (MarketScreener), con nuevos paros previstos en Mulhouse en el primer trimestre de 2027. Ventas +36 % pero margen neto de -9,6 %: las cifras de valoración no compensan el deterioro de caja.",
-   "news": "El Gobierno italiano convoca a Stellantis en enero para revisar su plan y la empresa aplaza pagos a proveedores; Renault la supera en Bolsa.",
-   "risk": "Si el aplazamiento de pagos desemboca en paradas de proveedores, el dividendo (7,2 %) podría recortarse.",
-   "thesis": "Valor deprimido (precio/ventas 0,05, precio/valor contable 0,24) con dividendo del 7,2 %; solo vale si recupera caja.",
-   "breaks": "Nuevos aplazamientos de pagos a proveedores o paros adicionales en Italia y Francia en el primer trimestre de 2027.",
-   "valuation": "Precio/ventas 0,05 y precio/valor contable 0,24 con margen neto de -9,6 %: barata en el papel, pero es una trampa de valor mientras pierda caja.",
-   "catalysts": [],
-   "sources": [
-    {
-     "t": "Bolsa de Milán: Stellantis sigue a la baja por temores de producción y aplazamiento de pagos (MarketScreener España)",
-     "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSHpNRW80cWRmdTJiblZHaVZtRkpfWDlrSDJBOG0tZzZsNlVPSjZ3cllUWGstTVphU1hHTm1xSXN0b0FNdzlEakZ3eVBOaXE3UURTYVRUR2xPTkFrYS14UGZ3NkxEQlp3SzBKS1h0U3JZVklxLXJMUk9DbWdjcnhGVXoydmMyQVJkY3pZSTNielZkRG5DZ29kWTZZckNEMURDelJlalMzUlJ4a3h4aDdyWEF1QjdSQnVJUnFvX1ctVzFEaVE5LVhkQTdReWlqT0R3R2RlZHB0Tl9CWkNTbWhicVRtbE03Z2MyS2c?oc=5"
-    },
-    {
-     "t": "Stellantis aplaza pagos a proveedores; Renault la supera en Bolsa (MarketScreener España)",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMi1kR0RhUWRPSy1wS3R1RHNEb3lfRkFIYTFEVWpEbGN6bk1CTXdIdHgzOHNRc3hxZEZIUW5tU3J1clkyVzFwQUdETzduUGlYN3VXc21lVlJHcktfTXNvcGF1azJweEdqdlpvaHQ4S1BnRHo5ejJ4eUJ0bWpTdDZDUnc0UVp0cDlVVThfT0Rxamo1N2piVEdtUVVoYmFPRXZrVlJ0N2xLeXl5QXZQendESm00VzM1bU0tajZHTg?oc=5"
-    },
-    {
-     "t": "El ministro de Industria italiano convoca a Stellantis en enero para revisar su plan (MarketScreener España)",
-     "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQV1lhbzZkN3RCMHRlTURyd1o4Q3VPT2RTVWhxYjNGU1M5cWlqQmZCb3YzNjNDeXg5ckxEcUdjRVlJQUpOV1NHQi1FTThRb082LTRSQVljcEl2V1hfNjBUc1pnZTBaY0hwTloxeHAxWWphWWdCQ1ZSS0RONjh3MThNYlN4enQ1aTVfTHFPbzN6TUpMa1Q5QVNtVWxvS0FVdDBDV0lOTUgzUXE4SEdIZW1tVEdJamludDRUV0RYWG9mUHJqdkpNLWJyQUlwSmhnYzhObk5Bb0hoVUFoR0ZaYmpOdHEzNk96YkEtRHc?oc=5"
+     "t": "Microsoft sube un 3,9 % y centra la atención en los 460 $ (Traders Union)",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdGpTY2oxNFdtU0piRmdWTm5iR2xoZFA2MVoyMWtjZl9ZMGRYa2FpZ0hkMGRUQWVsRE1jSWNramRwQ1BRUUFaOTQwUFlNdjRKYVM1amR4bmlENUxQdk5nWm1TOU1Rb240d2t6QzFzRGdfb1NOREoySXNJempfbldCaUNvcm9vbWhXNzNndXJnanMzZw?oc=5"
     }
    ]
   },
   "SHEL": {
    "verdict": "mantener",
    "confidence": 60,
-   "entry": "vigilar",
+   "entry": "comprar",
    "entryConfidence": 55,
-   "watchFor": "Cierre sobre 93,9 $ (mitad de la caída) confirmando el rebote; perdería interés con un cierre bajo 89,9 $.",
-   "title": "Shell cae un 8 % en tres sesiones pero rebota hoy un 2,2 %",
-   "reason": "Fase de corrección en tendencia alcista: 91,3 $ sobre su media de 200 sesiones (91,4 $) tras una caída del 8,2 % en tres sesiones (3,2 sigmas). En su historial (n=5) 3 de 5 casos devolvieron al menos la mitad en 20 sesiones: no se vende por la caída en sí. Ganancias de las grandes petroleras +50 % en nueve meses (Tercera Información), PER 7,7 y dividendo del 3,9 %.",
-   "news": "Las petroleras ganaron más de un 50 % en los nueve primeros meses de 2026 y hacen equilibrios con el gasto ante más liquidez (MarketScreener).",
-   "risk": "Una caída del crudo prolongada, que OCU analiza, presionaría los beneficios y el dividendo.",
-   "thesis": "PER 7,7, BPA +137 % y dividendo del 3,9 % con beta de 0,19: defensiva con caja alta.",
-   "breaks": "Cierre bajo 89,9 $ (mínimo de la caída) o un dividendo por acción recortado en los próximos resultados.",
-   "valuation": "PER 7,7, precio/ventas 0,78 y dividendo del 3,9 %: barata frente a Chevron (PER 14) y a su propia historia.",
+   "watchFor": "Escalonar compras si aguanta sobre 89,4 $ (mínimo reciente) y el crudo se estabiliza.",
+   "title": "Shell rebota un 3,3 % tras caer un 10 % en cinco sesiones",
+   "reason": "Fase de corrección en tendencia alcista: 92,35 $ tras un –10,4 % en cinco sesiones (3,2 sigmas, pánico). En sus 5 episodios parecidos (k=3, pRevert 0,57) la acción suele rebotar, así que no se vende por la caída sola. PER 7,7 y dividendo del 3,9 % dan colchón.",
+   "news": "El mercado vigila la tensión en Ormuz: Brasil extiende un impuesto del 12 % a las exportaciones de crudo (BNamericas).",
+   "risk": "Un desplome del crudo recortaría el beneficio por acción tras el +137 % actual.",
+   "thesis": "PER 7,7, beneficio por acción +137 % y dividendo del 3,9 % con beta de 0,19: defensiva con caja alta.",
+   "breaks": "Cierre bajo 89,4 $ (mínimo del episodio) o un recorte del dividendo.",
+   "valuation": "PER 7,7, precio/valor contable 1,3 y dividendo 3,9 %: muy barata frente a Chevron (PER 14, dividendo 4,2 %).",
    "catalysts": [],
    "sources": [
     {
-     "t": "Las ganancias de las grandes petroleras subieron más de un 50 % en los nueve primeros meses de 2026 (Tercera Información)",
-     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQVE2T2RJV3JoVTljNURUaVlwTjlpRE5jVk5qN01ZRHhHamlHX2t2aDI0T1BaU3VyTklOUmRhX2lYcmpOR1Jja2Z2ajFUVXpFd2tiRW8tbVNxZ0FMV3ZHcUZjaEJMS2Zya1huRUVqUS1jdUxDREdmcUNHdGN4UlNGeTdtZlJ5cWM1Mzl1aDU5SWpmZU5mYWM5M0F5ck1qM0FPN0tUZy1MUjdacnlLX1FTMEJYMmlvOEFqOFR2RHllQlMxaVFVazVQMU1XZVRnaVpaU0RqTXFnbG12N3BFNVBaUEk0MVVGVm5BX1pHSw?oc=5"
-    },
-    {
-     "t": "Las grandes petroleras hacen equilibrios con el gasto ante el aumento de su liquidez (MarketScreener España)",
-     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN1pZTDFValZnaHVCZE5Ta3ptdnlESUF5ZzczTU5aazlpRloyQlpoSEV0S2VCNVpSdWFrY2VTS1R1VzJ6d200VzJKNjhMZkZsb01KTzNkU193aFZMWXRQeVJTREhWQnpDRVJKektlRGFucHpSamlxZEdJcTFsWmtnOFAtV0NJTms1ckM0QWNmQXFVbDA2b0g3WXBqZDAyUUsyWDdTb0Y0VzJNQ094aVRhQWFfN3FUOWNTYnQwYWlyc0dvMG9Ob2E4ZkpVWnZhVmlZUnhTT185dw?oc=5"
-    },
-    {
-     "t": "El sector petrolero ante la caída del crudo: ¿qué hacer? (OCU)",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV1Y1MEEwTkZaVXJfbmRiU2VZRTJIV1c4WkZsSFRJR2h2LUp3SDlocmNyVU9LbjQxR2dlMW5kMDlBdGJ5UWhRNkdCYXZkUkMzbUl3ZnY3dmdaVjgtdHNfWndQTmNHazZSNXR5Y2lQdl9TdVhTTl90akNmZTFzbEdSRlMwQkJwTjFBLWVmT1JvMDdXZXprUjVkM093b2U4WnMxYUZCRjJObUpzMlhFa0E?oc=5"
+     "t": "Brasil extiende impuesto de 12 % a exportaciones de crudo en medio de tensión en Ormuz (BNamericas)",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVzFTdGhrcll1LUZ2YW5WcXF1RjhWUW9Wd1l4SGFMSmZKSXFIY3AzZ0x4MWk3Q2ZZMl9Ma3ZPazF2VzdHRGhuM3BwU0l0YkdPMFBGM3JIWnlJNEhJZDJBOTRuYjRtMmJmOG1yd2RyMjgwZFhDWnpTcTN6STNrWjZiclZ5T3o3al9BcGFXdGRnZjlabERNWDRvaWxkd0V6dkhfNnlTVVV4bFZNM1RkU09fOHVuZ3VKVWpTbl9hZ2kzZUk?oc=5"
     }
    ]
   },
@@ -281,23 +201,19 @@
    "confidence": 50,
    "entry": "vigilar",
    "entryConfidence": 50,
-   "watchFor": "Cierre sobre 200,8 $ (mitad de la caída) o por debajo de 191,4 $ como señal de que la caída continúa.",
-   "title": "Chevron cae un 8,9 % en tres sesiones; JPMorgan recorta objetivo",
-   "reason": "Fase de corrección en tendencia alcista: 195,3 $, un 17 % bajo máximos, tras un -8,9 % en tres sesiones (3,2 sigmas). En su historial (n=5) solo 2 de 5 casos rebotaron (pRevert 0,48): no tranquiliza. JPMorgan recorta su objetivo pero aún ve un 16 % de potencial (TIKR); PER 14, dividendo del 4,2 % y BPA +93 %.",
-   "news": "JPMorgan recorta el objetivo de Chevron pero ve otro 16 % de subida; Repsol y ONGC Videsh entran en un proyecto de hidrocarburos en Venezuela.",
-   "risk": "Un cierre bajo 191,4 $ (mínimo del episodio) sería el límite de pérdida razonable.",
-   "thesis": "Dividendo del 4,2 %, PER 14 y BPA +93 % con ventas +20,8 %; ganancias de grandes petroleras +50 % en nueve meses.",
-   "breaks": "Cierre bajo 191,4 $ o un recorte del dividendo en la próxima presentación de resultados.",
-   "valuation": "PER 14, precio/ventas 1,7 y dividendo del 4,2 %: más cara que Shell (PER 7,7) pero con menor beta (0,61).",
+   "watchFor": "Cierre diario sobre 200 $ (mitad del salto previo) o estabilización del crudo.",
+   "title": "Chevron rebota un 2 % tras caer un 8,9 %",
+   "reason": "Fase de corrección en tendencia alcista: 196,8 $, un 16,5 % bajo máximos, tras un –8,9 % en tres sesiones (3,2 sigmas). En su historial (n=5) solo 2 recuperaron y el pRevert es 0,48: en este valor las caídas suelen continuar, así que no se tranquiliza. PER 14 y dividendo del 4,2 % compensan en parte.",
+   "news": "JPMorgan recortó su objetivo tras la caída (resumen previo) y el crudo sigue condicionado por la tensión en Ormuz (BNamericas).",
+   "risk": "Límite de pérdida razonable: cierre bajo 191,4 $ (mínimo del episodio).",
+   "thesis": "Beneficio por acción +93 %, dividendo del 4,2 % y beta de 0,6; flujo de caja con petróleo alto.",
+   "breaks": "Cierre bajo 191 $ o un recorte del dividendo.",
+   "valuation": "PER 14,0, precio/ventas 1,7 y margen neto 12 %: más cara que Shell (PER 7,7) con menor crecimiento.",
    "catalysts": [],
    "sources": [
     {
-     "t": "Chevron sube un 28 % en un año: JPMorgan recorta su objetivo pero ve otro 16 % (TIKR.com)",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWxGck1sSFg0Nk56akFyU3QwQkItUktBZDQ1NFBDV0o3N0xQY2FqUVR1dVdCY0xRTExRdXo3dEFXRUpuQ0tqQ2U5b3ZEZVBxdnBJV20wWkRrVmZZZjdmRTVHeDF3SDI4eGtIVnRfT1k0OWJUUklIRGxTbEFiOGJRSVQ1NzRTbjhxSTFoRkV6V1c0MTJmSEdVSTFSZXN3MEVHb3BGY2lULTZfMl85VFhMRHFn?oc=5"
-    },
-    {
-     "t": "Las ganancias de las grandes petroleras subieron más de un 50 % en nueve meses (Tercera Información)",
-     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQVE2T2RJV3JoVTljNURUaVlwTjlpRE5jVk5qN01ZRHhHamlHX2t2aDI0T1BaU3VyTklOUmRhX2lYcmpOR1Jja2Z2ajFUVXpFd2tiRW8tbVNxZ0FMV3ZHcUZjaEJMS2Zya1huRUVqUS1jdUxDREdmcUNHdGN4UlNGeTdtZlJ5cWM1Mzl1aDU5SWpmZU5mYWM5M0F5ck1qM0FPN0tUZy1MUjdacnlLX1FTMEJYMmlvOEFqOFR2RHllQlMxaVFVazVQMU1XZVRnaVpaU0RqTXFnbG12N3BFNVBaUEk0MVVGVm5BX1pHSw?oc=5"
+     "t": "Brasil extiende impuesto de 12 % a exportaciones de crudo en medio de tensión en Ormuz (BNamericas)",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVzFTdGhrcll1LUZ2YW5WcXF1RjhWUW9Wd1l4SGFMSmZKSXFIY3AzZ0x4MWk3Q2ZZMl9Ma3ZPazF2VzdHRGhuM3BwU0l0YkdPMFBGM3JIWnlJNEhJZDJBOTRuYjRtMmJmOG1yd2RyMjgwZFhDWnpTcTN6STNrWjZiclZ5T3o3al9BcGFXdGRnZjlabERNWDRvaWxkd0V6dkhfNnlTVVV4bFZNM1RkU09fOHVuZ3VKVWpTbl9hZ2kzZUk?oc=5"
     }
    ]
   },
@@ -306,56 +222,48 @@
    "confidence": 40,
    "entry": "evitar",
    "entryConfidence": 65,
-   "watchFor": "Recuperar 47.700 € (mitad de la caída) y que el régimen cripto supere 40/100.",
-   "title": "Bitcoin rebota un 3,4 % en un régimen de riesgo (21/100)",
-   "reason": "Fase de tendencia bajista: 42.406 €, un 49 % bajo máximos y bajo sus medias de 50 (55.893 €) y 200 sesiones (60.950 €). El régimen cripto marca 21/100 (RISK_OFF) y los ETF de Bitcoin acumulan cuatro sesiones de salidas con récord de BlackRock (TradingView). Tras el pánico del 7-dic (-24,3 %, n=8, 4 rebotaron, pRevert 0,52) no se vende por la caída en sí, pero tampoco se entra.",
-   "news": "Se disparan las salidas de ETF de Bitcoin durante cuatro sesiones y los temores cuánticos sacudieron a Bitcoin en diciembre (BeInCrypto).",
-   "risk": "Por debajo de 41.111 € (mínimo del episodio) la caída seguiría su curso.",
-   "thesis": "Activo escaso con adopción institucional; el pánico de diciembre deja el momentum en «washout» (35/100), señal de agotamiento.",
-   "breaks": "Cierre bajo 41.100 € o nuevas salidas de ETF por encima de las de esta semana.",
-   "valuation": "Sin PER: flujos negativos en ETF, 0 % de 19 altcoins sobre su media de 200 sesiones y dominancia del 53,4 % que cae 5,1 puntos en 30 días.",
+   "watchFor": "Régimen cripto sobre 40 y recuperación de 47.700 € (mitad de la caída del 7-dic).",
+   "title": "Bitcoin rebota un 4,2 % pero el régimen sigue en 21/100",
+   "reason": "Fase de tendencia bajista: 42.825 €, un 48,5 % bajo máximos. Tras la caída del 24,3 % en 5 sesiones del 7-dic (n=8, k=4, pRevert 0,52) el rebote es dudoso; el régimen marca 21/100 (RISK_OFF) con 0 % de altcoins sobre su media de 200 sesiones. Pierde atractivo frente a bonos de EE. UU. con rendimientos cercanos al 5 % (Bloomberg Línea).",
+   "news": "Bitcoin pierde atractivo frente a los bonos de EE. UU. que rinden cerca del 5 % (Bloomberg Línea); sube un 7 % en el día según CoinMarketCap.",
+   "risk": "Nuevo mínimo bajo 41.111 € (mínimo del 7-dic) invalidaría el rebote.",
+   "thesis": "Escasez y adopción institucional; hoy domina el régimen de riesgo.",
+   "breaks": "Cierre bajo 41.100 € o más salidas de ETF.",
+   "valuation": "Sin PER: régimen 21/100, drawdown del 53,5 % y washout de momentum (35/100) que apunta a agotamiento vendedor.",
    "catalysts": [],
    "sources": [
     {
-     "t": "Se disparan las salidas de los ETF de Bitcoin durante cuatro sesiones y BlackRock marca un récord (TradingView)",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NYklzWGNIbmFaWGcxeXVlOFlEQm1PeUczeG15aTNuRDZUNm9LQkItc2hFUjFRQ3JWaHkyOWVDSkhQYUtjaUVnb21iTkN6SzBhQ0dQYkpQdktKdDlDZDhWdlhtQTlvQUZQUVdTQw?oc=5"
+     "t": "Bitcoin pierde atractivo frente a los bonos de EE. UU. con rendimientos cercanos al 5 % (Bloomberg Línea)",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORkViUWF5cWktQTFWQ0JORlFmQng0MkZOTkZQbW1ET2lYZnA2YUc0N1FpYy1raHRwUXdRRDF0OTlOcmRZdHV6b01sa2R0b3FjWU9NMjVZWEVJZWhodURKU3c3N3RTUEVXcVBqVkNIcFh5RkNTUjBNQnh2R3hHZjdFTFdXREpUNzYweHlvaV8xRjJnT0FSdHVlVmNDMGZTRFRxQnFhZl81S3BpVzg4QUZBdERUQmIwWGZ3Z3hHRV9ZVG9YajZ5ZFY2YdIB3AFBVV95cUxNRTEwMUFzNnZmdGdHaWtvQnVwYXAteE01bWphQmFHemJQNjZkQkhJMC01N3FYaXVDcnhxWU1jQ0l0bDluM2R3bmhadm5wNUJPZEhmaTA1dC16cHRFWkx4eWRNdng1U19sTUlDTl9nQ1pyYlNOQW5uT2FnWXVVbGJYam40aC1JWWlfMzdKdWxhdkdXTHJ3Xzg2anh0ZjZHcFNlN3A2VXFjcmtkRjdpUTFWejdPUVhSdU5YbVltZzZlcl8ySDBMQTVmSkZZWUhqOHZhQTFRT3dZTTlJN2dX?oc=5"
     },
     {
-     "t": "Los temores cuánticos sacudieron a Bitcoin en diciembre (BeInCrypto)",
-     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNG9HQ1ZyVW12U0Z1TFc5TU1DeW1LaTIwbE80dklyaVVCNmRrb0g1S2NpODVJYi1Lel93ZTNyRzRTa3NTRllENDVxNTFWNzhCbmhqSEhQVWduSDBxZk9RS1daZnlMVlJudndxc0FveDl1WTdfa09YNENrSFZkQzdpMHd3?oc=5"
-    },
-    {
-     "t": "El Bitcoin consolida los 42.200 euros en una jornada de avances moderados (Las Provincias)",
-     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHhKd2R4eUNoRm53RE5wQUc4VXlYY3hNQW5KMjZqa3ExelM0RVBlX204WEVsMERfVUFvOHBnZWZjdWp5aWMzX1dHZElpc1BTQ0lSbVZUbndWZWd4SWdXaERjdkg2RnFSR0VtUERuMTBzenc1aDJiQ0tRM29jSTJGNURIRXA2aUdNeEVBeGxzdHpxVjlBWEpNONIBngFBVV95cUxNcEdySG9zVll1SG5laTR1ZkgwbEVaRnFUYkNndUxKM20wWUpnMzRvTDhIXzZCbVhlVVdEQU9uelF1Q25vWHBZR1RrSDlvbF9PU0RvZGJ5MWxTX3RzZnN0MUhsVlRlNUdhckwwdlRUY3hDbTFFeWZ1bE5qZERCQnpWaFVralpTWERyejdCdjJrbHF1bnJGcVhhZWpWZDlKdw?oc=5"
+     "t": "CZ envía una gran señal de BNB tras comprar la caída de Bitcoin (BeInCrypto)",
+     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4TzBkSk85VDhONUg3TkxtbkJ5bXVRS2ZVYkJlQ1VLRTVHNVVCU0lBNzVzazc5NllsVEtoMERsTWhJT0JIZXlOdFhBNXdFT3lscG9wUVNFbzBLTWFDenZKa0pJeV9NUWtjVjhpZ19ZREdjRTl0Q2RTcg?oc=5"
     }
    ]
   },
   "ETH-EUR": {
-   "verdict": "reducir",
-   "confidence": 55,
-   "entry": "evitar",
-   "entryConfidence": 75,
-   "watchFor": "Recuperar la media de 50 sesiones (1.619 €) y que el régimen cripto pase de 40/100.",
-   "title": "Ethereum rebota un 4,5 % pero Tether lo supera en capitalización",
-   "reason": "Fase de tendencia bajista: 1.341 €, un 53 % bajo máximos y bajo sus medias de 50 (1.619 €) y 200 sesiones (1.801 €). Pesan que USDT supera a ETH en capitalización (Cryptonews), un nuevo ataque criptográfico detectado por la Fundación Ethereum (DiarioBitcoin) y salidas de 12 M$ en ETF. Con el régimen cripto en 21/100 el rebote del 4,5 % no cambia la tendencia.",
-   "news": "Tether supera a Ethereum como segunda criptomoneda por capitalización y la Fundación Ethereum descubre un ataque contra BN254.",
-   "risk": "Una pérdida de 1.300 € (zona de los mínimos recientes) aceleraría las salidas.",
-   "thesis": "Plataforma de contratos con mayor ecosistema; la tesis exige recuperar flujos de ETF y de validadores.",
-   "breaks": "Cierre bajo 1.300 € o salida de validadores acelerada por encima de 1,5 millones.",
-   "valuation": "Sin PER: ETF con salidas, pila bajista de medias y capitalización superada por USDT.",
+   "verdict": "mantener",
+   "confidence": 45,
+   "entry": "vigilar",
+   "entryConfidence": 40,
+   "watchFor": "Cierre sostenido sobre 1.620 € (media de 50 sesiones) con régimen cripto sobre 40.",
+   "title": "Ethereum sube un 9,6 % y recupera el segundo puesto",
+   "reason": "Fase de tendencia bajista: 1.387 €, un 51,8 % bajo máximos, pero hoy sube un 9,6 % y recupera el segundo puesto por capitalización frente a USDT (Merca2). Con el régimen cripto en 21/100 el rebote se trata con prudencia.",
+   "news": "Ethereum obtiene la puntuación de menor riesgo de S&P Global frente a Solana y Arbitrum (DiarioBitcoin); recupera la segunda posición por capitalización (Merca2).",
+   "risk": "Si el régimen cripto no sale de zona de riesgo, los rebotes tienden a agotarse.",
+   "thesis": "Mayor red de contratos inteligentes y calificación de riesgo más baja de S&P.",
+   "breaks": "Cierre bajo 1.300 € o nuevas salidas de ETF.",
+   "valuation": "Sin PER: 51,8 % bajo máximos, 1.387 € frente a media de 200 sesiones de 1.801 €.",
    "catalysts": [],
    "sources": [
     {
-     "t": "USDT supera a ETH en capitalización mientras Ethereum cae bajo 1.400 $ (Cryptonews.net)",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tRmtYOXRpNm9ZQ3FFbW9wVjhWbzQxemJ5MWt2U01Wc09sNXp3WEVWU1RzVGhxTmgwN0Q3enZLTUIyZjdsYmE3VGpLajRSc2pCN3JxWnJvUHRuZTlzSWc?oc=5"
+     "t": "Ethereum sube un 11 % y recupera el segundo puesto por capitalización frente a USDT (Merca2)",
+     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03Nl9hTUdpSkFVQ0dxZ3h0bTZJNER4bUp2Zy1wcjVmVjVYSldsdGVhUWJnd0NEdmg1YnJraVFPVkZxSDA4S2VoRGNaSVRMVmh2ckZiMHpGMlhzcG1QMG4yLUlMc1JqXzVBeW5CNGw5UWRTUFpkYlZLZV95dV9lUXM?oc=5"
     },
     {
-     "t": "La Fundación Ethereum descubre un nuevo ataque criptográfico y crece la alarma por BN254 (DiarioBitcoin)",
-     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX1RGYWxsQlg0UUM2a3VhbXAtQ1VBTnpxRkRvTmVzQmRUWThFdXZJekhZVWZDSFFLNU9YcVR0V0xsUkZYRzJJbEdqRi05VXNubW1CNXpiQXlpd1hKQVpyRmhZTDJJdFRRc1F3STJXcV9TYnZaWnBjUDJOcWVtZTBfYTc3VjRLT21JRDBNSHJnWUFMdVZvQkJNUjFSNTJSVE9vd3dJVF9oOVppZXVPRVR5cVRDYklSN1g1dFFSX29JeWQ1ZGpkejlQTHpn?oc=5"
-    },
-    {
-     "t": "Las salidas de Ethereum podrían acelerarse: los ETF registran salidas de 12 M$ (TradingView)",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82MTNBT3NlTmJER2syRGY3OV82cUpOSkpnb0JpaEgwMkgzRjMxeWM1MWxBVExzZTBVam0zYUp5aTE2ZjJndjVBWUpSNURURmNXVVNUMVZjdTVtUzFHd21OMlBDaUFVam5uODZrcA?oc=5"
+     "t": "Ethereum obtiene la puntuación de menor riesgo blockchain de S&P (DiarioBitcoin)",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemtuU29FQnpYa3pIR09XT2tzNkY2OFJ5dHkzc2dPamJEUjI0T0p4NkpzNUlwNUtiT3ktWmgxLXFucXMxbXBMT0xYb21hTHMwWkNPODRwTW14SFEzMVhmbVQxR19rN0RfY0x1RUo3U2lLbnBzcnRKY3NwdUxtNGdCOTNadklXdXRDOGhoRDFZN0ZNT2ZXaGFwdHJEd2Y?oc=5"
     }
    ]
   },
@@ -364,33 +272,29 @@
    "confidence": 50,
    "entry": "vigilar",
    "entryConfidence": 45,
-   "watchFor": "Retroceso hacia 120–131 $ (máximo previo de 52 semanas) tras la entrada en el Nasdaq-100 del 21-dic.",
-   "title": "Anthropic ya es la 7.ª empresa más valiosa del mundo",
-   "reason": "Sin historia suficiente para fase: 135,1 $, un 62 % sobre su debut de 83 $ y con RSI de 71,6 (sobrecompra). Supera a Meta y Tesla en valor (Cryptonews) y negocia 17.000 M$ para comprar chips de Nvidia (Business Insider). Precio/ventas 49 con margen neto de -343 %: toda la valoración descansa en el crecimiento.",
-   "news": "El rally de Anthropic reabre la vía para la salida a Bolsa de OpenAI (El País); Jack Clark avisa de que en 2027 la IA será diez veces más intensa (La Razón).",
-   "risk": "La entrada en índices puede ser «comprar el rumor, vender la noticia» tras un +62 % desde el debut.",
-   "thesis": "Líder en modelos de IA con financiación de 17.000 M$ para cómputo; salida reciente a bolsa con demanda institucional.",
-   "breaks": "Cierre bajo 120 $ o noticias de recortes de financiación para comprar chips.",
-   "valuation": "Precio/ventas 49 y margen neto de -343 %: sin PER; muy exigente frente a Microsoft (precio/ventas 9).",
+   "watchFor": "Retroceso hacia 120–125 $ tras su entrada en el Nasdaq-100 del 21-dic.",
+   "title": "Anthropic sube un 4,6 % con su compra de chips",
+   "reason": "Sin historia suficiente para fase: 137,4 $, un 65 % sobre su debut de 83 $ y con RSI de 72,6 (sobrecompra). Sube con las conversaciones para comprar 17.000 M$ en chips de Nvidia; con precio/ventas de 49 y margen de –343 % la valoración es extrema.",
+   "news": "Anthropic negocia 17.000 M$ en chips de Nvidia (Europa Press); su CEO admite «no sabemos qué está pasando dentro» de los modelos (Infobae).",
+   "risk": "Entrada del 21-dic en el Nasdaq-100 puede ser «comprar el rumor, vender la noticia».",
+   "thesis": "Crecimiento de demanda de IA, acceso a chips y presencia en índices.",
+   "breaks": "Cierre bajo 105 $ o un retraso en el acuerdo de chips.",
+   "valuation": "Precio/ventas 49 y margen neto –343 %: valoración basada solo en crecimiento futuro.",
    "catalysts": [
     {
      "d": "2026-12-21",
-     "e": "Entrada en el Nasdaq-100",
+     "e": "Anthropic (ANT) entra en el Nasdaq-100",
      "imp": "medio"
     }
    ],
    "sources": [
     {
-     "t": "Anthropic supera a Meta y Tesla y se convierte en la séptima empresa más valiosa del mundo (Cryptonews.net)",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvTV84ZFFqbUhGMGtERUVabG92Z2c4c21HUkdQYWhJbnBTdE1MYnFJRlZZS1dHR3dmaDVzY3VxS1dheXVfbWxzdWdHOHBJdmlrampMVlctWjRfel9Z?oc=5"
+     "t": "Nvidia repunta un 10 % en Bolsa ante la comparecencia de Lutnick y planes con Anthropic (Europa Press)",
+     "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVWc1eHpUZDFJUjZVLUxzZ3ZPakY2WTBCcHR6bXJubzZWWm9HS1FrOXdTNllsaV9rbl8yN05vemtnR2Zyakw1WHc5Rm1iMGRPMzRyZzNKd1B6encyMXpQQnVibE9qSDQ5M2swMWE4am1Wd08xa1NBOXhfRUZpZ0c1a0tZM2U0N0pVYkRkd3hPR0R0R0NoX3cwbkpkQi1UNFhaQ1p4RkwtaGE0akRESEx6Z21mNVNXWFl2cGhNU0p6bXlBQWNYX2ctczg2eXVOdkRtOXBXTUxuX3ZqQmxRVUd2RmxUMEdpNWpWOXZQMzBGVUhQd25z?oc=5"
     },
     {
-     "t": "El «rally» de Anthropic reabre la vía para la salida a bolsa de OpenAI (El País)",
-     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQnI3NEJaaUtyX0taZWUzUTU3YkFycVlvT3lWZXBHTHlUTXVlbnZaMVlJWUhIQ2F3Z2VQU2xNS091TGVsdU9IYnl1bDNreEpVUE5UYnZNYVZhQ2RqM0hRWU41WnJqazlQVmNSMUpZUEM3OTF4Y3lJZTJlb19mX0ROckpzdFBkS2RXVExUcVhZU0huOTNzdWp1NGpwZ01fYkNNVE5ZNXpMUkxIYXJueDdkd0UxMkZTVUdaMnh3UmZabndOMzVicjhOUjRSZ0JXa0w0ZE52a2JtaHd0VzFmcWlvOTgwbw?oc=5"
-    },
-    {
-     "t": "Anthropic negocia 17.000 millones de dólares en financiación para comprar chips de Nvidia (Business Insider España)",
-     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEtqMzBIVmxXMG1NRkJKSlM0OGE0VWhPdFJlZm1SUUVYdlBNRUdDV09lc2VKa3ZIX1NXOVBZdjFKcGtZczVOeTJhNVBseWh3ODIxaTh2ZXVPYjQ2T2drUURxb2FfV1RVVVgtc1ItbWd3bGprVzU2b2wtXzl6dmFWVXdIeUV3TERVV3lqbUl6bVdQNHJ2U05jSlZ1Qk9IZWNUTHVMZ0RJemxoTW1FX3RqeXBsQQ?oc=5"
+     "t": "CEO de Anthropic sobre los modelos de IA (Infobae)",
+     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVGlpdHJXSk0xcXlKUGFvWC1ObFZINDBoZm5wMUlZaURyQXNtWnQ1SEkyNHFZeVRDYjRWRnhsVTVlWXB1NnFsSHhuckZiT19HSFlCZ3pSMllqVkJNT3BWVEhwOG5iSU93YXNDemQyTkRGVVoxRF9BVk5KYXFXbXdZWklkaEVsUHlFUzE0OWlhT2JjbldjQ0V6bUp6eE8xdGpTcEQwN1pjOG5uWko1aGxPeC1fWlZIVnlrNHVUb0lBeHJUeDF6b1JIXzJsQ0x3b2fSAeoBQVVfeXFMTlNJeUlQby02ZHNBNWloZU82V3hIbVhiSlRkRWZzWG14UEtXbFE1WGhEVTJuVGhfZ2p2VGRZTUlHMXRuUExxM2hzblU2WEc5R3YwTXUzNFlfTFpzWXpUcnNsMlVIUzVkSGh5UlFlZ0tJX3ZnMVNWTmJCa21EeDRadTNYV1NWaGsxMUJ1M1pJeFU2bXdyT3pIYTR6WTVKcTd5c1RCSW1XN2M0RHoxbDNiZEpxNWxrNkpjUTdWLTB4UXU4dkF3T1lnN2R0OTR0cVBZQnpSVmZQZG9PYzZQWjBZdWZXUThLZFhhZC1B?oc=5"
     }
    ]
   },
@@ -399,19 +303,23 @@
    "confidence": 55,
    "entry": "vigilar",
    "entryConfidence": 40,
-   "watchFor": "Retroceso hacia 437,8–445,7 $ (mitad del salto y 38,2 % de Fibonacci).",
-   "title": "Palo Alto en máximos tras +16 % del 3-dic: ojo a la euforia",
-   "reason": "Fase de tendencia alcista: 465,5 $, a un 1,2 % de máximos y +50,5 % en 30 días. El salto del 16,4 % del 3-dic (3,3 sigmas) solo ha devuelto el 8,5 %; en 6 casos parecidos, 2 devolvieron la mitad en 20 sesiones y la mediana de devolución a 20 sesiones fue del 33 %. Con PER 793, precio/ventas 29 y BPA -61 %, conviene recoger parte de beneficios. Burry cuestiona a CrowdStrike y Zscaler cae un 10 % en una semana (TIKR).",
-   "news": "Zscaler cae un 10 % en una semana tras avisar Michael Burry de que el modelo de ciberseguridad es vulnerable a la IA (TIKR).",
-   "risk": "Un cierre bajo 437,8 $ confirmaría la devolución de la mitad del salto.",
-   "thesis": "Ventas +30,3 % y liderazgo en plataformas de ciberseguridad; tendencia alcista con las medias de 50 y 200 sesiones ascendentes.",
-   "breaks": "Cierre bajo 404,6 $ (precio previo al salto) o crecimiento de ventas inferior al 25 %.",
-   "valuation": "PER 793, precio/ventas 29, ventas +30,3 % y BPA -61,1 %: muy exigente frente a Microsoft (PER 22).",
+   "watchFor": "Retroceso hacia 437–446 $ (mitad del salto y Fibonacci 38 %).",
+   "title": "Palo Alto en máximos tras +16 % y compra Clutch",
+   "reason": "Fase de tendencia alcista: 464,7 $, un 1,4 % bajo máximos y +50 % en 30 días. El salto del 16,4 % del 3-dic (3,3 sigmas) solo ha devuelto el 9,6 %; en n=6 casos, 2 devolvieron la mitad (kHalf=2) y giveBack20 medio del 33 %. Con PER 793 y beneficio por acción –61 % es prudente reducir una parte.",
+   "news": "Palo Alto adquirirá Clutch Security para proteger la identidad de agentes de IA (MarketScreener); Stifel eleva su objetivo a 510 $ (TIKR).",
+   "risk": "Valoración muy tensionada: precio/ventas 29.",
+   "thesis": "Ventas +30,3 %, plataforma de ciberseguridad y compras de IA como Clutch.",
+   "breaks": "Cierre bajo 404 $ (precio previo al salto) o ventas por debajo del +25 %.",
+   "valuation": "PER 793, precio/ventas 29 y margen neto 3,7 %: muy cara frente a CrowdStrike en margen.",
    "catalysts": [],
    "sources": [
     {
-     "t": "Zscaler cae un 10 % en una semana mientras Michael Burry avisa de que el modelo de CrowdStrike es «vulnerable a la IA» (TIKR.com)",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWWdfWlljbjE3YmNqZUFuZmRMYVctckJEZVlMR1pwNlNlTjNpRVdPZHd5WHUtNzJEb3NPYXBMSGM4R1FIcm5JcHlKRjFkZkVtdU5ockIxUUVTWGZselVxYjh3ZHZGN2YxV3MwbkE2cWs3VGhSSzl5VjJnZEl0Rk1yUHF0NlBGN2NRU3U3Z1NYZlpHbXdxQ2J1MkZoeGRuM3poc0I5TzBMdGZJdERVT2VXSThhbnBiLUkwVjVIQ3dubXZJMEJ0eWc?oc=5"
+     "t": "Palo Alto Networks adquirirá Clutch Security (MarketScreener España)",
+     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbW1fWjI0RnY3Y19oWDNfOUM2SWQ2YTVqMGQ1WjM0M3hlX0pLU0luUVc5N1Y5VkJPdGVqR2dwRGxQSWJXQ0t0ZjFtYy1vZVhWSWdEVVFDOTZRX0ZzQ1d0ajFjaVpwSWNEbHRCa0RTbnFmX0N0YmljRmVicjN4Y0pJaWszM3h3V0d2SzJvVTFiWk5GUUpDcW1QbHFvRlQxSDdjYlNrWE5qbFh0WDY3cEktcmNtcWladTlad180SG9TQXZKNTFwb1VVMkxDQnlvdWVWbEhVWTZOdzVxb0RFVFB4X2NMVW5LRTVsWjhR?oc=5"
+    },
+    {
+     "t": "Stifel eleva su objetivo de Palo Alto a 510 $ (TIKR)",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdXpvYW1kSF9xalFQRFhkTHNQeUJPMnJZM1E5ck9tcnQ4Z3pfUFFpVGhFNVhGS1NWbjFxZG5wYTV2NmxXT1BzelpHV1hlTjB6b3h0MFN2U3V0aTR6ZmtSTXI2N0hscmdIODJlMXZfM3dSMUdqRHhzRHlTcjJuLUxLY25Hdno?oc=5"
     }
    ]
   },
@@ -420,27 +328,19 @@
    "confidence": 50,
    "entry": "vigilar",
    "entryConfidence": 45,
-   "watchFor": "Cierre sobre 255,4 $ (mitad del salto) o retroceso hacia la media de 200 sesiones (188,5 $).",
-   "title": "CrowdStrike: Burry cuestiona su modelo frente a la IA",
-   "reason": "Fase de tendencia alcista: 242 $, +10,2 % en 30 días. El salto del 13,5 % del 3-dic ya devolvió el 91,5 %, así que no hay euforia pendiente de corregir. Michael Burry avisa de que su modelo es «vulnerable a la IA» y Zscaler cae un 10 % en la semana (TIKR). PER de 4.172 con margen neto del 1,1 %: la valoración depende del crecimiento (ventas +24,3 %).",
-   "news": "Burry avisa de que el modelo de CrowdStrike es vulnerable a la IA; la UE avisa de ciberataques con IA durante Navidad (El Nacional).",
-   "risk": "Una pérdida de 239,6 $ (media de 50 sesiones) con noticias negativas abriría la corrección.",
-   "thesis": "Ventas +24,3 % y demanda de ciberseguridad por ataques con IA avisada por la UE; tendencia sobre medias.",
-   "breaks": "Cierre bajo 188,5 $ (media de 200 sesiones) o ventas creciendo menos del 20 %.",
-   "valuation": "PER 4.172, precio/ventas 45 y ventas +24,3 %: de las más caras del sector, con margen neto de solo 1,1 %.",
+   "watchFor": "Retroceso hacia 225–235 $ o confirmación de márgenes en resultados.",
+   "title": "CrowdStrike apuesta 43.900 M$ a agentes de IA",
+   "reason": "Fase de tendencia alcista: 241 $, +9,8 % en 30 días. El salto del 3-dic ya devolvió el 94,6 %, sin euforia pendiente. PER 4.172 y margen del 1,1 % la hacen cara.",
+   "news": "CrowdStrike apuesta 43.900 M$ a la seguridad de agentes de IA (El Ecosistema Startup).",
+   "risk": "Valoración exigente: precio/ventas 45.",
+   "thesis": "Ventas +24,3 % y plataforma de seguridad nativa en la nube.",
+   "breaks": "Cierre bajo 225 $ o ventas por debajo del +20 %.",
+   "valuation": "PER 4.172 y precio/ventas 45: muy cara frente a su sector.",
    "catalysts": [],
    "sources": [
     {
-     "t": "Zscaler cae un 10 % en una semana mientras Burry avisa de que el modelo de CrowdStrike es «vulnerable a la IA» (TIKR.com)",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWWdfWlljbjE3YmNqZUFuZmRMYVctckJEZVlMR1pwNlNlTjNpRVdPZHd5WHUtNzJEb3NPYXBMSGM4R1FIcm5JcHlKRjFkZkVtdU5ockIxUUVTWGZselVxYjh3ZHZGN2YxV3MwbkE2cWs3VGhSSzl5VjJnZEl0Rk1yUHF0NlBGN2NRU3U3Z1NYZlpHbXdxQ2J1MkZoeGRuM3poc0I5TzBMdGZJdERVT2VXSThhbnBiLUkwVjVIQ3dubXZJMEJ0eWc?oc=5"
-    },
-    {
-     "t": "La Unión Europea avisa de ataques cibernéticos con IA durante la Navidad (El Nacional.cat)",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPamlHZm0ydW9URFBUNmhsQXVhRGdOaFZOd2hMcU80YUpCc2hEdm1FVmtzZkExWGZRcmVuMU1ranJ2RENZUTlYdEdxcDQzZGdqUzhJaHZCSW9WQ0pIUFp5eTBDWXFuM1lqbFBMd0FDVjAxdXZEQ2pCbXMtaEdyaS10cjBPLW52eEh4UmtneTJnQU1xblNPMXRrMGhkRTkxY3VldExwZXdMelJvQzI4ZUhlLXljNjNIdDVLOHplRHhuRHBMWHROZVE?oc=5"
-    },
-    {
-     "t": "Previsiones para las acciones de software en 2027: Snowflake, CrowdStrike y más (Invezz)",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVFyM1Z0eENGTGdZSDNKQ1R6THlqajVXZ2hoMkNXS21ET0RaV0F6aHhnNWVLQmhEWnV1eS1rMHhidVE1eTQzblBtaTFMUUZGYlVXMC1MSG5Gd3JMM1h4OHJQZS1qc0hDRTFpWUNhVVBvRTNQU0ljcFBVRHdZNk92Qjl3MWljRm9Yc1VTMDVPdlVZVmpkLWVuYUp0ZVJyUXBJT0Y3a2tzd2VmZzJ5YWVpdjUyd2tNM3NjdzN1MQ?oc=5"
+     "t": "CrowdStrike apuesta 43.900 M$ a la seguridad de agentes IA (El Ecosistema Startup)",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0JKUGVqZGNpcV91MUtYNHRpYXY2WVFYMHBYYi1rR0ZMN2h3MUJmSWhfR3BNZW1HR1RWeUMwOHNhNWtzZ3RmN294VWJiLWdvY1RwMkgxTzFheElaeXJRLTVrQldUeTZDbS01LWlCaEQxZHp5ZGt3NEotRFFrOGRWbG5OaEduZkVoSlFKRzNBVzZWMW8?oc=5"
     }
    ]
   },
@@ -449,93 +349,114 @@
    "confidence": 60,
    "entry": "evitar",
    "entryConfidence": 85,
-   "watchFor": "No hay entrada: solo recuperar la media de 50 sesiones (0,536 €) con noticias confirmadas.",
-   "title": "The Platform Group cae un 11,9 % tras un rebote del 58 %",
-   "reason": "Fase de tendencia bajista: 0,333 €, un 94 % bajo máximos y -11,9 % hoy tras el salto del 58 % del 7-dic. En 8 casos parecidos en 5 años, 7 devolvieron la mitad en 20 sesiones (giveBack20 del 93 %) y ya ha devuelto el 66 %. Sin fundamentales (el dato viene vacío) y sin titulares localizados, no hay nada que sostenga el rebote.",
-   "news": "Sin titulares de las últimas 48 h que expliquen la caída de hoy.",
-   "risk": "Si devuelve el 100 % del salto vuelve a 0,278 €.",
-   "thesis": "Sin una tesis fundamentada: sin datos de PER, ventas ni margen en los datos de hoy.",
-   "breaks": "Cierre bajo 0,278 € (precio previo al salto).",
-   "valuation": "Sin datos de valoración disponibles (PER, ventas y márgenes vacíos); un precio de 0,33 € tras caer un 94 % es especulativo.",
+   "watchFor": "Retroceso hacia 0,36–0,38 € no basta: esperar a ver el balance y una base de varias semanas.",
+   "title": "The Platform Group cae un 10 % tras su salto del 58 %",
+   "reason": "Fase de tendencia bajista: 0,339 €, un 94 % bajo máximos y –10,3 % hoy, 8 sesiones después del salto del 58 % (3,3 sigmas, euforia) con un 62 % ya devuelto. En n=8 casos parecidos, 7 devolvieron la mitad y giveBack20 medio del 93 %; contexto bajista.",
+   "news": "Sin titulares nuevos relevantes hoy; la caída continúa tras el salto del 7-dic.",
+   "risk": "Pérdida total posible: acción por debajo de 0,40 € y bajo de máximos en un 94 %.",
+   "thesis": "Sin tesis clara de inversión hoy.",
+   "breaks": "Nuevo mínimo bajo 0,278 € (precio previo al salto).",
+   "valuation": "Sin PER ni datos de fundamentales disponibles.",
    "catalysts": [],
    "sources": []
   },
-  "WDC": {
+  "ANET": {
    "verdict": "mantener",
    "confidence": 55,
    "entry": "vigilar",
    "entryConfidence": 50,
-   "watchFor": "Retroceso hacia la media de 50 sesiones (328,1 $) sin perder el nivel.",
-   "title": "Western Digital sube un 11 % con el repunte de la memoria",
-   "reason": "Fase lateral: 347,8 $, +11 % hoy y +23,8 % en 30 días, aunque sigue un 53 % bajo máximos. La subida acompaña al repunte de SanDisk y las acciones de memoria (EBC Financial) y al mensaje del CEO de que el 60 % de los bits de almacenamiento masivo irá en UltraSMR (TIKR). PER 11 con ventas +43 % y margen neto del 69 %.",
-   "news": "El CEO de Western Digital dice que «el 60 % de todos los bits nearline» llevarán UltraSMR; Seagate recompra acciones aprovechando la caída.",
-   "risk": "Un salto del 11 % en un día en un valor de beta 2,2 puede devolverse rápido.",
-   "thesis": "Ventas +43 %, BPA +269 % y margen neto del 69 % con demanda de almacenamiento para IA.",
-   "breaks": "Cierre bajo 328 $ (media de 50 sesiones) o un crecimiento de ventas inferior al 30 %.",
-   "valuation": "PER 11 con ventas +43 % y BPA +269 %: barata frente a su máximo de 800 $, pero con precio/valor contable de 16,6.",
+   "watchFor": "Retroceso hacia 200 $ o confirmación de pedidos de IA.",
+   "title": "Arista alcanza máximos históricos a 217 $",
+   "reason": "Fase de tendencia alcista: 218 $ en máximos tras +16,9 % en 30 días y +7,6 % hoy. PER 50,6, ventas +40,7 % y margen del 40 %.",
+   "news": "Las acciones de Arista alcanzan máximos históricos a 217,47 $ (Investing.com).",
+   "risk": "Comprar en máximos con PER 50 deja poco margen.",
+   "thesis": "Redes para centros de datos de IA con ventas +40,7 % y margen del 40 %.",
+   "breaks": "Cierre bajo 190 $ o ventas por debajo del +30 %.",
+   "valuation": "PER 50,6, precio/ventas 20 y beneficio +41,7 %: cara pero con crecimiento.",
    "catalysts": [],
    "sources": [
     {
-     "t": "Acciones de memoria: causas del repunte en SanDisk y Western Digital (EBC Financial Group)",
-     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUk4zbHBaTzdCZUtiOGxGUWlTQlhvZVBQTFZaSXFKQ0xUdThZT2Nmd200TDA5UUk0WXNpZDllSU94eC1XbWJwSmQzYWZUa1RldmRFbzdWWmgtUVdiOG5uTFVqbkRQcWlGWVBOUUtiTUw1amVzYXJtajR3Uy1TOEMtQmRfNTdJYWpIbWxtU01XbGZldXdCZVU0aThoUHo?oc=5"
-    },
-    {
-     "t": "«El 60 % de todos los bits nearline» llevarán UltraSMR, dice el CEO de Western Digital (TIKR.com)",
-     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTXl2YUphQ21ZSm5KYnE0cVN3NkZaeXJsYld1eFM1SlBvTXNVVGJYdUxWVVRHTWRuNHJaQTBsY2lvRzliTWlJYjlHV3QxN2ozU25rejFNSkV3bFNQNEVpSUYzOXlQZy1XRWlteE4ybWhET2s0M0gySThzcXZHMVFyVm0yNG5SUktQM0FWbXl1cWRtUmhsd2w0elFhakw1SzFEN1dkQlRDZXM3M2FPa3VnbUpRUkdDTzllakVxWjNQUTJpYzZ0bmlUTm5DblowNWs?oc=5"
-    },
-    {
-     "t": "Sandisk sigue un 177 % arriba en 2026: ¿tomar beneficios o comprar más? (TIKR.com)",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX09IYURybVhsdjM2RnloVmNJSVpMX21CR21GUVJydXFrSVJ5bkZ5bnFIcXpMSlE1QnhMSDhLWEtMbHVzYlZUZ3g0bVNTRlIyaG1GNE5GcFg5aEw0b0NhWE0wMUpEbFp3bWtpcmREVm5Sa3ZWNVVGcVdqSV9aRGl2WmdaQUM4bG1jc2hOc01xSEc0cklRbG1oWUFiNHdIWG5mQnVYdjRfZUt3d1BRNkE?oc=5"
+     "t": "Las acciones de Arista Networks alcanzan máximos históricos a 217,47 $ (Investing.com)",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZGd5V2ZmZXBGR3hYMjY1TG5FMUc1SXF4V1BnYVoycWVsQ2FadVF4dDI2X3hfM3hCaE9fclMwSnZOODI2cG9jaVhCYk9wdXVLU2Z1QTBMNV9ac0ZGYjZXWTlZRFBkUlZuQ1h1MXpTOXltaVhOQVVEeUdRVmpYblo0eVdtSHlhU2JCOThhSUpaUnhfVi1NekhjTWVXUG5uaUtuTnB5c1g3ZkJQVmhrZlkxeHNOS2RHdW80VUtpQ1hyZWpFTGkySXVZZ0R3bw?oc=5"
     }
    ]
   },
-  "MSTR": {
-   "verdict": "reducir",
-   "confidence": 60,
-   "entry": "evitar",
-   "entryConfidence": 80,
-   "watchFor": "Recuperar la media de 50 sesiones (110,7 $) y un régimen cripto superior a 40/100.",
-   "title": "Strategy cae un 5,5 % y pierde un 48 % en 30 días",
-   "reason": "Fase de tendencia bajista: 53,6 $, un 72,6 % bajo máximos y RSI de 24,5. Mueve 1.180 M$ de Bitcoin mientras sus pérdidas superan su valor bursátil (Cryptonews) y Bitcoin sigue en régimen de riesgo (21/100). Precio/valor contable 0,95 y margen neto de -2.760 %: depende del precio de Bitcoin.",
-   "news": "Strategy mueve Bitcoin por 1.180 M$ mientras las pérdidas superan su valor bursátil (Cryptonews); Investing.com habla de una subida puntual hoy.",
-   "risk": "Una nueva caída de Bitcoin amplifica las pérdidas de la empresa por su apalancamiento (beta 3,8).",
-   "thesis": "Apalancada en Bitcoin: solo vale si Bitcoin recupera la tendencia y la empresa financia el balance.",
-   "breaks": "Cierre bajo 50 $ o venta forzada de más Bitcoin.",
-   "valuation": "Precio/valor contable 0,95 y precio/ventas 48 con margen neto de -2.760 %: cotiza por debajo de libros pero sin flujo de caja.",
-   "catalysts": [],
-   "sources": [
-    {
-     "t": "Strategy mueve Bitcoin por 1.180 M$ mientras las pérdidas superan su valor bursátil (Cryptonews.net)",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3RVJMQll1MllUZlpnWWY5MENyZHFGdmRpeW5xV2pha05tcWkxOFotVU1RNFRaeFM3eHE4TnE1VFY2M0lFUklpSU1kMmJ2Nlh3bmVaaHVKclpVRUpM?oc=5"
-    },
-    {
-     "t": "¿Por qué las acciones de Strategy se disparan hoy? (Investing.com España)",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaFFnanFxRjZ6bXM0SVd0M2JqS29rSW1QTmFvZDdndU1vcUZ1SXJvcVZ0Zm5nVW5SVXp1TEdtZzZQZl9abTY1QzNSTEpJTGJ1MFBUMVNIOFRJcE93RFFRWkZXNUNTSXVGSnhxd3RxbjV4MDQ4YXVhdzVUS085RkpycHpJZndlWllHVUNOR085T1U0SWlHdF9fa2FadXB4SExxR21BdGl5a0tjT3ZvVlE?oc=5"
-    },
-    {
-     "t": "Acciones a seguir: Nvidia, Lennar y Strategy mueven a Wall Street (BitFinanzas)",
-     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHRwb1ZTMlk2OGZ5VDZ2bmVVajg2eVBQNUFFMXZYdW1kWkcxWERqRi1DVHBqRlVoR2xCRDJld2xzeWZwY01faVgzLXlVWkJvb2VIcnBxVXBQUEg5dy1aUFFrSUdLUVRucWx1SVN6djdBZVVULVFmTzdVc1BiZWxFZHNVRHQwOFpMSnR3YmdEd2lLQQ?oc=5"
-    }
-   ]
-  },
-  "ORCL": {
+  "PLTR": {
    "verdict": "mantener",
-   "confidence": 45,
+   "confidence": 50,
    "entry": "vigilar",
    "entryConfidence": 40,
-   "watchFor": "Cierre sobre la media de 50 sesiones (119,1 $) con resultados de Micron y Oracle favorables.",
-   "title": "Oracle sube un 3,8 % pero sigue un 55 % bajo máximos",
-   "reason": "Fase de tendencia bajista: 112,4 $, un 54,7 % bajo máximos y bajo las medias de 50 (119,1 $) y 200 sesiones (149,1 $). Hoy sube un 3,8 % con el rebote de la IA; FXStreet se pregunta si los resultados de Oracle y Micron pueden salvar a los mercados. PER 19,5 con ventas +27,5 % y beneficio +11,2 %.",
-   "news": "FXStreet plantea si las ganancias de Oracle y Micron pueden salvar a los mercados.",
-   "risk": "Si no recupera 119 $, el rebote queda como simple alivio dentro de una tendencia bajista.",
-   "thesis": "Ventas +27,5 % con la nube de IA y PER 19,5 frente a un máximo de 250 $.",
-   "breaks": "Cierre bajo 92 $ (mínimo de 52 semanas) o ventas creciendo menos del 20 %.",
-   "valuation": "PER 19,5, precio/ventas 4,4, ventas +27,5 % y BPA +11,2 %: más barata que Microsoft en crecimiento, con margen neto del 22,7 %.",
+   "watchFor": "Retroceso hacia 175 $ o resultados que confirmen ventas +80 %.",
+   "title": "Palantir sube un 3,4 % con PER de 120",
+   "reason": "Fase de tendencia alcista: 189,3 $, +20,9 % en 30 días y a un 9,5 % de máximos. Ventas +87 % y margen del 50 %, pero precio/ventas 60.",
+   "news": "Investing.com se pregunta por qué sube hoy Palantir con el rally tecnológico.",
+   "risk": "Precio/ventas de 60: un fallo en resultados provocaría una caída fuerte.",
+   "thesis": "Ventas +87 % y beneficio por acción +234 % con margen del 50 %.",
+   "breaks": "Cierre bajo 160 $ o ventas por debajo del +60 %.",
+   "valuation": "PER 120 y precio/ventas 60: la más cara del grupo.",
    "catalysts": [],
    "sources": [
     {
-     "t": "¿Pueden las ganancias de Oracle y Micron salvar a los mercados? (FXStreet)",
-     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0xGemhaaHZTQlpUY0tsM0xoZ0VkdlFhY24zQ1BjQ3hpd3kwcFlYMUhvQmM2Z3Q4ZDhhTkZvRUdOc2R2bm1LY0lsNnRyUnlYeVJKOTFLZWRLZ0JHdkl2eDA0T0FDZWtWWnUya3VINFVCTjMyWEVrdjRDU2l5cmZJdjJtX2xERVZPZmpQTnhjYjUxYWhFcTZiUGdJTXM2OVZXN00yYlpB?oc=5"
+     "t": "¿Por qué sube hoy la acción de Palantir? (Investing.com México)",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2Ewemczd0hDUHc0QzRybE5CcEJPREFuYVRNd0Z3NEVlNGk0R1NoMlZtZjVqZlI3WHRsOUZITk9IV3p1U2RjNFJVX3JSUFpMWHNQX2FtOWhlWFgyWEJoMUNQYVVhREhWNXZfLUVMWTNhOG1nQmlGMEJpTW8wNjJZSlBDemY2NUk4LWRNMl90TkY2MUpKMmxzMndIMTNTd1hyWE9ZTVJKd1N0dDV6R3dkQW9B?oc=5"
+    }
+   ]
+  },
+  "SPOT": {
+   "verdict": "mantener",
+   "confidence": 50,
+   "entry": "vigilar",
+   "entryConfidence": 50,
+   "watchFor": "Retroceso hacia 560 $ o confirmación del objetivo de BofA (685 $).",
+   "title": "Spotify cae un 3,1 % pese al respaldo de BofA",
+   "reason": "Fase de tendencia alcista: 593 $, a un 8,5 % de máximos con –3,1 % hoy. BofA mantiene compra con objetivo de 685 $ (Bolsamania). PER 39,8, ventas +11,3 % y beneficio +114 %.",
+   "news": "BofA mantiene la compra y fija objetivo de 685 $ (Bolsamania); Investing.com pregunta por qué cae hoy.",
+   "risk": "Crecimiento de ventas del 11 % con PER 40 es una combinación exigente.",
+   "thesis": "Suscriptores y márgenes en alza, beneficio por acción +114 %.",
+   "breaks": "Cierre bajo 530 $ o ventas por debajo del +8 %.",
+   "valuation": "PER 39,8, margen neto 15,7 %.",
+   "catalysts": [],
+   "sources": [
+    {
+     "t": "BofA mantiene la compra en Spotify y fija su objetivo en 685 $ (Bolsamania)",
+     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOGF0aUNBa1BFaTd0cFFCRjJKZXlmNnl5SHR5WkFNWW44Nkc4TDFFeDkxRWZjdjBqSjF5TjFVdlZBdDBxWktqU3lmSU1pY0J4QW9ULXNRb001Rm0tMG1zQUdTOURjLUJjd0ZXWEw4QlFoTWRIY0VQNGxnZExvbi1nRXZ2clY3aUJSOXdVWTRBdXhiTzJKWmJXUk9UZzhzR0JXZUItbFVYZ3dtT0tSbnVmODl1QlRuTzV1M0dLOVZ2c2JzZHhDaVllS3VPLVJkUHBwZWRLZk9sWGduSHlvMTJQZjBR0gHnAUFVX3lxTE0yVFM3WXZ0aS00bDZnSS1kZTg1WUp2UXpmcWxaUFhUZXRHSTRkUHpGd09xc0l0Z3VaS0VmdHJMSldNSjlhME9xcHpRdHJJSldOenY5U0haSktuVGw5VnFxYmhpSEJKR2puZ2wwQUFVb3BMSG1HaGRJazBoR0FPQ3Q4MlV1QnlqWE9RZ3RqWV9YWnM3dVI4VWNUTXJCZFJ3czJKdmVBc25DQ3BJUndDYjBHVWd0V2FieFNJMG5sam1GcU9IVGVDNXFFbkJ6NERhSkozcmtENl9paWpZYlZiYkFsSEM3WmdDZw?oc=5"
+    }
+   ]
+  },
+  "COST": {
+   "verdict": "mantener",
+   "confidence": 55,
+   "entry": "vigilar",
+   "entryConfidence": 55,
+   "watchFor": "Estabilización del RSI sobre 40 o caída hacia 950 $.",
+   "title": "Costco cae un 9 % en 30 días con RSI de 32",
+   "reason": "Fase de corrección en tendencia alcista: 1.010 $, 10,1 % bajo máximos (1.124 $) y RSI de 32 (sobreventa). PER 46 con ventas +11 % y margen del 3,1 %.",
+   "news": "Sin titulares nuevos en las últimas 48 horas.",
+   "risk": "PER 46 es alto para un minorista de margen del 3 %.",
+   "thesis": "Ventas +11,1 %, beneficio +17,4 % y fidelidad de socios.",
+   "breaks": "Cierre bajo 950 $ o ventas comparables bajo el +5 %.",
+   "valuation": "PER 46 y margen 3,1 %: cara frente a su historia.",
+   "catalysts": [],
+   "sources": []
+  },
+  "SNDK": {
+   "verdict": "vigilar",
+   "confidence": 45,
+   "entry": "vigilar",
+   "entryConfidence": 45,
+   "watchFor": "Cierre sobre 110 $ o resultados que confirmen márgenes.",
+   "title": "Sandisk sube un 4,9 % pero sigue un 67 % bajo máximos",
+   "reason": "Fase lateral: 96,5 $, un 66,9 % bajo máximos. Sube con Micron y el repunte de memoria (Invezz). PER 4,8, ventas +272 % y margen 67 %: ciclo de memoria muy volátil.",
+   "news": "Las acciones de SanDisk se disparan con Micron (XTB, Invezz).",
+   "risk": "Ciclo de memoria: beta 3,5.",
+   "thesis": "Ventas +272 % y margen neto 67 % por precios de memoria.",
+   "breaks": "Cierre bajo 75 $ o caída de precios de NAND.",
+   "valuation": "PER 4,8: barata por ser un pico de ciclo.",
+   "catalysts": [],
+   "sources": [
+    {
+     "t": "¿Por qué suben las acciones de Micron y SanDisk este jueves? (Invezz)",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSE5QRFI1OElUcVZYdmN1ek1EREM5ajZMN1F1UEJQQmx0cG5QYnFjNkZCeUZqaHVjZDEzdFBsNkZhdm15ZURia3d6VGdWMnJXUVpqUWtIcVktTXdLbnZCNEFTc2xIM2FDUzhzZllzT09lLWx5VjBSQURIMEt3V1Y3RzF3NmdzdG0tcmZ1VDJUNGhicnM0LVdUVzBCRmNHcXJuRkcw?oc=5"
     }
    ]
   }
