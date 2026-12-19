@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T13:37:42.380Z",
+ "at": "2026-12-19T21:35:19.552Z",
  "market": {
   "regime": "neutral",
   "summary": "Wall Street cierra su mejor semana en meses: el Nasdaq sube un 1,92 % el viernes hasta 24.888 puntos y cerca de un 5,5 % en la semana, y el S&P 500 un 1,46 % hasta 7.301, aunque Micron cae casi un 9 % pese a batir previsiones por una guía «decepcionante». El dinero sigue caro: la Fed subió 25 pb hasta 4,00-4,25 % el 9 de diciembre con una mediana de 4,6 % para 2027, el BCE también subió y Lagarde apunta a otra subida con Hernández de Cos al mando, y el bono a 10 años de EE. UU. ronda el 4,98 %. El petróleo marca mínimos de cuatro meses (Chevron y Shell caen un 9-10 % en unas sesiones) y las criptos rebotan con fuerza dentro de un régimen aún en RISK_OFF. El lunes 21 Anthropic entra en el Nasdaq-100 con compras forzosas de fondos estimadas en 19.000 M$ (JPMorgan).",
@@ -119,19 +119,11 @@
     "revolut": "desconocido",
     "note": "Microcapitalización con rango de 4-6 $ y unos 6,3 millones de acciones; fecha tentativa de la semana del 21 de diciembre, sin confirmar ni dato de Revolut.",
     "u": "https://www.marketbeat.com/ipos/"
-   },
-   {
-    "name": "Primagrove",
-    "ticker": "YHTE",
-    "market": "Nasdaq (según Meros Equity; MarketBeat no indica mercado)",
-    "revolut": "desconocido",
-    "note": "Microcapitalización con rango de 4-6 $ y unos 6,3 millones de acciones; fecha tentativa de la semana del 21 de diciembre, sin confirmar ni dato de Revolut.",
-    "u": "https://www.marketbeat.com/ipos/"
    }
   ]
  },
  "crypto": {
-  "summary": "El régimen cripto marca 9,7/100 (RISK_OFF): Bitcoin cotiza bajo sus medias de 50 y 200 sesiones, 0 % de 19 altcoins sobre su media de 200 y la caída desde máximos es del 51 %; pesan la tendencia (5/100) y la dominancia en desriesgo (10/100). Bitcoin sube un 7,7 % y Ether un 9,7 % en el día, y los ETF de Bitcoin cortan seis sesiones de salidas (1.153 M$) con entradas de unos 12,6 M$, pero con score < 40 el rebote no cambia la prudencia."
+  "summary": "El régimen cripto marca 9,7/100 (RISK_OFF): Bitcoin cotiza bajo sus medias de 50 y 200 sesiones, 0 % de 19 altcoins sobre su media de 200 y la caída desde máximos es del 51 %; pesan la tendencia (5/100) y la dominancia en desriesgo (10/100). Bitcoin rebota un 3,7 % (44.284 €) y Ether un 4,4 % (1.462 €) en la última sesión, aún un 47-49 % bajo máximos, y los ETF de Bitcoin cortan seis sesiones de salidas (1.153 M$) con entradas de unos 12,6 M$, pero con score < 40 el rebote no cambia la prudencia."
  },
  "notes": {
   "NVDA": {
@@ -398,7 +390,7 @@
    "entryConfidence": 75,
    "watchFor": "Cierre diario sobre la media de 50 sesiones (54.852 €) con régimen cripto por encima de 40.",
    "title": "Bitcoin rebota un 7,7 % en régimen RISK_OFF",
-   "reason": "Tendencia bajista: 44.299 € (+7,7 % hoy) frente a la media de 50 sesiones (54.852 €) y a un 47 % bajo su máximo. El régimen marca 9,7/100: el rebote llega sin volumen que lo confirme (DiarioBitcoin) y con seis sesiones previas de salidas de ETF por 1.153 M$, así que conviene aprovechar el rebote para reducir.",
+   "reason": "Tendencia bajista: 44.284 € (+3,7 % en la última sesión) frente a la media de 50 sesiones (54.852 €) y a un 47 % bajo su máximo. El régimen marca 9,7/100: el rebote llega sin volumen que lo confirme (DiarioBitcoin) y con seis sesiones previas de salidas de ETF por 1.153 M$, así que conviene aprovechar el rebote para reducir.",
    "news": "Los ETF de Bitcoin regresan a las entradas el viernes (12,6 M$) tras seis sesiones de salidas, MARA vende BTC para pagar préstamos y Citi recorta el objetivo de Strategy a 105 $ (TradingView).",
    "risk": "Un cierre bajo 41.100 € confirmaría nuevos mínimos con un régimen cripto de 9,7/100.",
    "thesis": "Escasez y adopción institucional; hoy domina el régimen de riesgo y los ETF registran salidas.",
@@ -427,7 +419,7 @@
    "entryConfidence": 70,
    "watchFor": "Recuperar la media de 50 sesiones (1.596 €) con entradas netas sostenidas en los ETF de Ether.",
    "title": "Ether sube un 9,7 % pero sigue bajo las medias",
-   "reason": "Tendencia bajista: 1.463 € (+9,7 % hoy) bajo las medias de 50 (1.596 €) y 200 sesiones (1.799 €), un 49 % bajo su máximo. Los ETF de Ether atraen unos 49 M$ y las posiciones cortas alimentan el repunte, pero con régimen 9,7/100 es un rebote de cortos, no un cambio de tendencia.",
+   "reason": "Tendencia bajista: 1.462 € (+4,4 % en la última sesión) bajo las medias de 50 (1.596 €) y 200 sesiones (1.799 €), un 49 % bajo su máximo. Los ETF de Ether atraen unos 49 M$ y las posiciones cortas alimentan el repunte, pero con régimen 9,7/100 es un rebote de cortos, no un cambio de tendencia.",
    "news": "Ether falla en 1.500 dólares y se acerca al soporte de 1.400 (Merca2); la fundación busca protección cuántica y Citi publica su previsión cripto para 2027 (Invezz).",
    "risk": "Un cierre bajo 1.300 € o ETF de Ether con nuevas salidas rompería la tesis.",
    "thesis": "Mayor red de contratos inteligentes y entradas netas esporádicas en ETF.",
