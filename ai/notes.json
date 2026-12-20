@@ -1,8 +1,8 @@
 {
- "at": "2026-12-19T21:35:19.552Z",
+ "at": "2026-12-20T07:35:39.040Z",
  "market": {
   "regime": "neutral",
-  "summary": "Wall Street cierra su mejor semana en meses: el Nasdaq sube un 1,92 % el viernes hasta 24.888 puntos y cerca de un 5,5 % en la semana, y el S&P 500 un 1,46 % hasta 7.301, aunque Micron cae casi un 9 % pese a batir previsiones por una guía «decepcionante». El dinero sigue caro: la Fed subió 25 pb hasta 4,00-4,25 % el 9 de diciembre con una mediana de 4,6 % para 2027, el BCE también subió y Lagarde apunta a otra subida con Hernández de Cos al mando, y el bono a 10 años de EE. UU. ronda el 4,98 %. El petróleo marca mínimos de cuatro meses (Chevron y Shell caen un 9-10 % en unas sesiones) y las criptos rebotan con fuerza dentro de un régimen aún en RISK_OFF. El lunes 21 Anthropic entra en el Nasdaq-100 con compras forzosas de fondos estimadas en 19.000 M$ (JPMorgan).",
+  "summary": "Wall Street cerró la semana con fuerte rebote (Nasdaq +1,92 % el viernes y cerca de +5,5 % semanal) y el fin de semana trae poca novedad: el lunes 21 Anthropic entra en el Nasdaq-100 con compras forzosas de fondos estimadas en 19.000 M$ (JPMorgan) tras superar los 2 billones de capitalización. El dinero sigue caro (Fed +25 pb hasta 4,00-4,25 % el 9 de diciembre, BCE al alza, bono a 10 años de EE. UU. cerca del 4,98 %) y el martes 23 se publican el PCE de noviembre y la tercera estimación del PIB del tercer trimestre. El crudo en mínimos de cuatro meses penaliza a Chevron y Shell, y las criptos retroceden de nuevo (Bitcoin 43.546 €, -1,5 %) con los ETF de Bitcoin sumando salidas de 5.340 M$ en los 30 días hasta el 17 de diciembre (SoSoValue).",
   "events": [
    {
     "t": "Wall Street cierra una semana de fuerte rebote: Nasdaq +1,92 % el viernes y cerca de +5,5 % semanal (Business Insider España)",
@@ -45,6 +45,18 @@
     "impact": "medio",
     "affects": "Bitcoin, Ethereum, criptomonedas",
     "u": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026/"
+   },
+   {
+    "t": "Michael Burry confirma posiciones cortas en Palo Alto y CrowdStrike por valoración (Stocktwits)",
+    "impact": "medio",
+    "affects": "Ciberseguridad (PANW, CRWD, Zscaler)",
+    "u": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU"
+   },
+   {
+    "t": "Los ETF de Bitcoin pierden 5.340 M$ en 30 días y Citi ve pocas entradas en 2027 por el riesgo cuántico (FinanceFeeds)",
+    "impact": "medio",
+    "affects": "Bitcoin, Ethereum, mineras",
+    "u": "https://financefeeds.com/crypto-etfs-zero-inflows-2027-citi/"
    }
   ],
   "scenarios": [
@@ -68,6 +80,11 @@
    {
     "d": "2026-12-21",
     "e": "Anthropic entra en el Nasdaq-100 antes de la apertura, con la reconstitución anual del índice",
+    "imp": "alto"
+   },
+   {
+    "d": "2026-12-23",
+    "e": "PCE de noviembre y tercera estimación del PIB del tercer trimestre de EE. UU.",
     "imp": "alto"
    },
    {
@@ -123,7 +140,7 @@
   ]
  },
  "crypto": {
-  "summary": "El régimen cripto marca 9,7/100 (RISK_OFF): Bitcoin cotiza bajo sus medias de 50 y 200 sesiones, 0 % de 19 altcoins sobre su media de 200 y la caída desde máximos es del 51 %; pesan la tendencia (5/100) y la dominancia en desriesgo (10/100). Bitcoin rebota un 3,7 % (44.284 €) y Ether un 4,4 % (1.462 €) en la última sesión, aún un 47-49 % bajo máximos, y los ETF de Bitcoin cortan seis sesiones de salidas (1.153 M$) con entradas de unos 12,6 M$, pero con score < 40 el rebote no cambia la prudencia."
+  "summary": "El régimen cripto marca 9,7/100 (RISK_OFF): Bitcoin (43.546 €, -1,5 % hoy y -20,6 % en 30 días) está bajo sus medias de 50 y 200 sesiones con 0 % de 19 altcoins sobre la de 200; pesan la tendencia (5/100) y la dominancia en desriesgo (10/100), y no hay datos de financiación. Los ETF de Bitcoin acumulan salidas de 5.340 M$ en 30 días y Citi prevé entradas casi nulas en 2027, así que con score < 40 se mantiene la prudencia."
  },
  "notes": {
   "NVDA": {
@@ -134,7 +151,7 @@
    "watchFor": "Cierre diario sobre la media de 50 sesiones (174 $) o ventas aún creciendo más de un 60 % en los próximos resultados, con fecha por confirmar.",
    "title": "Nvidia rebota, pero el gráfico sigue roto",
    "reason": "Fase de tendencia bajista: cotiza a 141,8 $, un 41 % bajo su máximo y bajo sus medias de 50 (174 $) y 200 sesiones (199 $), aunque sube un 2,5 % en una sesión en que los chips lideraron Wall Street. PER 14,6 con ventas +93 % y margen neto del 62,5 % es barato, pero las dudas por el regreso de Huang y la caída de Micron (-9 %) impiden reforzar.",
-   "news": "La junta explicó al Congreso por qué reinstauró a Huang tras consultar a altos cargos de Trump (CNN en Español); TradingView recuerda ventas +103 % y que Trump dice haber resuelto la disputa por los envíos de chips a China.",
+   "news": "Vozpopuli repasa el año más difícil de Huang con Nvidia perdiendo unos tres billones en bolsa desde máximos; directivos vendieron acciones por 3,9 M$ (BitFinanzas) y Nvidia detalló la presión de la Casa Blanca para devolver a Huang al cargo (Telemundo).",
    "risk": "Beta 2,4: más revelaciones sobre la gestión de la junta o un freno a las exportaciones a China pueden devolver el rebote.",
    "thesis": "Ventas +93 %, beneficio por acción +130,5 % y margen neto del 62,5 %; demanda de IA sostenida por clientes como Anthropic.",
    "breaks": "Cierre mensual bajo 118 $ (mínimo de 52 semanas) o ventas creciendo menos del +60 % en los próximos resultados.",
@@ -198,8 +215,8 @@
    "watchFor": "Retroceso hacia la media de 50 sesiones (382 $) o un RSI por debajo de 55 antes de entrar.",
    "title": "Palo Alto: +44 % en un mes, muy estirada",
    "reason": "Tendencia alcista en máximos (490 $, +44 % en 30 días) con RSI 70; el rally llega de la fiebre por ciberseguridad y de Wells Fargo subiendo su objetivo a 540 $. Con PER 841, precio/ventas 30,7 y ventas +30 %, la valoración está muy exigente: mejor esperar un retroceso que perseguirla.",
-   "news": "Wells Fargo eleva su objetivo a 540 $ (TIKR); Google presenta Gemini Titanium, un modelo de ciberseguridad que supone un nuevo rival; otro objetivo de consenso a 12 meses de 440,8 $ implica una bajada del 5 % (TradingView).",
-   "risk": "Cotiza un 11 % por encima del objetivo de consenso (440,8 $) y Google entra en su mercado con Gemini Titanium.",
+   "news": "Michael Burry confirma que está corto en Palo Alto y CrowdStrike por valoración (30 veces ventas frente a menos de 10 a principios de año, según Stocktwits); Wells Fargo eleva su objetivo a 540 $ (TIKR).",
+   "risk": "Con el 44 % ganado en 30 días y el RSI en 70, cualquier recogida de beneficios del sector puede restar un 10-15 % rápido; Burry apuesta por ello.",
    "thesis": "Ventas +30,3 %, plataforma unificada de ciberseguridad y compras de IA como Clutch.",
    "breaks": "Cierre bajo 404 $ o ventas creciendo por debajo del +25 %.",
    "valuation": "PER 841 y precio/ventas 30,7 con ventas +30,3 % y beneficio por acción -61 %: más barata en ventas que CrowdStrike (45,9) pero más de 3 veces su mínimo de 52 semanas (140 $).",
@@ -216,6 +233,10 @@
     {
      "t": "Palo Alto Networks: el precio objetivo a 12 meses implica una bajada del 5 % (TradingView)",
      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oODd4TjZ1VGhrR2NWRXI1NmlZTVJVNzRXWDE4MDNlcWc4RlU2eGJDbmxtaXdsN19qa3lPVkpZRFh5SHRYSDRfc0k4LXNxSjZDZXFxZUphZjV5YmN0NloxdjdyOTRqQWNiUmZRZg?oc=5"
+    },
+    {
+     "t": "Michael Burry sigue con su plan de apostar en corto contra PANW y CRWD (Stocktwits)",
+     "u": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU"
     }
    ]
   },
@@ -227,7 +248,7 @@
    "watchFor": "Retroceso hacia la media de 50 sesiones (239 $) con ventas aún creciendo por encima del +25 %.",
    "title": "CrowdStrike sube un 5,8 % con la fiebre cripto-ciber",
    "reason": "Tendencia alcista: cotiza a 258,5 $ (+5,8 % hoy, +9 % en 30 días), sobre sus medias de 50 (239 $) y 200 sesiones (189 $). Con ventas +25,9 % y margen neto de solo el 2 %, el precio/ventas de 45,9 es exigente y la subida de hoy sigue al rally del sector.",
-   "news": "El Economista destaca la fiebre por la ciberseguridad con CrowdStrike y Palo Alto como protagonistas, y Wells Fargo sube su objetivo de Zscaler a 315 $ (TIKR).",
+   "news": "Michael Burry confirma su posición corta en CrowdStrike y Palo Alto por valoración (Stocktwits); Almaviva se suma a QuiltWorks de CrowdStrike para seguridad de IA (Foro3D).",
    "risk": "El sector compite con Gemini Titanium de Google y cotiza con múltiplos de ventas por encima de 30.",
    "thesis": "Ventas +25,9 %, plataforma de seguridad nativa en la nube y demanda por agentes de IA.",
    "breaks": "Cierre bajo 225 $ o ventas creciendo por debajo del +20 %.",
@@ -241,6 +262,10 @@
     {
      "t": "Wells Fargo sube su objetivo de Zscaler a 315 $ (TIKR)",
      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUnU5STN4QVpkdEgtd09pSlRWWDZrVUFvMFVacFVwM0c2UEtfbW9YTUZOSDZyNGxpTlpRWHZrejVyUERua21lV1JCb1dzWXlrR0tHa1RJVmJvaktNa2hLeWRURnI0V0ppbWYzYm1BSTBwY0hhRkZOR1g5YkU4RFNheS0ySVdqNkVXMEpOWEg5T0lDUnJ6bThYYU5B?oc=5"
+    },
+    {
+     "t": "Michael Burry sigue con su plan de apostar en corto contra PANW y CRWD (Stocktwits)",
+     "u": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU"
     }
    ]
   },
@@ -390,11 +415,11 @@
    "entryConfidence": 75,
    "watchFor": "Cierre diario sobre la media de 50 sesiones (54.852 €) con régimen cripto por encima de 40.",
    "title": "Bitcoin rebota un 7,7 % en régimen RISK_OFF",
-   "reason": "Tendencia bajista: 44.284 € (+3,7 % en la última sesión) frente a la media de 50 sesiones (54.852 €) y a un 47 % bajo su máximo. El régimen marca 9,7/100: el rebote llega sin volumen que lo confirme (DiarioBitcoin) y con seis sesiones previas de salidas de ETF por 1.153 M$, así que conviene aprovechar el rebote para reducir.",
-   "news": "Los ETF de Bitcoin regresan a las entradas el viernes (12,6 M$) tras seis sesiones de salidas, MARA vende BTC para pagar préstamos y Citi recorta el objetivo de Strategy a 105 $ (TradingView).",
+   "reason": "Tendencia bajista: 43.546 € (-1,5 % hoy, -20,6 % en 30 días) bajo las medias de 50 (54.336 €) y 200 sesiones (60.730 €) y un 47,7 % bajo máximos. El régimen marca 9,7/100 y los ETF suman salidas de 5.340 M$ en 30 días (SoSoValue), así que el rebote del viernes no cambia la prudencia: conviene aprovecharlo para reducir.",
+   "news": "Bitcoin oscila en 43.600 € en una jornada de ligera corrección (Las Provincias) y se mantiene sobre 46.000 $ entre salidas de ETF y previsiones bajistas para 2027 (Investing.com); Citi cree que los ETF cripto apenas recibirán entradas en 2027 por el riesgo cuántico (FinanceFeeds).",
    "risk": "Un cierre bajo 41.100 € confirmaría nuevos mínimos con un régimen cripto de 9,7/100.",
    "thesis": "Escasez y adopción institucional; hoy domina el régimen de riesgo y los ETF registran salidas.",
-   "breaks": "Cierre bajo 41.100 € o nuevas salidas netas de ETF (1.100 M$ en diciembre hasta el lunes 14).",
+   "breaks": "Cierre bajo 41.100 € o nuevas salidas netas de ETF superiores a 1.000 M$ en una semana.",
    "valuation": "Régimen 9,7/100 (RISK_OFF): 0 % de 19 altcoins sobre su media de 200 sesiones, dominancia 53,4 % (-4,7 pts en 30 días) y caída del 51 % desde máximos.",
    "catalysts": [],
    "sources": [
@@ -409,6 +434,10 @@
     {
      "t": "Bitcoin rebota un 11 % y supera los 47.000 dólares en dos días (Euribor.com.es)",
      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0p0ZFhEQ2MwenVzMVhFT3JTQTZuZko5TDh4dno2OEVadmdkZU81Nnh6MDZ2alZsd09DMDNjMEp6dzNmejliSDNiTmhVRkxyNnBmSWl6OU1NbzNDRGJOdDNhendhNThkZ1FaT3R3NmtEc0V2LUV6d1VFY3UxVFlQZkJJOXRHZWRPSkZFVThWZ2QycENCUzdyTFRzWFBSbDN2?oc=5"
+    },
+    {
+     "t": "Los ETF de Bitcoin y Ether registran fuertes salidas en 2026 y una recuperación desigual en 2027 (Crypto Briefing)",
+     "u": "https://cryptobriefing.com/bitcoin-ether-etf-outflows-2026-recovery/"
     }
    ]
   },
@@ -419,8 +448,8 @@
    "entryConfidence": 70,
    "watchFor": "Recuperar la media de 50 sesiones (1.596 €) con entradas netas sostenidas en los ETF de Ether.",
    "title": "Ether sube un 9,7 % pero sigue bajo las medias",
-   "reason": "Tendencia bajista: 1.462 € (+4,4 % en la última sesión) bajo las medias de 50 (1.596 €) y 200 sesiones (1.799 €), un 49 % bajo su máximo. Los ETF de Ether atraen unos 49 M$ y las posiciones cortas alimentan el repunte, pero con régimen 9,7/100 es un rebote de cortos, no un cambio de tendencia.",
-   "news": "Ether falla en 1.500 dólares y se acerca al soporte de 1.400 (Merca2); la fundación busca protección cuántica y Citi publica su previsión cripto para 2027 (Invezz).",
+   "reason": "Tendencia bajista: 1.447 € (-1,5 % hoy) bajo las medias de 50 (1.585 €) y 200 sesiones (1.799 €) y un 49,8 % bajo máximos, aunque con RSI 51 y -4,4 % en 30 días aguanta mejor que Bitcoin. Con régimen 9,7/100 el rebote del viernes fue de cortos, no un cambio de tendencia: mantener sin reforzar.",
+   "news": "Ethereum cede un 0,92 % y pierde impulso (DiarioBitcoin); Ether acumula una caída del 51,6 % en 2026 y Citi ve pocas entradas en ETF cripto en 2027 (FinanceFeeds).",
    "risk": "Un cierre bajo 1.300 € o ETF de Ether con nuevas salidas rompería la tesis.",
    "thesis": "Mayor red de contratos inteligentes y entradas netas esporádicas en ETF.",
    "breaks": "Cierre bajo 1.300 € o ETF de Ether encadenando salidas (cinco jornadas seguidas según Kucoin).",
@@ -438,6 +467,10 @@
     {
      "t": "Previsión cripto de Citi para 2027: Bitcoin, Ethereum y ETF (Invezz)",
      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPazREVU1JWXAxMEhpTnlKWVhvMHJPYnpBNkgzejlJMXRwNW9YM0EtWVlUSjdWd2pfWHVwdDhURmlaYlNSaFQwc1VKVm1NV2hxWmlEeGhGSWs2NnZjWXhqN2lnT3FrLS1lbzBKMXNVc2N6OGlKZklGQWVfWjNPLUxibVJSb3BsY0ctYlVBNl9vSjdzSThrUVBLanZJOGV0OTBIcGc?oc=5"
+    },
+    {
+     "t": "Los ETF de Bitcoin y Ether registran fuertes salidas en 2026 y una recuperación desigual en 2027 (Crypto Briefing)",
+     "u": "https://cryptobriefing.com/bitcoin-ether-etf-outflows-2026-recovery/"
     }
    ]
   },
