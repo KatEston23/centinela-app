@@ -1,8 +1,8 @@
 {
- "at": "2026-12-20T07:35:39.040Z",
+ "at": "2026-12-20T13:35:28.499Z",
  "market": {
   "regime": "neutral",
-  "summary": "Wall Street cerró la semana con fuerte rebote (Nasdaq +1,92 % el viernes y cerca de +5,5 % semanal) y el fin de semana trae poca novedad: el lunes 21 Anthropic entra en el Nasdaq-100 con compras forzosas de fondos estimadas en 19.000 M$ (JPMorgan) tras superar los 2 billones de capitalización. El dinero sigue caro (Fed +25 pb hasta 4,00-4,25 % el 9 de diciembre, BCE al alza, bono a 10 años de EE. UU. cerca del 4,98 %) y el martes 23 se publican el PCE de noviembre y la tercera estimación del PIB del tercer trimestre. El crudo en mínimos de cuatro meses penaliza a Chevron y Shell, y las criptos retroceden de nuevo (Bitcoin 43.546 €, -1,5 %) con los ETF de Bitcoin sumando salidas de 5.340 M$ en los 30 días hasta el 17 de diciembre (SoSoValue).",
+  "summary": "Wall Street cerró la semana con fuerte rebote (Nasdaq +1,92 % el viernes y cerca de +5,5 % semanal) y el fin de semana trae poca novedad: el lunes 21 Anthropic entra en el Nasdaq-100 con compras forzosas de fondos estimadas en 19.000 M$ (JPMorgan) tras superar los 2 billones de capitalización. El dinero sigue caro (Fed +25 pb hasta 4,00-4,25 % el 9 de diciembre, BCE al 2,75 % tras su subida y BoE estable en el 4 %, bono a 10 años de EE. UU. cerca del 4,98 %) y el martes 23 se publican el PCE de noviembre y la tercera estimación del PIB del tercer trimestre. El crudo en mínimos de cuatro meses penaliza a Chevron y Shell, y las criptos retroceden de nuevo (Bitcoin 44.142 €, -0,5 %) con los ETF de Bitcoin perdiendo 902 M$ en la semana (TradingView) y 5.340 M$ en 30 días (SoSoValue). Los mercados de EE. UU. están cerrados hasta el lunes, así que los precios son los del cierre del viernes.",
   "events": [
    {
     "t": "Wall Street cierra una semana de fuerte rebote: Nasdaq +1,92 % el viernes y cerca de +5,5 % semanal (Business Insider España)",
@@ -57,6 +57,18 @@
     "impact": "medio",
     "affects": "Bitcoin, Ethereum, mineras",
     "u": "https://financefeeds.com/crypto-etfs-zero-inflows-2027-citi/"
+   },
+   {
+    "t": "El BCE eleva los tipos al 2,75 % y el Banco de Inglaterra mantiene el 4 % (Bit2Me News)",
+    "impact": "medio",
+    "affects": "Bancos europeos, euro, bonos",
+    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vREpNVE82Z1ZVdXJtV05oRHR4Z3Bzb29YNlZKWEExNHRObHFiQXBmaFFJNE1UcW9ZLUFPOTVlMGp1cVRIZ2tRUXYzVVNDUTY4aWIyRWxGOHhxelBfd2dHWG1oVWpEMlNTcXZTdEFoRTJFQQ?oc=5"
+   },
+   {
+    "t": "Técnicas Reunidas vuelve al Ibex 35 el lunes en lugar de Acciona Energía (Europa Press)",
+    "impact": "bajo",
+    "affects": "Ibex 35, fondos indexados españoles",
+    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSEJnSHJvNS1tTG5YYVRSZ2Y2Y2lhSnVYWVpxc29TZFZ6V0hGUWw2ZWtYOEZFU0tocEJ4ZUNCZkxHbW0wM19zdlBnNzNmMHdRdmJlbTdiLXRtdk1mRTNKbkllTkVTc05SekF4TkY3UW1lbzFDbEIwSmpxSWtablpCSE9ielNGRE5kNWVObW5qcGxXUHBjLWZyWEk0d1AtREYxWEo1NWx3TUlDZmZMVmJQVGF2RzBOZ045WG9QMEY3NUtNRi03SHdZVjdCV3NiNkE3d0NMclRBUFZKc19hN3dpWEhVTlZVXzJuaWYxcA?oc=5"
    }
   ],
   "scenarios": [
@@ -140,7 +152,7 @@
   ]
  },
  "crypto": {
-  "summary": "El régimen cripto marca 9,7/100 (RISK_OFF): Bitcoin (43.546 €, -1,5 % hoy y -20,6 % en 30 días) está bajo sus medias de 50 y 200 sesiones con 0 % de 19 altcoins sobre la de 200; pesan la tendencia (5/100) y la dominancia en desriesgo (10/100), y no hay datos de financiación. Los ETF de Bitcoin acumulan salidas de 5.340 M$ en 30 días y Citi prevé entradas casi nulas en 2027, así que con score < 40 se mantiene la prudencia."
+  "summary": "El régimen cripto marca 9,7/100 (RISK_OFF): Bitcoin (44.142 €, -0,5 % hoy y -19,5 % en 30 días) está bajo sus medias de 50 y 200 sesiones con 0 % de 19 altcoins sobre la de 200; pesan la tendencia (5/100) y la dominancia en desriesgo (10/100), y no hay datos de financiación. Los ETF de Bitcoin perdieron 902 M$ en la semana mientras los de Ether captaron 43 M$ (TradingView), y Citi prevé entradas casi nulas en 2027, así que con score < 40 se mantiene la prudencia."
  },
  "notes": {
   "NVDA": {
@@ -176,11 +188,11 @@
    "verdict": "mantener",
    "confidence": 45,
    "entry": "vigilar",
-   "entryConfidence": 35,
+   "entryConfidence": 30,
    "watchFor": "Retroceso hacia los 135-140 $ tras la entrada al Nasdaq-100 del 21 de diciembre, cuando termine la compra forzosa de los fondos.",
-   "title": "Anthropic sube un 12,8 % antes del Nasdaq-100",
+   "title": "Anthropic en máximos antes del Nasdaq-100",
    "reason": "Sin historial suficiente para fase, pero cotiza a 153,9 $ (+12,8 % hoy), con RSI 78 y en máximos, justo antes de entrar en el Nasdaq-100 el lunes 21; JPMorgan calcula unos 19.000 M$ de compras indexadas, que suelen agotarse tras la entrada. Precio/ventas de 52 y margen neto de -343 % dejan poco margen de error, así que no se refuerza.",
-   "news": "Daniela Amodei se convierte en la mujer más rica de EE. UU. (El Confidencial) y Dario Amodei critica la vuelta de Huang a Nvidia (Infobae); Forbes destaca que ya vale más que casi todo el S&P 500.",
+   "news": "Daniela Amodei se convierte en la mujer más rica de EE. UU. (El Confidencial) y Dario Amodei critica la vuelta de Huang a Nvidia (Infobae); Forbes destaca que ya vale más que casi todo el S&P 500. Solo 12 de las 35 incorporaciones previas al Nasdaq-100 subieron el primer día (FinanceFeeds), y Cinco Días recuerda que llega con un alza cercana al 90 %.",
    "risk": "Entrada al índice ya descontada: tras el 21 de diciembre desaparece el comprador forzoso y el RSI de 78 invita a recogidas de beneficios.",
    "thesis": "Demanda de IA, acceso a chips (17.000 M$ en conversaciones para comprar chips de Nvidia) e inclusión en el Nasdaq-100.",
    "breaks": "Cierre bajo 105 $ o fracaso del acuerdo de financiación de chips de 17.000 M$.",
@@ -204,6 +216,10 @@
     {
      "t": "Anthropic, fechas clave a vigilar empezando por la entrada del lunes en el Nasdaq 100 (Yahoo Finanzas)",
      "u": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-key-dates-watch-100000518.html"
+    },
+    {
+     "t": "Solo 12 de 35 incorporaciones al Nasdaq-100 subieron el primer día (FinanceFeeds)",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ25TeE1kUlVsbnhZb1NiODF3MnZVamNLazkweXR2SERzTGd3ZmxYeXhmWExTOUt3Z1BlTnRWWVdsN2ZkSkwxX3BLRzNfSHhyNEhfNHA3WGJJVTlLb0F6XzJjMGEzcktfaDl3ekp2MjFBbVlMYjMwaU1GeGhaRmwzZjhmbFUtSWNDVnF0cg?oc=5"
     }
    ]
   },
@@ -414,8 +430,8 @@
    "entry": "evitar",
    "entryConfidence": 75,
    "watchFor": "Cierre diario sobre la media de 50 sesiones (54.852 €) con régimen cripto por encima de 40.",
-   "title": "Bitcoin rebota un 7,7 % en régimen RISK_OFF",
-   "reason": "Tendencia bajista: 43.546 € (-1,5 % hoy, -20,6 % en 30 días) bajo las medias de 50 (54.336 €) y 200 sesiones (60.730 €) y un 47,7 % bajo máximos. El régimen marca 9,7/100 y los ETF suman salidas de 5.340 M$ en 30 días (SoSoValue), así que el rebote del viernes no cambia la prudencia: conviene aprovecharlo para reducir.",
+   "title": "Bitcoin sigue bajista con ETF en salida",
+   "reason": "Tendencia bajista: 44.142 € (-0,5 % hoy, -19,5 % en 30 días) bajo las medias de 50 (54.336 €) y 200 sesiones (60.730 €) y un 46,9 % bajo máximos. El régimen marca 9,7/100 y los ETF perdieron 902 M$ en la semana (TradingView) y 5.340 M$ en 30 días (SoSoValue), así que el rebote del viernes no cambia la prudencia: conviene aprovecharlo para reducir.",
    "news": "Bitcoin oscila en 43.600 € en una jornada de ligera corrección (Las Provincias) y se mantiene sobre 46.000 $ entre salidas de ETF y previsiones bajistas para 2027 (Investing.com); Citi cree que los ETF cripto apenas recibirán entradas en 2027 por el riesgo cuántico (FinanceFeeds).",
    "risk": "Un cierre bajo 41.100 € confirmaría nuevos mínimos con un régimen cripto de 9,7/100.",
    "thesis": "Escasez y adopción institucional; hoy domina el régimen de riesgo y los ETF registran salidas.",
@@ -423,10 +439,6 @@
    "valuation": "Régimen 9,7/100 (RISK_OFF): 0 % de 19 altcoins sobre su media de 200 sesiones, dominancia 53,4 % (-4,7 pts en 30 días) y caída del 51 % desde máximos.",
    "catalysts": [],
    "sources": [
-    {
-     "t": "Bitcoin el 19 de diciembre de 2026: rebote limitado frente a una tendencia aún bajista (DiarioBitcoin)",
-     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV0t6ZDE3dkladjE4eFhER3N6aGxfTWsxenJ4dXJ5c25VcHVndndXMzlmakx6OUhRdDFxcUc3Z0wxRGRaX0U4N2piMzN6eDRrTm1TbFJXcU96cnNLSGJ0b1VvSnNVX0hzYVRCTEFGNURKOFREZE42VGl4cm5jN1VtbFBzMGtlS1dOYXBhSVAxMDJ4WmR5enRmMi1odFJ6bjdkbDVQLVBNbzB2Wms1TXRQNkFqX21xWDdYYVY5cTE2YWd3S1dWSDhSNg?oc=5"
-    },
     {
      "t": "Datos clave: los ETF de Bitcoin avanzan, vuelven las salidas semanales y MARA vende BTC (TradingView)",
      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mSzYxSUluVzBCNkotc3JyS1VnbDIyWHhjRXVyV3NHejVrNWd2YzZQejdIU1hBX3A1dDhwUzMyblZIeEVBWElzWUNBLWpFMTgtakx2NTRmUE1JeVVtNjRqS1FRY1dKazA5X2p5LQ?oc=5"
@@ -438,6 +450,10 @@
     {
      "t": "Los ETF de Bitcoin y Ether registran fuertes salidas en 2026 y una recuperación desigual en 2027 (Crypto Briefing)",
      "u": "https://cryptobriefing.com/bitcoin-ether-etf-outflows-2026-recovery/"
+    },
+    {
+     "t": "Los ETF de Bitcoin perdieron 902 M$ en la semana (TradingView)",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52Nmw5VDdUdi0xLTFxSFZmU2kxb1o4c1lnWFpFN0RVR3hhNjZSeHAyLThEUDhOZS1TRlJvbDM3UmZlNGJYeXhHd3l3QlNYamdhOURIRzRwRVZ0RHJjT1lQbk5KVDA5eUNWQkd3LQ?oc=5"
     }
    ]
   },
@@ -448,18 +464,14 @@
    "entryConfidence": 70,
    "watchFor": "Recuperar la media de 50 sesiones (1.596 €) con entradas netas sostenidas en los ETF de Ether.",
    "title": "Ether sube un 9,7 % pero sigue bajo las medias",
-   "reason": "Tendencia bajista: 1.447 € (-1,5 % hoy) bajo las medias de 50 (1.585 €) y 200 sesiones (1.799 €) y un 49,8 % bajo máximos, aunque con RSI 51 y -4,4 % en 30 días aguanta mejor que Bitcoin. Con régimen 9,7/100 el rebote del viernes fue de cortos, no un cambio de tendencia: mantener sin reforzar.",
-   "news": "Ethereum cede un 0,92 % y pierde impulso (DiarioBitcoin); Ether acumula una caída del 51,6 % en 2026 y Citi ve pocas entradas en ETF cripto en 2027 (FinanceFeeds).",
+   "reason": "Tendencia bajista: 1.468 € (+0,2 % hoy) bajo las medias de 50 (1.585 €) y 200 sesiones (1.799 €) y un 49,8 % bajo máximos, aunque con RSI 51 y -4,4 % en 30 días aguanta mejor que Bitcoin. Con régimen 9,7/100 el rebote del viernes fue de cortos, no un cambio de tendencia: mantener sin reforzar.",
+   "news": "Ethereum cede un 0,92 % y pierde impulso (DiarioBitcoin); Ether acumula una caída del 51,6 % en 2026 y Citi ve pocas entradas en ETF cripto en 2027 (FinanceFeeds). Los ETF de Ether captaron 43 M$ mientras los de Bitcoin sangraron 902 M$ (TradingView).",
    "risk": "Un cierre bajo 1.300 € o ETF de Ether con nuevas salidas rompería la tesis.",
    "thesis": "Mayor red de contratos inteligentes y entradas netas esporádicas en ETF.",
    "breaks": "Cierre bajo 1.300 € o ETF de Ether encadenando salidas (cinco jornadas seguidas según Kucoin).",
    "valuation": "Régimen cripto 9,7/100, ETF con entradas de 49 M$ tras salidas previas y Ether 49 % bajo su máximo.",
    "catalysts": [],
    "sources": [
-    {
-     "t": "Datos clave: los ETF de Ethereum vuelven a registrar entradas y las posiciones cortas impulsan el repunte (TradingView)",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzOERwT2hwdlIzNTJKSWdDOU90eGdWaFp1Y2F4Ry1tektlVzFUTmU2WHBYcGk3ekZxTHB0TUZfM3ZMbVBNalRLdFVFekpDbFctRU9iTXFMOE9VVVFBaDh3NmdkcU9EanhpR2oyTQ?oc=5"
-    },
     {
      "t": "Precio de Ethereum hoy: ETH falla en 1.500 dólares y se acerca al soporte de 1.400 (Merca2)",
      "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OU01nVnA2a09Ib3hwNjN1WUU0VUhFTVBuR2I4T2dmeVJlNlJTeFVDVXlWZDRkM1JxX3dDSEN2ODBMbjlQTXFqNmN2VnpuVE9XTGdKMlRvN1E3MDZnUDlxeGZmSUtDRGVxMGIzVHlaSjhGenRVZnIyNXJfVFRnMHM?oc=5"
@@ -471,6 +483,10 @@
     {
      "t": "Los ETF de Bitcoin y Ether registran fuertes salidas en 2026 y una recuperación desigual en 2027 (Crypto Briefing)",
      "u": "https://cryptobriefing.com/bitcoin-ether-etf-outflows-2026-recovery/"
+    },
+    {
+     "t": "Los ETF de Ethereum captaron 43 M$ (TradingView)",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TX3Juc0k1a3B6SGJxaEZsWTdUYm04Um9hZEQ1UG9SVVRfeXlZeWFseWthX2RlMmlDdWFfbVRRQVQ3dHFwdG1VMmluOHVRa19fYWdxLXE5WFZKTmctM2M1aXc2N3ptb2ZPd2xKRw?oc=5"
     }
    ]
   },
