@@ -1,20 +1,26 @@
 {
- "at": "2026-12-21T07:36:30.959Z",
+ "at": "2026-12-21T13:36:01.024Z",
  "market": {
-  "regime": "risk-off",
-  "summary": "Wall Street llega a la semana navideña tras un rebote del Nasdaq del 1,9 % el viernes (MarketScreener), aunque el índice activa el «cruce de la muerte» (medias de 50 y 200 sesiones) y sigue pendiente del PCE y de la inflación. El BCE subió 25 pb el 17-dic hasta el 2,75 % en el depósito, la última reunión de Lagarde, y el euro cae a 1,0669. En EE. UU. el foco es Nvidia (investigación en el Congreso por chips desviados a China) y la entrada hoy de Anthropic en el Nasdaq-100. Las criptos siguen en aversión al riesgo (score 9,7/100) y bitcoin cae con volumen débil.",
+  "regime": "neutral",
+  "summary": "Wall Street arranca la semana navideña con optimismo: los futuros del Nasdaq 100 tocan máximos de cinco semanas (MarketScreener) y el S&P 500 consolida su mejor repunte desde abril de 2025 (Estrategias de Inversión), a la espera del PCE de esta semana. En Europa el Ibex 35 supera los 19.100 puntos pese al desplome de Logista (-9 %) y Enagás (-7 %) por el recorte de ingresos de la CNMC, y el BCE no ve la inflación por debajo del 3 % hasta 2028. En EE. UU. Anthropic entra hoy en el Nasdaq-100 y cae más de un 2 % en preapertura (Yahoo Finanzas), mientras Nvidia sigue bajo presión política por los chips a China. Las criptos siguen en aversión al riesgo (score 9,7/100), con bitcoin y ether cayendo un 5 % en 24 h.",
   "events": [
    {
-    "t": "El BCE sube tipos 25 pb hasta el 2,75 % en la última reunión de Lagarde (Euronews)",
+    "t": "Los futuros del Nasdaq 100 alcanzan máximos de cinco semanas ante el «rally» de fin de año (MarketScreener)",
     "impact": "alto",
-    "affects": "Bancos, bonos europeos, euro y valores de crecimiento europeos",
-    "u": "https://es.euronews.com/2026/12/17/lagarde-defiende-la-subida-de-tipos-del-bce-pero-alerta-de-una-nube-de-incertidumbre"
+    "affects": "Tecnología, semiconductores y ciberseguridad (PANW, CRWD, ANET, AMD)",
+    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYU56ekVadmRJMkJzd2R5Zzg1RXVTR1VqZ1VpbzdXN1gxbE1Hc1J1SnBlS2tWRnB5cDVsMEgyZ1pTMzN0TmZWYzAxLWZEcXMyWmZ6MUlOSkxPeldHN3lOQWY3MlhDTFlUclViblhLczRuWkx1ekxBdFFUa1JLTV9GX3k1WTY4MW9vS3F0MGdTSVVNTGFROVlxQm4wUERyQUNqdFNSMklROWQyX1hpOFdQbDRnQUQtV0lwVFJlX0Nqb3F3TjdaSlU1Yzd5cWFIM2FjVENMSkY5X3MxN3NZT3l4U2VwOU5xU25UVzR4Zg?oc=5"
    },
    {
-    "t": "El Nasdaq rebota un 1,9 % el viernes, pero activa el «cruce de la muerte» (MarketScreener / Territorio Fintech)",
+    "t": "El BCE no prevé inflación por debajo del 3 % hasta 2028 y retrasa el objetivo del 2 % a 2029 (Líder Actual)",
+    "impact": "alto",
+    "affects": "Bancos, bonos europeos, euro y valores de crecimiento europeos",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMDBRLTBqd285blVqZEh5QTc1MVFoRlJHLTJzS3NEUHhlbkk5YnJ6d1ZkcXVsb2dQUWtLOVlldWNmZVJKbHlxMERfeHdoNFY3aHFyTjJYUUZ4NWZZMDlwQTM1SXN2dmllWjU2Z2c4elVDd1kzY2VJa2M2Ty1ibWVCU2RrVDdLR2dPZmE4bEwxSS1sVHhyLVNCS1BIMnc0NHRfbG1UMzZBZlgwdzR0VXhraDhyNnplOUtkeGo5SUVmU0c?oc=5"
+   },
+   {
+    "t": "Enagás (-7 %) y Logista (-9 %) se hunden en el Ibex tras el recorte de ingresos de la CNMC (Finanzas.com)",
     "impact": "medio",
-    "affects": "Tecnología, semiconductores y ciberseguridad (CRWD, PANW y ANET suben hoy entre un 3 % y un 6 %)",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVlh0cEs3aDFTeWU0OHJZb0JZVVpSRWliTHNnUzVTdmdFdzFhSnJvRmF0Mkg0aW4tN2kxSWs4dUJtSVZjb2FScGsyWVI0QmwzQy1pcUJPZHhfTUM0ZWlGcVBLUmdtbXdnMGJPb0hhb0d6VU84N0lPT25aWkplQjlMM2ZBUHpxRWNPM280U1hkUGVfUkFNWk1qQ3dDMEZveHVRbkNUdHBraw?oc=5"
+    "affects": "Utilities y distribución en España; sin efecto directo en el resto del Ibex (+0,6 %)",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUklDQTdnMFdDRVBHOExXYk16aUxpX3Fvc2Z6Nlo5ZHVZRHFBcTZ6QmdFVmd1d3hiVEdZaDIzcHFfVXV5czZETDVDVnFDRFVNMmJSQUN3VWtyU002WUNDdnVtMXZ1TVlsNHFTc0lsWnVneV90TzRoZ01tMW5FT3VidmczSVpUeGhpbnkxN2hvSGozYjJkMkFoVNIBngFBVV95cUxPbjg0Q19kY2VGbXY5RzJ1clBJN0daVlJOcUVZTmZicnhPaTdPbTVNeks4dWE5YzBVY1ZtMTRDMHNSX1lXbFdZdVFIanNTZUFGTXg0ZkF1UHNNdE5fSmp6NjJPSTZUNEdaVU1ldzgyLUtoNW42d3JyY2VTblRSSlIySXgyV1NUTkJTQ3FNUG4zV1NIbFhPeFpjSXp0Z2tXQQ?oc=5"
    },
    {
     "t": "Semana del PCE: la inflación subyacente se espera en el 3,3 % anual (Reuters/Kitco)",
@@ -23,10 +29,10 @@
     "u": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
    },
    {
-    "t": "Anthropic entra en el Nasdaq-100 el 21 de diciembre con una demanda pasiva estimada en más de 12.000 M$ (Finviz)",
+    "t": "Anthropic entra en el Nasdaq-100 y cae más de un 2 % en preapertura: «vender la noticia» (Investing.com España)",
     "impact": "alto",
-    "affects": "Nasdaq-100, IA, fondos indexados y Nvidia/Microsoft como socios",
-    "u": "https://finviz.com/news/430113/anthropic-shares-rise-as-nasdaq-100-inclusion-is-scheduled-for-december-21-under-fast-entry-rule"
+    "affects": "Nasdaq-100, IA, fondos indexados y socios como Nvidia y Microsoft",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFZHZTc1ektyN1NYQVhlbTk2Uk1CN3ZfcVhQX19icVA0WXJGbVU1bWNLV2I0d3h6RjNiUlVrRlltazZSYVg3c2lnZWxpdWprOTM0Q19xeVc3N0h0X2lRREN5dmdSVDNUR1Nsdmhiako1bkVQYXpnN3pKcnRuQUxTNFFwUnBOcVNocy1NNXNMbFVqYU5DdjU1VVQwUnU5ZkNNS2gtVWNZQXQwUktMRUFFa0NiTUlOUDdqN2c?oc=5"
    },
    {
     "t": "El Congreso de EE. UU. investiga a Nvidia por chips desviados a China vía Megaspeed (Roll Call)",
@@ -35,10 +41,10 @@
     "u": "https://rollcall.com/2026/12/01/lawmakers-want-more-from-huang-after-daylong-interview"
    },
    {
-    "t": "Los ETF de bitcoin pierden más de 1.000 M$ en cinco jornadas hasta el 16-dic (The Block)",
+    "t": "Bitcoin y ether caen un 5 % en 24 h mientras los ETF de Ether rompen 11 semanas de salidas con 48 M$ (Merca2.es)",
     "impact": "medio",
     "affects": "Bitcoin, Ethereum y criptos",
-    "u": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNW5PM0V2eXg2d3dNNlNnVVpDMWdYOWNwX09iMExkVUFVYm16c0E3Tm8wd05GeXBPdktGZGlwNFBuUWJhNXF2MDNSSmRXbEN4eDlLaU1LMXNxaVUteVBMVGlXdUMwak9BLUlVNlZMa0J2YlhaUHdXNjlZaC1CNFNDTXEwZnU?oc=5"
    }
   ],
   "scenarios": [
@@ -75,6 +81,11 @@
     "imp": "medio"
    },
    {
+    "d": "2026-12-25",
+    "e": "Vencimiento de opciones de bitcoin en Navidad (Estrategias de Inversión)",
+    "imp": "medio"
+   },
+   {
     "d": "2027-01-19",
     "e": "Resultados de Goldman Sachs: prueba de las comisiones de OPV (TIKR)",
     "imp": "medio"
@@ -100,7 +111,7 @@
   ]
  },
  "crypto": {
-  "summary": "El régimen cripto es RISK_OFF con un score de 9,7/100: bitcoin bajo sus medias de 50 y 200 sesiones, 0 % de 19 altcoins sobre su media de 200 sesiones y un 52,8 % de caída desde el máximo anual; el dato de funding no está disponible. Bitcoin cae hoy un 1,2 % con volumen débil (DiarioBitcoin) y los ETF de Ether rompen 11 semanas de salidas, aunque ETH lucha por sostener 1.500 $ (DiarioBitcoin); Michael Saylor insinúa una compra de Strategy para Navidad."
+  "summary": "El régimen cripto es RISK_OFF con un score de 9,7/100: bitcoin bajo sus medias de 50 y 200 sesiones, 0 % de 19 altcoins sobre su media de 200 sesiones y un 52,8 % de caída desde el máximo anual; el funding no está disponible. Hoy BTC cae un 4,7 % y ETH un 5,7 % en euros; los ETF de Ether rompen 11 semanas de salidas con 48 M$ (Merca2.es) y el 25-dic hay un gran vencimiento de opciones de bitcoin (Estrategias de Inversión)."
  },
  "notes": {
   "NVDA": {
@@ -111,7 +122,7 @@
    "watchFor": "Que el voto de la Cámara del 21-dic sobre cinco leyes de chips no endurezca las exportaciones y que el precio recupere 160 $.",
    "title": "Barata en PER, pero con riesgo político real",
    "reason": "Fase bajista (-40,7 % desde máximos) y titulares negativos: Nueva York investiga qué sabía el consejo sobre los vínculos de Huang con Megaspeed. Con PER 15, ventas +93 % y margen neto 62,5 % la valoración es muy baja, pero no hay catalizador confirmado que anule la tendencia.",
-   "news": "Nueva York investiga al consejo por los vínculos de Huang con Megaspeed y la Cámara vota el lunes cinco leyes sobre chips; Berkshire prefiere recomprar 9.600 M$ de acciones propias antes que comprar Nvidia.",
+   "news": "El Senado aprueba leyes de chips y falta la votación en la Cámara (FinanceFeeds); demócratas y republicanos exigen una respuesta más dura contra China en la audiencia de Lutnick (World Socialist Web Site); sube un 1,9 % hoy.",
    "risk": "Mayores restricciones de exportación a China y una investigación penal que se alargue.",
    "thesis": "Ventas +93 %, beneficio por acción +130,5 % y margen neto del 62,5 % con PER 15; la demanda de IA, con clientes como Anthropic, sostiene el crecimiento.",
    "breaks": "Cierre mensual bajo 118 $ (mínimo de 52 semanas) o ventas creciendo menos del +60 % en los próximos resultados.",
@@ -124,6 +135,10 @@
     }
    ],
    "sources": [
+    {
+     "t": "Acciones de Nvidia: el Senado aprueba leyes de chips, votación en la Cámara (FinanceFeeds)",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNckRvczZKbDQybFFEY01GUkhLYkltenhlREdTNW80ZGxrdEs0emdielBUVlZsV0FQdXpFTjBVUENKT1ozOHFETzhCN3RQbjZQWEo0ZUlTODNSanY2b1RaZnM0VHhGSnd6blRFRmd2OTlrS0Z5OEplbklCZ1h6OVIyVw?oc=5"
+    },
     {
      "t": "Nueva York investiga qué sabía el consejo de Nvidia sobre los vínculos de Huang con Megaspeed (fomoera.com)",
      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSdnA0UWVSWkt1UjVRcTQyOWdKOWw1MVJRbFU4M3ZBRXZ2Wk5kNEdWVVhuaXZUZ3JDREkxY2dDbzNORzNnY1l6TlY4ejRTYmNYOGZzcnpuVHBSMlVXRFRCUGNRem5IdkF5Sndxc2ZsbjBidnct?oc=5"
@@ -143,14 +158,14 @@
    "confidence": 55,
    "entry": "vigilar",
    "entryConfidence": 40,
-   "watchFor": "Un retroceso hacia 125-130 $ tras la entrada en el Nasdaq-100 del 21-dic, o resultados que muestren ingresos creciendo y margen mejorando.",
-   "title": "Sube un 12,8 % antes de entrar en el Nasdaq-100",
-   "reason": "Sin historia suficiente para la fase, pero el valor sube un 12,8 % en un día, con RSI 78, justo antes del 21-dic, cuando entra en el Nasdaq-100. Compras de fondos indexados ya descontadas pueden convertirse en «vender la noticia»; SpaceX cayó cerca de un 7 % el día que entró. Precio/ventas 58,8 y margen -343 % no dejan margen de error.",
-   "news": "Anthropic entra hoy en el Nasdaq-100 tras revalorizarse un 28 % desde el anuncio (Benzinga España) y lanzó Rattle, un lenguaje con pruebas matemáticas para validar código de IA (Infobae).",
+   "watchFor": "Un retroceso hacia 125-130 $ tras la entrada en el índice, o resultados con ingresos creciendo y margen mejorando.",
+   "title": "Entra en el Nasdaq-100 y cae un 2 % en preapertura",
+   "reason": "Sin historia suficiente para la fase, pero sube un 56,7 % en 30 días con RSI 75,6 y hoy cae un 1,8 % el día de su entrada en el Nasdaq-100: el patrón «vender la noticia» tras compras indexadas estimadas en más de 12.000 M$. Precio/ventas 58,8 y margen neto -343 % no dejan margen de error.",
+   "news": "Anthropic se incorpora hoy al Nasdaq-100 cinco semanas después de debutar en bolsa y cae más de un 2 % en las operaciones previas a la apertura (Yahoo Finanzas, Investing.com).",
    "risk": "Recogida de beneficios tras la entrada en el índice, con RSI 78 y precio un 85 % sobre los 83 $ de la OPV.",
    "thesis": "Demanda de IA, acceso a chips (17.000 M$ en conversaciones para comprar chips de Nvidia) y entrada en el Nasdaq-100.",
    "breaks": "Cierre bajo 105 $ o fracaso del acuerdo de financiación de chips de 17.000 M$.",
-   "valuation": "Precio/ventas 58,8 y margen neto de -342,7 %; la OPV fue a 83 $ y recaudó 81.300 M$, y hoy cotiza a 153,9 $.",
+   "valuation": "Precio/ventas 58,8 y margen neto de -342,7 %; la OPV fue a 83 $ y hoy cotiza a 152,2 $, un 83 % por encima.",
    "catalysts": [
     {
      "d": "2026-12-21",
@@ -164,12 +179,12 @@
      "u": "https://finviz.com/news/430113/anthropic-shares-rise-as-nasdaq-100-inclusion-is-scheduled-for-december-21-under-fast-entry-rule"
     },
     {
-     "t": "Amodei: Anthropic retrasa seis semanas su IA por seguridad (El Ecosistema Startup)",
-     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmVzaGc5OEhITnptWVFqeDltSzNGdjdpcTBWU0dMc3hHM0NzbTZwQjZFNjZOWEZyTG00QlpMc2F6LW1ZdDdUTmh1NDhka0NnOGhxWlJMRUp3Zk5JWlBuQ09nOGZGTjhzUXVlMEUzY3VrMFg4TjZPeUYtdjVIWThjcGlTcDRoSGFtdHlCMm93?oc=5"
+     "t": "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100 (Investing.com España)",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFZHZTc1ektyN1NYQVhlbTk2Uk1CN3ZfcVhQX19icVA0WXJGbVU1bWNLV2I0d3h6RjNiUlVrRlltazZSYVg3c2lnZWxpdWprOTM0Q19xeVc3N0h0X2lRREN5dmdSVDNUR1Nsdmhiako1bkVQYXpnN3pKcnRuQUxTNFFwUnBOcVNocy1NNXNMbFVqYU5DdjU1VVQwUnU5ZkNNS2gtVWNZQXQwUktMRUFFa0NiTUlOUDdqN2c?oc=5"
     },
     {
-     "t": "Anthropic llega al Nasdaq 100 tras revalorizarse un 28 % desde el anuncio (Benzinga España)",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFFNdHEtR2JXRU5aNHVPUFF0QU5lRzI2b3FTWVhrTXVwaDUxbE4tSUhrdUhJSEZXZE45UXZXOW5mYkFHcUxhQjRJVFdSU2lENko2d0I0Nl8xdE5FT0tCZDJoYnRfRW9BSEVVbVFsRDlmLW5TTTZpR214VlAySjBiaW85SnU3LWlzNXRlcy1sY08?oc=5"
+     "t": "Anthropic entra hoy en el Nasdaq 100 tras cinco semanas en bolsa (Finect)",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRXhFZ08teU5LczNZSUhjbXJrS1dHUTNKMGRReldSTy1RZUdqbjAtVVZDVmJnVTBDdmRPV0JrQzVNZ0poaGlURXdjVWFNZ29NY3RSeFE4REdqbE02RW16UE5NRFBmN3lCWDQzRFJsUEE2R0hsRDhBUVRCNFg3RzRqcGFWT1o1YlZoallsdGVsU3lWb19xWVJidlBYRFV6dlVpcWRzVlBrVlVBdWxvWG9BSC1VUG50bEd2aXc?oc=5"
     }
    ]
   },
@@ -275,15 +290,19 @@
    "entry": "vigilar",
    "entryConfidence": 40,
    "watchFor": "Un retroceso hacia 240 $ o que el margen neto supere el 5 % en resultados.",
-   "title": "Sube un 5,8 % en el día, valoración extrema",
-   "reason": "Tendencia alcista, +5,8 % hoy en un sector que sube con el repunte de ciberataques (incidente en el Gobierno de Australia). Precio/ventas 45,8 y margen neto 2 % dejan poca protección si el sector corrige.",
-   "news": "Un ciberincidente en el Gobierno de Australia y una ola de ataques a bancos impulsan a los ETF temáticos de ciberseguridad.",
+   "title": "Sube un 1,9 % hoy, valoración extrema",
+   "reason": "Tendencia alcista (+6,7 % en 30 días, RSI 58,9) tras dispararse junto a Palo Alto por el último susto de IA de OpenAI (Invezz). Precio/ventas 45,8 y margen neto 2 % dejan poca protección si el sector corrige.",
+   "news": "CrowdStrike y Palo Alto se disparan tras el último susto de IA de OpenAI en ciberseguridad (Invezz) y XTB discute si continuará la tendencia en 2027.",
    "risk": "Corrección sectorial tras +63 % en 2026.",
    "thesis": "Ventas +25,9 %, plataforma de seguridad nativa en la nube y demanda por agentes de IA.",
    "breaks": "Cierre bajo 225 $ o ventas creciendo por debajo del +20 %.",
    "valuation": "Precio/ventas 45,8, margen 2 % y ventas +25,9 %; el PER de 2.241 refleja beneficios contables mínimos.",
    "catalysts": [],
    "sources": [
+    {
+     "t": "¿Por qué se disparan CrowdStrike y Palo Alto tras el último susto de IA de OpenAI? (Invezz)",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObE4yQmh3SmRSd0VyM3lxa19Fa1Fqa3VrSHdMYWVXb1ZXZ0U4ZFNYYWg3TUZaNTFzajhpY3JnWkFqVUNURG9jQ0RpQkw5NFA4UWFya2M4aFhhdkpFcTA1U3lLRXlobzlwUXljYWVlUmRtd21yTUtHd2FtRU1uUG9EWVBxUVByUWluUV80Qmd6QmR3U2diSWVOSHNMYzVnaWZjNkxyc3R6Y1J5ejhmMFBlY1ZlbzBoUE9ROVpkN2VHZ3o?oc=5"
+    },
     {
      "t": "Los fondos y ETF temáticos de ciberseguridad capitalizan el tirón de CrowdStrike y Palo Alto (Merca2.es)",
      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWi1nNXptUWc4X21MQmR2ZzQyV1ZzX3VHYWVTbUU1SVZac0FMcFNYN0JXMUdkYXVURXpHNVJMdXRTNXVKVFB0WVpQXy1zcE96RFdfNjlmOGFoZDRoMDFSWDhWZ2NWQkViU09nLVI3NDVFaHV4RS13Q2V6elgxZTRpcXBSMWVIU0J2TWpZaHpSVldfNXc?oc=5"
@@ -388,15 +407,19 @@
    "entry": "vigilar",
    "entryConfidence": 50,
    "watchFor": "Cierre por encima de 210 $ (precio previo) o un retroceso de la zona 198-200 $ que se mantenga.",
-   "title": "Cae un 8,9 % en tres sesiones, recupera la mitad",
-   "reason": "Pánico estadístico (-8,9 %, 3,2 σ) con un 48,9 % ya devuelto. En 5 casos parecidos solo 2 mejoraron a 10 sesiones (pRevert 0,48): no es una señal clara, así que conviene un límite de pérdida claro. PER 14,6, BPA +93 % y dividendo 4,2 %.",
-   "news": "El plan petrolero de Trump en Venezuela enfrenta dudas legales y políticas (The New York Times), lo que añade incertidumbre al sector.",
+   "title": "Cae un 8,9 % en tres sesiones, recupera algo más de la mitad",
+   "reason": "Pánico estadístico (-8,9 %, 3,2 σ) con un 57 % ya devuelto. En 5 casos parecidos solo 2 mejoraron a 10 sesiones (pRevert 0,48): no es señal clara de rebote, así que conviene un límite de pérdida en 191 $. PER 14,6, BPA +93 % y dividendo 4,2 %.",
+   "news": "Un giro de Irak hunde el precio del petróleo hoy (Euribor.com.es), lo que explica la presión sobre el sector; Chevron negocia el contrato de West Qurna 2 en Irak, cuya firma se espera antes del 31-dic según OilPrice (sin confirmar por las partes).",
    "risk": "Cierre bajo 191 $ rompe la tesis.",
    "thesis": "Beneficio por acción +93 %, dividendo del 4,2 %, beta de 0,6 y negocio eléctrico con Microsoft (2,7 GW).",
    "breaks": "Cierre bajo 191 $ o un recorte del dividendo.",
    "valuation": "PER 14,6, precio/ventas 1,75 y dividendo 4,17 %: más cara que Shell (PER 7,9).",
    "catalysts": [],
    "sources": [
+    {
+     "t": "El giro de Irak que hunde el precio del petróleo hoy (Euribor.com.es)",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS1NhSGRwSC1SRHZFd05GUGxRVG9DQy1acDlGVzAzMkxoS1UyZ0k1dEk4eFJWMHNVV3lHQmU2MWNUc2pVdjdLRmdhb194SS1Cc0xlR3JoNDc5Z0RDa0VBOHhWQW1Pb3NXUS1yTUU1SE9sWWNYS0M2V091WDdpTi16NTZn?oc=5"
+    },
     {
      "t": "La apuesta de Donald Trump por el petróleo en Venezuela enfrenta dudas legales y políticas (The New York Times)",
      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFVZMmJrWFYtZGdJSUF2SkRtaVdwN1BXbmhmRzg4RHZYUEdZUWg5cVZQNTBpY0oxN1hSSTBXLW1LWVBaUmR6SGFQaFp4bldJNWVlbTUtVkxOZUVNTVZlZVhSVko3M0thQ19fYkZJMXRZV2otUmtpVnA3Yks0TWlZaFRES0E3alpxdDVfMXRUbDBJZmI1S3Rr?oc=5"
@@ -409,19 +432,23 @@
   },
   "BTC-EUR": {
    "verdict": "reducir",
-   "confidence": 55,
+   "confidence": 60,
    "entry": "evitar",
    "entryConfidence": 70,
    "watchFor": "Que el régimen cripto supere 40 y que el precio recupere la media de 50 sesiones; hoy está en 9,7.",
-   "title": "Bajista y en régimen de aversión al riesgo",
-   "reason": "Fase bajista (-47,5 % desde máximos, -20 % en 30 días) y régimen cripto de 9,7/100: prudencia aunque rebote hoy. Los ETF suman más de 1.000 M$ de salidas en cinco jornadas hasta el 16-dic.",
-   "news": "Bitcoin sube un 0,72 % el 20-dic pero la tendencia sigue bajo presión; el mercado debate la migración poscuántica.",
+   "title": "Cae un 4,7 % hoy y se acerca a 41.100 €",
+   "reason": "Fase bajista (-49,5 % desde máximos, -23 % en 30 días) y régimen cripto de 9,7/100: prudencia. Hoy cae un 4,7 % hasta 42.016 €, solo un 2,2 % por encima del nivel que rompería la tesis (41.100 €), con RSI 35 y vencimiento de opciones en Navidad.",
+   "news": "Bitcoin cae con volumen débil y pone a prueba soportes el 21-dic (DiarioBitcoin); el mercado sigue acusando el miedo a la IA y a la Fed (MarketScreener) y Peter Schiff avisa de que el patrón de mínimos se rompería bajo 15.500 $ (CoinMarketCap).",
    "risk": "Nuevas salidas de ETF y pérdida de 41.100 €.",
    "thesis": "Escasez y adopción institucional; hoy domina el régimen de riesgo y los ETF registran salidas.",
    "breaks": "Cierre bajo 41.100 € o nuevas salidas netas de ETF superiores a 1.000 M$ en una semana.",
    "valuation": "Flujos: los ETF perdieron 1.800 M$ la semana del 4-dic; un 61,4 % del suministro está en pérdidas.",
    "catalysts": [],
    "sources": [
+    {
+     "t": "El bitcoin y las criptomonedas siguen acusando el miedo a la IA y a la Fed (MarketScreener España)",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWFhJQXlmbHRaN3hHOFpMQlJ5TzdzRFgtUUNhSjVWNGgtTE1kMzVRYjBlalpzUTYwak55LVcyWWxyX1cwSU95MkdYbTN2S2FscDZ0WTBWSnJ5c195WjhUWGltUHgyTjhjcFYyd1E5ajJmcG1neC1RbnhKT3RXR0xtSy1ZYnBSdEsxQ2tCMlNObWVIRVdKYU4xRHBkM1RLZlo3ak1uOWMxTElaTUVHRHZ0M2pSNVZCT0pPdk9McG8wMU41V3JfVUQtWlV3?oc=5"
+    },
     {
      "t": "Los ETF de bitcoin rompen seis semanas de salidas con 571 M$ (The Block)",
      "u": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
@@ -442,15 +469,19 @@
    "entry": "evitar",
    "entryConfidence": 70,
    "watchFor": "Que el régimen cripto supere 40 y el precio recupere 1.600 €.",
-   "title": "Bajista, sin flujos que la respalden",
+   "title": "Cae un 5,7 % hoy pese a entradas en ETF",
    "reason": "Fase bajista (-49,7 % desde máximos) y régimen cripto de 9,7/100; hoy avanza poco cerca del máximo intradía pero sin cambio de tendencia. Los fondos de Ether registraron salidas mientras bitcoin sumaba 571 M$.",
-   "news": "Ethereum retira 20 propuestas de la actualización Hegotá para acelerar la seguridad poscuántica.",
+   "news": "Los ETF spot de Ethereum rompen 11 semanas de salidas y captan 48 M$ (Merca2.es), pero el precio cae un 5,7 % hoy; Ethereum planea suspender una sanción de seguridad por temor a ataques cuánticos (CoinDesk).",
    "risk": "Cierre bajo 1.300 € rompe la tesis.",
    "thesis": "Mayor red de contratos inteligentes y entradas netas esporádicas en ETF.",
    "breaks": "Cierre bajo 1.300 € o ETF de Ether encadenando salidas (cinco jornadas seguidas según Kucoin).",
    "valuation": "Flujos: salidas en los ETF de Ether y altcoins según The Block; sin ratio de valoración comparable.",
    "catalysts": [],
    "sources": [
+    {
+     "t": "ETF spot Ethereum rompen 11 semanas de salidas y captan 48 millones de dólares (Merca2.es)",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNW5PM0V2eXg2d3dNNlNnVVpDMWdYOWNwX09iMExkVUFVYm16c0E3Tm8wd05GeXBPdktGZGlwNFBuUWJhNXF2MDNSSmRXbEN4eDlLaU1LMXNxaVUteVBMVGlXdUMwak9BLUlVNlZMa0J2YlhaUHdXNjlZaC1CNFNDTXEwZnU?oc=5"
+    },
     {
      "t": "Ethereum recorta 20 propuestas de Hegotá para acelerar la seguridad poscuántica (Merca2.es)",
      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcVlvMFB2R1NJZTlka0NMQ21jZG9nSnhDSFJfZ2R6Q3pkQ09uaVpyMHpTanZZNlRpNnFEeEdKRmRtMTllTmhQcmJaY01EN1ZrbVlEYUwzNmJSUm5DRWIzeDFJbGlBZ3g2UENKOU02d0Uxa3llM1lIQTkyc3ZEd2ZqaEJqRUFFQQ?oc=5"
@@ -795,6 +826,37 @@
    "thesis": "Cadena de alto rendimiento con adopción de desarrolladores, hoy sin flujos que la respalden.",
    "breaks": "Régimen cripto bajo 25 (ya ocurrido) o nuevo mínimo histórico bajo 0,0095 $ (ya ocurrido).",
    "valuation": "Sin PER: depende de flujos y adopción, que hoy no acompañan (régimen cripto 9,7/100, 0 % de altcoins sobre su SMA200)."
+  },
+  "ASTS": {
+   "verdict": "reducir",
+   "confidence": 55,
+   "entry": "evitar",
+   "entryConfidence": 70,
+   "watchFor": "Cierre sobre la SMA50 (≈33,3 $) o el lanzamiento exitoso de los BlueBirds 14-16, previsto sin confirmar para el 30-dic.",
+   "title": "Rebota un 8 % pero cae un 79 % desde máximos",
+   "reason": "Tendencia bajista (-78,9 % desde máximos, bajo SMA50 de 33,3 $ y SMA200 de 65,7 $): el +8,3 % de hoy es un rebote dentro de una caída, el caso que peor acaba. Precio/ventas 76,8 y margen neto -440 % exigen que se cumpla un crecimiento enorme.",
+   "news": "ASTS prevé ingresos de 1.000 M$ en su primer año y una llamada de FirstNet cambia de red sin interrupciones (TradingView); Berenberg y Barclays recortaron objetivos a 30 $ (TIKR).",
+   "risk": "Dilución o retrasos de lanzamiento con beta de 3,1 y 67 % de caída en 2026.",
+   "thesis": "Conectividad móvil directa por satélite con AT&T y FirstNet, ventas +671 % desde una base mínima y 1.000 M$ de ingresos previstos el primer año.",
+   "breaks": "Un nuevo retraso del lanzamiento de BlueBirds 14-16 más allá de enero o un cierre bajo 21,7 $ (mínimo de 52 semanas).",
+   "valuation": "Precio/ventas 76,8 y margen neto -440 %; cotiza un 79 % bajo su máximo de 52 semanas (133,9 $).",
+   "catalysts": [
+    {
+     "d": "2026-12-30",
+     "e": "Lanzamiento previsto de BlueBirds 14-16 en Falcon 9 (sin confirmar por AST)",
+     "imp": "alto"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Resumen semanal: ASTS prevé ingresos de 1.000 M$ el primer año y FirstNet cambia de red sin interrupciones (TradingView)",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DVEJWOVpNa2doVGVTS0RxdENnaU1wZUo4QkpwODlFbEFiUWFUWFI1bHdmWGZ2VC1xZnVvZVhWSW15emJuNERkdmh0MTVFYWkyVEZzZ1JMMlRqU1NCalFpMThNMXF1N04tZV9lVw?oc=5"
+    },
+    {
+     "t": "AST SpaceMobile ha caído un 67 % en 2026: ¿vender o comprar más? (TIKR)",
+     "u": "https://www.tikr.com/es/blog/ast-spacemobile-is-down-67-in-2026-is-it-time-to-sell-or-load-up"
+    }
+   ]
   }
  }
 }
