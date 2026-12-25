@@ -11,3 +11,8 @@ __pycache__/
 *.pyc
 ai/regime-cache/*
 !ai/regime-cache/dominance_history.json
+
+# Skills Day Trader: cartera, presupuesto y órdenes locales. NUNCA se suben (repo público)
+trader/
+.venv/
+web/dist/
