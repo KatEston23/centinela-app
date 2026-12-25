@@ -1,14 +1,26 @@
 {
- "at": "2026-12-25T13:35:41.370Z",
+ "at": "2026-12-25T21:36:23.632Z",
  "market": {
   "regime": "neutral",
-  "summary": "Wall Street cierra la semana de Navidad con dos semanas de ganancias por las tecnológicas y la tregua comercial con China (Infobae); el Dow Jones acumula +5,2 % en el año (Business Insider España). El foco está en si Trump firma el paquete legislativo de control de exportación de chips, que movió a USA Rare Earth (+6 %/−6 % en dos días, TIKR) y lastra a Nvidia. Hoy hay mercados cerrados; las cripto rebotan (BTC roza 50.000 $, ETF de bitcoin +282 M$ en Nochebuena) pero siguen en régimen defensivo.",
+  "summary": "Wall Street cerró el 23-dic con el S&P 500 en 7.378 puntos (+0,8 %), el Dow en 50.106 (+0,7 %) y el Nasdaq en 25.029 (+1,1 %) (AP); hoy 25-dic los mercados de EE. UU. están cerrados. El foco sigue en si Trump firma la ley de control de exportación de chips, que lastra a Nvidia (rebaja de recomendación, TradingView) y en la entrada de Anthropic en el Nasdaq-100. Las cripto rebotan en Navidad (BTC recupera 50.000 $ según Merca2) pero los ETF de bitcoin acumulan unos 2.000 M$ de salidas en diciembre (FinanceFeeds) y el régimen sigue defensivo.",
   "events": [
+   {
+    "t": "Los ETF de bitcoin acumulan unas salidas de 2.000 M$ en diciembre; el 22-dic salieron 105 M$ (FinanceFeeds)",
+    "impact": "medio",
+    "affects": "Cripto y valores ligados a bitcoin (MSTR)",
+    "u": "https://financefeeds.com/es/etfs-cripto-registran-salidas-105-millones/"
+   },
    {
     "t": "USA Rare Earth sube un 6 % tras la promesa de Trump de firmar la ley de chips (TIKR)",
     "impact": "medio",
     "affects": "Semiconductores, tierras raras, relaciones EE. UU.-China",
     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEVWcTd3SlV1VVRhNGpJTXdtMGU1SU9Vcmdlc0JEX1BoemNfYkZyVkdKWDlmcXdPZkRidGw3WUZTUzllMlNMTzVVYjF4cFRXNExidFlzakhodWZ0cktQUnp3TzdWU0lKcDJLdnNhZUFFT2lxZGRZR0hEYVcyblFkNWt1ZVdvc3JNNHhtakJxZjY3WW9yaGcxZTBLSGNTWnpGdUVJbHp3?oc=5"
+   },
+   {
+    "t": "Rebajan la calificación de Nvidia mientras SpaceX prevé gastar 250.000 M$ en chips (TradingView)",
+    "impact": "medio",
+    "affects": "Semiconductores e IA",
+    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMMWE2eWVubHlPQldCQlpzQ25JX1N4YVJRdFN1TEdJUG82ZUJUMlM3VDM0UVkyNENqek1oc19PamxmTmJXSnVRUG90bDdxNTFTajZLdnRkaVg2SlZwLThCelFBMXhXaXNNeDNLWA?oc=5"
    },
    {
     "t": "Anthropic entra en el Nasdaq-100; los fondos necesitarían unos 19.000 M$ (TradingView)",
@@ -33,12 +45,6 @@
     "impact": "medio",
     "affects": "Cripto",
     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTlNwem96TUdPM2NzRG50ejhxYnFoRVR6eGwxZVVQOFdkNHY4WFM0MTJtM0w3S1N2cjF6RlVYelgwYnpMeWRHRDM3WDBEbS1jM3ZaZWNyXzBnWG5Id1d1RFR4OXoxRzA4WDR5WXdwb1JyMXZxb1FGeFh3X2tHZXBkZEJqTEhOdFhoYWQtc3I5Z0hMZVVH0gGaAUFVX3lxTE9hNFA4WnVRZ3lkdFBjek9yT29kZFB2dXNESnpTU3lQWGI5WGFkWjJFNVRUYmtfSnIyMTljYy1taXRoeEo0UzR1d2pPYmhSUVg4czB1WFQzV3k4SE9obXVaRGROaXV1Q1NsVWZMbHFxX185WGxTWTBvQVB5NkYxM2JPelpjVk4wVmdTaTdlWHNSMVFRMENrRFF5OVE?oc=5"
-   },
-   {
-    "t": "SoftBank pausa la OPV de su centro de datos de IA (Investing.com)",
-    "impact": "medio",
-    "affects": "Infraestructura de IA",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc21SYjZSRzBKcWtaTnNmR25tVUJzNW5GMDFkcGN4MEdZYUtCZzZFemw1Ujhab2JkMlFULTlEWWF1elBUN1RkYTctSVc1ZVktWVo1SEp2ZW1xekZoaHBYaDNGSG9oRFNGX3RDZjFzV3F2bTFJUWJtWTNqanBNTFpEZTUweExfVzliM2U3WFMxc1JmU3BqNmZRNlYwZzBLTDU3bmh0M1hQZFlvV1MtX3c?oc=5"
    }
   ],
   "scenarios": [
@@ -111,7 +117,7 @@
   ]
  },
  "crypto": {
-  "summary": "El régimen cripto marca 13,5/100 (RISK_OFF): Bitcoin en pila bajista (precio < media de 50 < media de 200 sesiones), 0 % de 19 alts sobre su media de 200 y solo 15 % de 20 monedas positivas a 30 días; sin datos de funding. El rebote navideño (BTC cerca de 50.000 $, ETF de bitcoin con +282 M$ en Nochebuena según TradingView) no cambia la prudencia."
+  "summary": "El régimen cripto marca 13,5/100 (RISK_OFF): Bitcoin en pila bajista (precio < media de 50 < media de 200 sesiones), 0 % de 19 alts sobre su media de 200 y solo 15 % de 20 monedas positivas a 30 días; sin datos de funding. El rebote navideño (BTC en torno a 50.000 $, +2 % hoy en euros) choca con salidas de ETF de bitcoin de unos 2.000 M$ en diciembre (FinanceFeeds) y Glassnode avisa de que el mercado podría no haber tocado fondo (TradingView): prudencia."
  },
  "notes": {
   "NVDA": {
@@ -123,12 +129,16 @@
    "watchFor": "Cierre diario sobre la media de 50 sesiones o frenado de las restricciones de exportación de chips a China.",
    "title": "Nvidia: −41 % desde máximos, PER 14",
    "reason": "Fase de tendencia bajista (140,86 $, −41 % desde máximos, RSI 46,7) con las restricciones de Trump a la exportación de chips como freno. A cambio, PER 14,3 con ventas +93 % y margen neto 62,5 %: valoración barata, pero la tendencia no ha girado.",
-   "news": "Las Siete Magníficas cierran 2026 con Nvidia cediendo un 27 % en el año (El Español); EE. UU. restringe la exportación de chips y un informe apunta a descuentos mayores a SpaceX que al resto de clientes juntos (TIKR).",
+   "news": "Hoy rebajan la calificación de Nvidia y se informa de que SpaceX prevé gastar 250.000 M$ en chips, mientras Huang dice que Nvidia será una empresa de modelos de IA de frontera (TradingView); un informe apunta a descuentos mayores a SpaceX que al resto de clientes juntos (TIKR).",
    "risk": "Beta 2,39: cualquier endurecimiento de la exportación a China puede restar otro tramo de doble dígito.",
    "thesis": "Dominio en aceleradores de IA, ventas +93 % y beneficio por acción +131 %, y una valoración (PER 14) muy inferior a su historia reciente.",
    "breaks": "Que el crecimiento de ventas baje del 50 % en el próximo trimestre o que se pierda el soporte de 118 $ (mínimo de 52 semanas).",
    "valuation": "PER 14,3, precio/ventas 9,0 y margen neto 62,5 %: descuento claro frente a AMD (PER 105) y al sector de semiconductores.",
    "sources": [
+    {
+     "t": "Rebajan la calificación de Nvidia; SpaceX prevé gastar 250.000 M$ en chips (TradingView)",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMMWE2eWVubHlPQldCQlpzQ25JX1N4YVJRdFN1TEdJUG82ZUJUMlM3VDM0UVkyNENqek1oc19PamxmTmJXSnVRUG90bDdxNTFTajZLdnRkaVg2SlZwLThCelFBMXhXaXNNeDNLWA?oc=5"
+    },
     {
      "t": "Las Siete Magníficas ya no son rentables en bolsa: Nvidia se deja un 27 % (El Español)",
      "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNlFYdV9GbUZXVlU4T0FLSmE2MDIzcVRvWmwtRTMzU21hRE1GdDFXOTVuNlJMTFBydGMyQ1hRVVg1dmxfSVFybHJFUHQ1SUFmMkh0NXB6WFQ3eUZWYXpFTU1WSkpQSFR3RllsczM4VkJhTk1yZGRySTRBcUd4NDktMkdvQ3JKMGxnUmlwcE84emh5UHdHblE0bW00ZkZMem1RUzNQZ19qWlRHUDQ0anZhWlBiZkFoWXVNdHhhU3BOeXlaMTM1alhNcjE1TGxyRFRHRzhvMTJIekRkNTZQejFZZ0V0U0FQb2xI0gHuAUFVX3lxTE9CX2FkYlUwYUk0NkNYcHJINTZ3LWExMjA5bTVuV0NTTlY5X1MtbDNNV18yVVhucE5CckYwUVFYcFgwYlJOTkY2b1lqNTQwaTFPcDFuenFqQUdNUXR2NnBqZlJPWUlTVHRrNldEWXZHTDk2QWhzUk11Sm9aZWRjNFVrRE1pUlQ4RUJ1anN5b25aZmgzNlRKV2JwT3dZYnFYMWxkd1BfSF93QkVKMlVPek5uN3pwMDBnNFhQRElDVVZ2OXA5TlpuZTJnTFZXRTVGNGxuMW91ZDJzUVJESll4c2JoTDV3LW92V3VNYWswQUE?oc=5"
@@ -376,13 +386,17 @@
    "entryConfidence": 60,
    "watchFor": "Recuperar la media de 50 sesiones y que el régimen cripto suba de 40.",
    "title": "Bitcoin: rebota, régimen defensivo",
-   "reason": "Tendencia bajista (46.488 €, −44 % desde máximos, RSI 50). El régimen cripto marca 13,5/100 (RISK_OFF): hay prudencia aunque rebote un 4 % hoy.",
-   "news": "Bitcoin supera los 46.400 € con ganancias generalizadas (Las Provincias); grandes holders vuelven a comprar (BeInCrypto).",
+   "reason": "Tendencia bajista (46.155 €, −44 % desde máximos, RSI 49) con régimen cripto 13,5/100 (RISK_OFF): prudencia aunque rebote un 2 % hoy. Los ETF de bitcoin suman unos 2.000 M$ de salidas en diciembre (FinanceFeeds).",
+   "news": "Bitcoin recupera los 50.000 $ en el rally de Navidad y los analistas apuntan a 56.000 $ (Merca2), pero Glassnode advierte de que el mercado podría no haber tocado fondo (TradingView).",
    "risk": "Régimen 13,5 y pila bajista: los rebotes suelen fallar.",
    "thesis": "Compras de grandes holders y caída del dólar.",
    "breaks": "Cierre bajo el mínimo reciente o salidas de ETF.",
    "valuation": "Régimen cripto 13,5/100 y 0 % de alts sobre su media de 200.",
    "sources": [
+    {
+     "t": "Bitcoin alcanza los 50.000 $, pero Glassnode advierte que el mercado podría no haber tocado fondo (TradingView)",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJOV84TkZac3A5UzQ1OXlNN181LUhIN05neV8wckNIeGhMeVNBZnhmdmJNeDNGRjlPeEUxQTFPR1NCbl8tTVVXRVg5WWVLNHBJdjU4R1hiRllkbXhDVGc3c1FGVlB2ajR5R3JwNkZ6Zw?oc=5"
+    },
     {
      "t": "El Bitcoin supera los 46.400 euros (Las Provincias)",
      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTlNwem96TUdPM2NzRG50ejhxYnFoRVR6eGwxZVVQOFdkNHY4WFM0MTJtM0w3S1N2cjF6RlVYelgwYnpMeWRHRDM3WDBEbS1jM3ZaZWNyXzBnWG5Id1d1RFR4OXoxRzA4WDR5WXdwb1JyMXZxb1FGeFh3X2tHZXBkZEJqTEhOdFhoYWQtc3I5Z0hMZVVH0gGaAUFVX3lxTE9hNFA4WnVRZ3lkdFBjek9yT29kZFB2dXNESnpTU3lQWGI5WGFkWjJFNVRUYmtfSnIyMTljYy1taXRoeEo0UzR1d2pPYmhSUVg4czB1WFQzV3k4SE9obXVaRGROaXV1Q1NsVWZMbHFxX185WGxTWTBvQVB5NkYxM2JPelpjVk4wVmdTaTdlWHNSMVFRMENrRFF5OVE?oc=5"
@@ -405,13 +419,17 @@
    "entryConfidence": 60,
    "watchFor": "Superar la media de 50 sesiones con el régimen cripto sobre 40.",
    "title": "Ethereum: rebota con régimen defensivo",
-   "reason": "Tendencia bajista (1.472 €, −49 % desde máximos). Rebote del 10 % en la semana, pero régimen 13,5/100.",
+   "reason": "Tendencia bajista (1.470 €, −49 % desde máximos, RSI 54) con régimen cripto 13,5/100: el rebote del 13 % en 30 días no cambia la estructura. Bitmine ya controla el 5 % de la oferta y los ETF captan 36,4 M$ (Merca2).",
    "news": "ETH rebota un 10 % y el 36,4 % del suministro sigue en staking (Merca2).",
    "risk": "Pila bajista; los rebotes pueden revertirse.",
    "thesis": "Staking del 36 % y comisiones bajas.",
    "breaks": "Cierre bajo el mínimo reciente.",
    "valuation": "Régimen cripto 13,5/100; 36,4 % del suministro en staking.",
    "sources": [
+    {
+     "t": "Bitmine controla el 5 % de la oferta de Ethereum y los ETF captan 36,4 M$ (Merca2)",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVk5qeXhQMmxXekNSVjVPWmtVNzJOTjV6WTdOZV8tY0pjLThHTVF4LVdicFdEUVZVXzZPRkxyWkRCZnloaGM1V0UyanQ3azB6WTVsR1RTZ1RiaGZ6UEpOUlNVMjF3OVBDRi1CWVlXR2pLREQxY0xqb3VIOUtBUm5Qb1VKVk5WaU41?oc=5"
+    },
     {
      "t": "Ethereum rebota un 10 % y se reduce la cola de salida del staking (Merca2)",
      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQanoyQVJuUkFzTDNsZDl1N3c0dGdoLXN2WjRrZmp1M0JoTFhmVFdNQWlmLUFscFFKLWxRa2NBTjl6MlZ2Qk9MLUhZbGtVR2lpT1NVZmdrX3ZmYU1kWUV5ZFZ2V1F1V3BPY2VkSVdlQU1pRDZaWGpsYURFV1JoTEVmZUZn?oc=5"
@@ -431,12 +449,16 @@
    "watchFor": "Bitcoin recuperando su media de 200 sesiones.",
    "title": "Strategy: +7 % pero bajista, apalancada",
    "reason": "Tendencia bajista (65,9 $, −66 % desde máximos). Sube un 8 % con el rebote de Bitcoin, pero cada 1.000 $ de Bitcoin mueve 855 millones en su cartera.",
-   "news": "Strategy compró 1.500 BTC y sus 855.000 bitcoin valían unos 22.000 M$ menos que su coste (TradingView); la acción sube un 7-8 % con el rebote de bitcoin (TIKR).",
+   "news": "Saylor dice que Strategy dejará de emitir bonos y de pedir préstamos respaldados por bitcoin (WEEX); sus 855.000 bitcoin valían unos 22.000 M$ menos que su coste (TradingView) y la acción sube un 7 % con el rebote.",
    "risk": "Beta 3,8 y margen −2760 %: la caída de Bitcoin se amplifica.",
    "thesis": "Exposición apalancada a Bitcoin.",
    "breaks": "Bitcoin bajo su mínimo reciente.",
    "valuation": "Precio/valor contable 0,95; sin PER.",
    "sources": [
+    {
+     "t": "Saylor: Strategy dejará de emitir bonos y de pedir préstamos respaldados por bitcoin (WEEX)",
+     "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM3hiQXk3WWlVN1NKOFE2UzZnUHJ1R0FudXZHN2VZclZxOTE1ZjZTaFB0UkJhV2ZUYy0tNGhRdVg3V0J0MzFlYW1lbk8zUGdCa1pQcjFHOVZUbzhQLS13NFFHdTd3MFpXQ2FGaXUwQ0VLWlpVblVTRHdUQnZtWmxlZEtUbFdYRXE0S080Q0t5WklPVEMtaTJLdEwwbEJaVzc2aHVZZE9td2I2S3BCNzJuT3FWazJVZHYtVHJ1WmdpSWtzNlY0bnJKaS0yeHJ3Q2JLNWx5MFhR?oc=5"
+    },
     {
      "t": "Strategy sube un 8 % con el rebote de Bitcoin (TIKR)",
      "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPci1FaTNLdUZBLWp2aTlDc0JoVzExUllIZEpuaEJXaURrcVR2MllIZEd4VF81c0VJVWpWa19YQm1qbnF4MF96WlUyTHBWRmgwbW9hNTVQbDJsaXZjdndnN1lTTzMxclRPbHRldmF0Wml5WUtVWmZBUHlMSDVHdzhvNEhVbERKOWYyQTlaZQ?oc=5"
@@ -525,6 +547,288 @@
      "u": "https://quartr.com/events/the-platform-group-ag-tpg-q2-2026_FPUxX00d"
     }
    ]
+  },
+  "CRWD": {
+   "catalysts": [],
+   "sources": [
+    {
+     "t": "Zscaler sube un 31 % en 2026; la subida del 129 % de CrowdStrike decide el resto (TIKR)",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSkFBWjJpY0VldEZocFpBczI1aEctSUhmb0xQUEN5M0kxUk1INDU1dGwzalBJbnR3MGJBTmVpMWM5NDhfTjNSMnZZUVVPbW5oSmVaaUtacE5QZ0Z5ZWY4VXR1UWNqSHM0cjhuMFJ2UXBGdmd0cmZCQUJHQWpKU0tBOFRzS3J1S3FDQURHbmVwWDVCQmZVam45VXUybEE?oc=5"
+    },
+    {
+     "t": "Acciones de CrowdStrike: qué verifica la nota de resultados del 24 de diciembre (OrcaRouter)",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdTRTeG0wNkN4X0tJZEVRYmJHS01VQ2Mtd0JKS1dIY0ZjakxySGxqVXowdkg1dy1YLTdUUmJpQl9ScFAtTExCR0lkVEI5WlVraVowakpuTFcydW5Ob2pOaUZ3YUlYM1ZmN2tTZW1lTU1FMEM1WEFqWkoyWW9YWklzLUFJd1VlZUNBbE5FS2ZUdjZScVRmT0xlQURkOVVWYURlUkVXMWRHTQ?oc=5"
+    }
+   ],
+   "verdict": "mantener",
+   "confidence": 50,
+   "entry": "evitar",
+   "entryConfidence": 55,
+   "watchFor": "Retroceso hacia 240 $ (media de 50 sesiones: 239 $) o resultados con ventas sobre +25 %.",
+   "title": "CrowdStrike: +129 % en 2026, PER 2.258",
+   "reason": "Tendencia alcista (259,5 $, +23 % en 30 días, a un 7 % del máximo de 287 $). Ventas +25,9 % pero margen neto 2 % y precio/ventas 46: la subida descuenta mucho y deja poco colchón.",
+   "news": "El 24-dic se publicó la nota de resultados de CrowdStrike (OrcaRouter) y TIKR recuerda que sube un 129 % en 2026 y decide el resto del sector frente a Zscaler (+31 %).",
+   "risk": "Precio/ventas 46 y beta 1,16: un enfriamiento de los ETF de ciberseguridad puede restar un 10 % en pocas sesiones.",
+   "thesis": "Ciberseguridad en la nube con ventas +25,9 %, demanda ligada a los ataques con agentes de IA y el sector en máximos.",
+   "breaks": "Que las ventas crezcan menos del 20 % en resultados o cierre semanal bajo 230 $.",
+   "valuation": "Precio/ventas 46,1 y margen neto 2,0 % (PER 2.258 no comparable): muy por encima de Microsoft (precio/ventas 9,9)."
+  },
+  "TXN": {
+   "catalysts": [],
+   "sources": [
+    {
+     "t": "Wall Street exige rentabilidad real a inversiones en IA en 2027 (BitFinanzas)",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWE5CbHgxYzZaZzd5cDBMSURpakJIZENhWjNidF9nQmtwVklCZDh5dnJsYjNqb2t1N3FrSDlRcEtGY2d1dHFLb2dCeFM4N0k5WnZyTG9Rc1RSRmR0S0twWk5sNzVGaGdKQWl4WXVKTHJDRFVqeGptX3JCUzJtTGhsaGVJXzVxeWFONFd2OHd4X2F6TXpjNldvdnBKbw?oc=5"
+    }
+   ],
+   "verdict": "mantener",
+   "confidence": 55,
+   "entry": "vigilar",
+   "entryConfidence": 45,
+   "watchFor": "Retroceso hacia 274–288 $ (medias de 200 y 50 sesiones).",
+   "title": "Texas Instruments: ventas +20 %, dividendo 3,4 %",
+   "reason": "Tendencia alcista (293,6 $, +13,6 % en 30 días, RSI 53,8), a un 12 % del máximo previo. Ventas +20,3 %, beneficio +40,7 % y margen neto 34 %, con PER 37,7 algo exigente frente a su historia.",
+   "news": "Sin titulares propios en las últimas 48 h; el sector de semiconductores sigue pendiente de la ley de control de exportación de chips que Trump dice que firmará (TIKR).",
+   "risk": "PER 37,7 y beta 1,44: un giro del ciclo industrial o nuevas restricciones comerciales castigarían la valoración.",
+   "thesis": "Analógicos con ventas +20 %, margen neto 34 % y dividendo 3,39 %.",
+   "breaks": "Que las ventas crezcan menos del 10 % o que el margen neto baje del 30 %.",
+   "valuation": "PER 37,7, precio/ventas 12,9 y dividendo 3,39 %: prima sobre el sector de semiconductores, por debajo de AMD (PER 105)."
+  },
+  "DIS": {
+   "catalysts": [],
+   "sources": [
+    {
+     "t": "Antes de Mickey Mouse existió «Oswald»: Disney revela fecha y tráiler de su serie (Excélsior)",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTdnZU9fbHIwTWgxY2VUYWtEVXVxUHdkZndyLW8xdE9pMHlfRzNBQlVhdW4wVV95NkJlb0tycUdqY0ZKeEpja0xPTUloaUp6YXp0MVROeVBQTUthVDdsazVScVlCbVhsa1RBOUdvRTgtODJQSTRxR1pWMXE2enpOWjdfLVpkbUU1SV8zeVVrdzRZbFA1c0xUa2lFSVZzT3dxc3JSQldZTHg0VFdIcGp0MGYxelJhSHNWRjFv0gHAAUFVX3lxTE1WWmduMVFFeEdWTWJPSGJMTmNHMU1LbEVvOEszWVVXZERfQjlqUFljd3VuazdxdUFvTjhKbndHWDdKcWMwc0JjQzN3ZGVHdWFfVTZfNGJSSWVQN05sVUc5dE9MV3hGTVlxcUs5X2h5TmJ5RFgwTVlkbEc2ajJlVG4yQlpoVXJTZ1hFU0tVdTlNeVpNRDdTd1owdmhpa0RfSDJvX3Y0Um1HbTQzbmJqb2pVU0hqZkFOZDRGNFQ5dXM1Tg?oc=5"
+    }
+   ],
+   "verdict": "mantener",
+   "confidence": 50,
+   "entry": "vigilar",
+   "entryConfidence": 40,
+   "watchFor": "Retroceso hacia 122 $ (media de 50 sesiones) tras el +11 % mensual.",
+   "title": "Disney: en máximos, beneficio −18 %",
+   "reason": "Tendencia alcista en máximos (136,3 $, RSI 70, por encima del máximo de 52 semanas de 135,4 $). Ventas +8,4 % pero beneficio por acción −17,8 %, con PER 23,3.",
+   "news": "Disney anunció la fecha de estreno y el tráiler de la serie de «Oswald, el conejo afortunado» (Excélsior); sin noticias de fondo sobre resultados en 48 h.",
+   "risk": "RSI 70 y crecimiento de beneficio negativo: poca base para sostener máximos.",
+   "thesis": "Parques y contenido con ventas +8,4 % y margen neto 9,7 %, con la acción rompiendo máximos de 52 semanas.",
+   "breaks": "Cierre semanal bajo 122 $ (media de 50 sesiones) o beneficio por acción cayendo de nuevo.",
+   "valuation": "PER 23,3, precio/ventas 2,3: razonable frente a su historia, sin crecimiento de beneficio que lo justifique."
+  },
+  "KLAR": {
+   "catalysts": [],
+   "sources": [],
+   "verdict": "mantener",
+   "confidence": 50,
+   "entry": "vigilar",
+   "entryConfidence": 45,
+   "watchFor": "Cierre semanal sobre 15,3 $ (media de 200 sesiones) o margen neto mejor que −3 %.",
+   "title": "Klarna: ventas +71 %, aún en pérdidas",
+   "reason": "Fase de acumulación (15,2 $, −52 % desde máximos, +14,5 % en 30 días). Ventas +70,8 % y precio/ventas 1,4, pero margen neto −2,9 %.",
+   "news": "Sin titulares propios en las últimas 48 h; el último dato relevante son las ventas +71 % de Finnhub.",
+   "risk": "Margen negativo y beta 1,64: un deterioro del consumo o de los impagos penalizaría.",
+   "thesis": "Pagos aplazados con ventas +71 % y precio/ventas 1,4.",
+   "breaks": "Que el margen neto empeore de −3 % o que el precio pierda los 12 $ (mínimo de 52 semanas 11,97 $).",
+   "valuation": "Precio/ventas 1,4 y valor contable 8,1 veces; sin PER por pérdidas."
+  },
+  "OPEN": {
+   "catalysts": [],
+   "sources": [],
+   "verdict": "reducir",
+   "confidence": 55,
+   "entry": "evitar",
+   "entryConfidence": 70,
+   "watchFor": "Ventas dejando de caer (hoy −28,8 %) y cierre sobre 1,43 $ (media de 50 sesiones).",
+   "title": "Opendoor: ventas −29 %, −83 % del máximo",
+   "reason": "Tendencia bajista (1,21 $, −83 % desde máximos, bajo sus medias de 50 y 200). Ventas −28,8 % y margen neto −49 %.",
+   "news": "Sin titulares propios en las últimas 48 h.",
+   "risk": "Beta 3,9 y ventas cayendo: pérdida adicional de doble dígito posible en una sesión.",
+   "thesis": "Compraventa digital de viviendas sensible a tipos, con ventas en caída (−28,8 %) y apoyo simbólico del CEO que compró acciones.",
+   "breaks": "Ventas cayendo de nuevo más del 25 % o pérdida del mínimo de 52 semanas de 0,85 $.",
+   "valuation": "Precio/ventas 0,32 y margen neto −49 %; sin PER."
+  },
+  "STLA": {
+   "catalysts": [],
+   "sources": [],
+   "verdict": "reducir",
+   "confidence": 50,
+   "entry": "evitar",
+   "entryConfidence": 65,
+   "watchFor": "Cierre sobre 3,78 $ (media de 50 sesiones) y margen neto menos negativo que −9,6 %.",
+   "title": "Stellantis: −72 % del máximo, dividendo 7 %",
+   "reason": "Tendencia bajista (3,22 $, −72 % desde máximos, −6 % en 30 días). Margen neto −9,6 % y precio/valor contable 0,24, con rentabilidad por dividendo del 7,15 % poco fiable.",
+   "news": "Sin titulares propios en las últimas 48 h.",
+   "risk": "Margen negativo y mínimo de 52 semanas en 2,40 $: otro recorte del dividendo es posible.",
+   "thesis": "Valor muy castigado (precio/ventas 0,06, valor contable 0,24 veces) con ventas +36 %.",
+   "breaks": "Cierre bajo 2,40 $ (mínimo de 52 semanas) o recorte del dividendo.",
+   "valuation": "Precio/ventas 0,06 y precio/valor contable 0,24: barata en cifras, con margen neto −9,6 %."
+  },
+  "SND.DE": {
+   "catalysts": [],
+   "sources": [],
+   "verdict": "mantener",
+   "confidence": 45,
+   "entry": "vigilar",
+   "entryConfidence": 40,
+   "watchFor": "Cierre semanal sobre 264,8 € (media de 200 sesiones).",
+   "title": "Schneider: rebote en tendencia bajista",
+   "reason": "Rebote en tendencia bajista (235,65 €, −24 % desde máximos, +1,8 % hoy), cerca de su media de 50 sesiones (234,6 €) y bajo la de 200 (264,8 €).",
+   "news": "Sin titulares propios en las últimas 48 h; sin datos de valoración en Finnhub.",
+   "risk": "Cierre bajo la media de 50 sesiones reabriría la caída; sin datos de valoración fiables.",
+   "thesis": "Electrificación de centros de datos con exposición a Europa y cartera ligada a la inversión en IA.",
+   "breaks": "Cierre semanal bajo 215 € o nuevas rebajas de grandes bancos.",
+   "valuation": "Sin PER ni ventas disponibles; −24 % desde máximos."
+  },
+  "MON-EUR": {
+   "catalysts": [],
+   "sources": [],
+   "verdict": "reducir",
+   "confidence": 50,
+   "entry": "evitar",
+   "entryConfidence": 75,
+   "watchFor": "Régimen cripto sobre 40 y cierre sobre 0,0107 $ (media de 50 sesiones).",
+   "title": "Monad: −76 % del máximo, régimen cripto 13,5",
+   "reason": "Tendencia bajista (0,0088 $, −75,6 % desde máximos, bajo sus medias de 50 y 200). Régimen cripto 13,5/100 (RISK_OFF) y rebote del 16 % en 30 días sin flujos que lo respalden.",
+   "news": "Sin titulares propios en las últimas 48 h.",
+   "risk": "Token de baja capitalización con régimen cripto defensivo: caídas de doble dígito frecuentes.",
+   "thesis": "Cadena de alto rendimiento con adopción de desarrolladores, hoy sin flujos que la respalden.",
+   "breaks": "Nuevo mínimo histórico o régimen cripto por debajo de 25.",
+   "valuation": "Régimen cripto 13,5/100; 0 % de las alts sobre su media de 200 sesiones."
+  },
+  "AZN": {
+   "catalysts": [],
+   "sources": [],
+   "verdict": "mantener",
+   "confidence": 55,
+   "entry": "vigilar",
+   "entryConfidence": 45,
+   "watchFor": "Cierre semanal sobre 180 $ (media de 50 sesiones: 179,6 $) con volumen.",
+   "title": "AstraZeneca: PER 25, beneficio +17 %",
+   "reason": "Fase lateral (178,5 $, −14,8 % desde máximos, RSI 48). PER 24,9, ventas +7,3 %, beneficio por acción +17,4 % y dividendo 2,3 %.",
+   "news": "Sin titulares propios en las últimas 48 h.",
+   "risk": "Crecimiento de ventas del 7 % y PER 25: poco margen si fallan los fármacos oncológicos.",
+   "thesis": "Cartera oncológica (Imfinzi, Enhertu, Calquence), Saphnelo en nuevas indicaciones y beneficio por acción +17 %.",
+   "breaks": "Cierre semanal bajo 174 $ o beneficio creciendo menos del +10 %.",
+   "valuation": "PER 24,9, precio/ventas 4,4, dividendo 2,3 %: en línea con las grandes farmacéuticas, por encima de Sanofi (PER 17)."
+  },
+  "SNY": {
+   "catalysts": [],
+   "sources": [],
+   "verdict": "mantener",
+   "confidence": 55,
+   "entry": "vigilar",
+   "entryConfidence": 45,
+   "watchFor": "Retroceso hacia 48,5–50 $ (media de 50 sesiones: 48,5 $).",
+   "title": "Sanofi: en máximos, dividendo 4,1 %",
+   "reason": "Tendencia alcista a un 0,8 % del máximo (54,2 $, +4,4 % en 30 días, RSI 65,8). PER 17,3 y dividendo 4,12 % con ventas +13,4 %, aunque el beneficio por acción cae un 55,6 %.",
+   "news": "Sin titulares de la empresa en las últimas 48 h.",
+   "risk": "Beneficio por acción −55,6 %: la subida descansa en la valoración, no en resultados.",
+   "thesis": "Dividendo 4,1 %, ventas +13,4 % y PER 17 por debajo de AstraZeneca.",
+   "breaks": "Cierre semanal bajo 48,5 $ o ventas creciendo por debajo del +8 %.",
+   "valuation": "PER 17,3, precio/ventas 1,9: más barata que AstraZeneca (PER 24,9)."
+  },
+  "LMT": {
+   "catalysts": [],
+   "sources": [
+    {
+     "t": "Lockheed ataca al C-390 en la India con el espacio de carga del C-130J (Aviacionline)",
+     "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOT2dSUWNCSnl1bjBYSG5zZnN2NmlqeXdZRnN4by0tdzlqcUdfbWlIZlRoU2dLXzhXYy1VVFdtYkJjN2IydV9Md0pXT0ZVUGItUDZxcTB5YUpMWEJ6RUx0ek5hUGNRWGhlczJCSVR6ajV1NkN2dHFOd2dSa2ZmdzBsZTZQUzEwcnpNUUpMQUVMMHNWeFVKemw1NlU2SU1xaTRfZ3NCUjJFbEpyZkw0LWVEcUVGMXBlSmFwYTNjVU1sNVA1bXNnbThEUXFUbFZUemRIdldHdWpoWEhDbmlHbWgtMDBESmV0RDc5dUx6LUswejhyNGhhYmJ3RFVyUVU?oc=5"
+    },
+    {
+     "t": "Bélgica transfiere otros 10 F-16 a Ucrania (Vietnam.vn)",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZGRjRk1YVzBQODI1TEtjQ19heUl4RnlGNUNZNjhzTThoSExoODh0OUhRNVVzN0NldS0tbmZ6NzlVekhIa19mX09iVmNPRkdjTlI1LTNaYVBYZURWYzMybkc0Q2dFQnFFQk5ZeUloLWpVTElKSWtBRk5RMVVRcDhTMUF2d3E4S1E?oc=5"
+    }
+   ],
+   "verdict": "mantener",
+   "confidence": 55,
+   "entry": "vigilar",
+   "entryConfidence": 50,
+   "watchFor": "Retroceso hacia 600 $ (media de 50 sesiones: 599 $).",
+   "title": "Lockheed Martin: PER 22, dividendo 2,8 %",
+   "reason": "Fase lateral (624,8 $, −7,7 % desde máximos, +6,5 % en 30 días). PER 22, beneficio +57 %, ventas +7,9 % y beta 0,14.",
+   "news": "Lockheed pelea el contrato de 60 aviones en la India con el espacio de carga del C-130J frente al C-390 (Aviacionline); Bélgica transfiere otros 10 F-16 a Ucrania (Vietnam.vn).",
+   "risk": "Ventas +7,9 %: la subida mensual del 6,5 % deja poco colchón si el presupuesto de defensa se frena.",
+   "thesis": "Cartera de defensa con beta 0,14, beneficio +57 % y dividendo 2,79 %.",
+   "breaks": "Cierre semanal bajo 560 $ (media de 200 sesiones) o pérdida del concurso de la India.",
+   "valuation": "PER 22, precio/ventas 1,8, dividendo 2,79 %."
+  },
+  "MCD": {
+   "catalysts": [],
+   "sources": [
+    {
+     "t": "Chipotle recompró 2.100 M$ de acciones en 2026 y quiere otros 1.300 M$ (TIKR)",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXBOalJUTV9VSWF1ZWdQXzFFTVlFZ1lRWlVCQzJ4UENUVFAtdjRubjdGMWVtRUNacUFlTmE1ZlBhWFJJRVg2N0NfZHU2dDVxVlc5S2xPa2VtZERfMTlyZzhJYWdWaGd3SDFtY0hnRWFiY0g0c1plRXBHTVB5ZTA3UHVQdmlPVjR2ZGlOaVpyRzVEeVdPaGZTQUdZejB5SHNUM2NmSlMzZ1pHR0F2?oc=5"
+    }
+   ],
+   "verdict": "mantener",
+   "confidence": 55,
+   "entry": "vigilar",
+   "entryConfidence": 50,
+   "watchFor": "Retroceso hacia 272–275 $ (medias de 50 y 200 sesiones).",
+   "title": "McDonald's: PER 22, dividendo 2,4 %",
+   "reason": "Recuperación tras −16 % (287 $, +2,3 % en 30 días, RSI 61,8). PER 22,4, ventas +5,8 %, beneficio +7,8 % y margen neto 32 %.",
+   "news": "Sin titulares propios en las últimas 48 h; el sector de restauración vuelve a las recompras (Chipotle recompró 2.100 M$ en 2026, TIKR).",
+   "risk": "Ventas +5,8 %: crecimiento bajo si el consumo se enfría.",
+   "thesis": "Margen neto 32 %, beta 0,38 y dividendo 2,36 %.",
+   "breaks": "Ventas creciendo por debajo del +4 % o cierre semanal bajo 270 $.",
+   "valuation": "PER 22,4 y precio/ventas 7,2: en línea con su historia, sin descuento."
+  },
+  "TM": {
+   "catalysts": [],
+   "sources": [
+    {
+     "t": "Las recompras de Toyota superan a los dividendos en Japón y marcan un récord (Motor16)",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc3dTYkZfWGh0QVVYV0s2aFprM3U5TS1NMTNXRmh4TmpPZkF0VVJtN3psd1BuaTVmNUd5NkxmZDRRYjJHanBjOFAzWVVWaE9mOHVqcGFWWEVkQkZSR1hZNDM2RmhZYl90SEdpUjg5SVdJOGZNNEd4M1RYZ3hYeHFEVXluV3FaRnRIeXh1M3RtTWVhdw?oc=5"
+    },
+    {
+     "t": "Honda se habría acercado a Nissan para estrechar vínculos (Reforma)",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSUJBeFNUQ3hUbWxyVDNyQjFnYkNKeWRYa1hkRFUtb00zZjc5aVZVdUxtUTBlNjVVOGRqaHJqdHM3NmFiV0hFaklrLXg0aTUyaTRHMDJ6aUs1RkFiX2FuR0twSTBDOEtJQWxaSjRncVhfTnhBd3ZYNVpmdWk2WVhEUUhlcXFSLXpBMmF2eGtMQ3RaSmRjVlducWt3?oc=5"
+    }
+   ],
+   "verdict": "mantener",
+   "confidence": 55,
+   "entry": "vigilar",
+   "entryConfidence": 45,
+   "watchFor": "Retroceso hacia 208 $ (media de 50 sesiones: 207,6 $).",
+   "title": "Toyota: PER 10 y recompras récord",
+   "reason": "Fase lateral (221,4 $, −10,8 % desde máximos, RSI 63). PER 9,9, precio/valor contable 1,1 y dividendo 2,5 %, con beneficio por acción −2,8 %.",
+   "news": "Las recompras de Toyota superan a los dividendos en Japón y marcan un récord (Motor16); Honda se habría acercado a Nissan para estrechar vínculos (Reforma).",
+   "risk": "Beneficio por acción −2,8 % y ventas +7,4 %.",
+   "thesis": "PER 9,9, recompras récord y dividendo 2,5 %.",
+   "breaks": "Cierre semanal bajo 207 $ o beneficio cayendo más del 10 %.",
+   "valuation": "PER 9,9, precio/ventas 0,8: barata frente a Stellantis y al sector del automóvil."
+  },
+  "HDB": {
+   "catalysts": [],
+   "sources": [],
+   "verdict": "mantener",
+   "confidence": 55,
+   "entry": "vigilar",
+   "entryConfidence": 50,
+   "watchFor": "Retroceso hacia 26 $ (media de 50 sesiones) o cierre sobre 29 $ con volumen.",
+   "title": "HDFC Bank: ventas +47 %, PER 17",
+   "reason": "Fase lateral (28,2 $, −23 % desde máximos, +2,2 % en 30 días). PER 16,7, ventas +47 %, beneficio +10,4 % y margen neto 32 %.",
+   "news": "Sin titulares propios en las últimas 48 h.",
+   "risk": "Beneficio +10 % frente a ventas +47 %: crecimiento rentable por demostrar.",
+   "thesis": "Margen neto 32 %, PER 16,7 y ventas +47 %.",
+   "breaks": "Cierre semanal bajo 26 $ o beneficio creciendo por debajo del +8 %.",
+   "valuation": "PER 16,7, precio/valor contable 1,8 y dividendo 1,26 %."
+  },
+  "CPNG": {
+   "catalysts": [],
+   "sources": [],
+   "verdict": "mantener",
+   "confidence": 45,
+   "entry": "vigilar",
+   "entryConfidence": 45,
+   "watchFor": "Retroceso hacia 16–16,8 $ (medias de 50 y 200 sesiones).",
+   "title": "Coupang: rebote del 15 % con margen negativo",
+   "reason": "Recuperación (18,4 $, +15 % en 30 días, RSI 68). Ventas +7,4 % y margen neto −3,8 %.",
+   "news": "Sin titulares propios en las últimas 48 h.",
+   "risk": "Margen neto −3,8 % y RSI 68: un rebote técnico puede devolverse.",
+   "thesis": "Comercio electrónico con precio/ventas 0,9 y recuperación de tendencia.",
+   "breaks": "Cierre semanal bajo 15,8 $ o ventas creciendo por debajo del +5 %.",
+   "valuation": "Precio/ventas 0,9, margen −3,8 %; sin PER."
   }
  }
 }
