@@ -1,9 +1,21 @@
 {
- "at": "2026-12-25T07:36:22.810Z",
+ "at": "2026-12-25T13:35:41.370Z",
  "market": {
   "regime": "neutral",
-  "summary": "Wall Street llega a Navidad con dos semanas de ganancias por las tecnológicas y la tregua comercial con China (EFE). El freno: restricciones de Trump a la exportación de chips que lastran a Nvidia. Hoy hay mercados cerrados por Navidad. Las cripto rebotan (BTC +4 %), pero en régimen defensivo.",
+  "summary": "Wall Street cierra la semana de Navidad con dos semanas de ganancias por las tecnológicas y la tregua comercial con China (Infobae); el Dow Jones acumula +5,2 % en el año (Business Insider España). El foco está en si Trump firma el paquete legislativo de control de exportación de chips, que movió a USA Rare Earth (+6 %/−6 % en dos días, TIKR) y lastra a Nvidia. Hoy hay mercados cerrados; las cripto rebotan (BTC roza 50.000 $, ETF de bitcoin +282 M$ en Nochebuena) pero siguen en régimen defensivo.",
   "events": [
+   {
+    "t": "USA Rare Earth sube un 6 % tras la promesa de Trump de firmar la ley de chips (TIKR)",
+    "impact": "medio",
+    "affects": "Semiconductores, tierras raras, relaciones EE. UU.-China",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEVWcTd3SlV1VVRhNGpJTXdtMGU1SU9Vcmdlc0JEX1BoemNfYkZyVkdKWDlmcXdPZkRidGw3WUZTUzllMlNMTzVVYjF4cFRXNExidFlzakhodWZ0cktQUnp3TzdWU0lKcDJLdnNhZUFFT2lxZGRZR0hEYVcyblFkNWt1ZVdvc3JNNHhtakJxZjY3WW9yaGcxZTBLSGNTWnpGdUVJbHp3?oc=5"
+   },
+   {
+    "t": "Anthropic entra en el Nasdaq-100; los fondos necesitarían unos 19.000 M$ (TradingView)",
+    "impact": "alto",
+    "affects": "Tecnología e IA; flujos de fondos indexados",
+    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FVDVXLTlLb3ptdGVhWFZvY1Bmb2hwbXN2SVVkYUNBYkxHdTB1Wk94SjdYNkRuRkhvYmpxeDJsMXhxSzBtQjM5eUFkdUhzODI4azRJd0xySE5XNXlYXy1DR1dBNEFqN1l3X01Scw?oc=5"
+   },
    {
     "t": "La IA, motor y freno de Wall Street en 2026 (EFE)",
     "impact": "alto",
@@ -65,6 +77,14 @@
   ],
   "ipos": [
    {
+    "name": "Anthropic",
+    "ticker": "ANT",
+    "market": "Nasdaq",
+    "revolut": "desconocido",
+    "note": "Ya cotiza (ANT, 157,86 $) y se incorpora al Nasdaq-100; la SEC le pidió usar el término «superinteligencia» en su prospecto (fomoera.com). No se confirma su disponibilidad en Revolut.",
+    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uc3RPcmpmRVhQTE42R2JBXy1hamhQSjJ1T2J3WTZ1dk1fRFJIanVtc2JPT0pHc2lKLXhEYThkNEVRbGxINFdGZDBhTHd6UTVxQUlBbjA2aTcyVkJVZWhuVm11aERtNTd4MFRPWmFwOA?oc=5"
+   },
+   {
     "name": "OpenAI",
     "ticker": "",
     "market": "Por determinar",
@@ -91,7 +111,7 @@
   ]
  },
  "crypto": {
-  "summary": "El régimen cripto marca 13,5/100 (RISK_OFF): Bitcoin en pila bajista, 0 % de 19 alts sobre su media de 200 sesiones y solo 15 % de 20 monedas positivas a 30 días. El rebote de hoy (BTC +4 %) no cambia la prudencia."
+  "summary": "El régimen cripto marca 13,5/100 (RISK_OFF): Bitcoin en pila bajista (precio < media de 50 < media de 200 sesiones), 0 % de 19 alts sobre su media de 200 y solo 15 % de 20 monedas positivas a 30 días; sin datos de funding. El rebote navideño (BTC cerca de 50.000 $, ETF de bitcoin con +282 M$ en Nochebuena según TradingView) no cambia la prudencia."
  },
  "notes": {
   "NVDA": {
@@ -190,7 +210,7 @@
    "watchFor": "Caída de un 15–20 % desde los 157,9 $ o publicación del prospecto con ingresos auditados.",
    "title": "Anthropic: +93 % en 30 días, sin historia",
    "reason": "Sin fase calculada (poca historia): 157,9 $, +93 % en 30 días y RSI 70,8, sobre su máximo de 52 semanas de 156. Precio/ventas 56 y margen −343 %: la subida descuenta mucho.",
-   "news": "La acción supera los 2 billones de dólares por sus agentes de IA (Investing.com) y la SEC le recomendó incluir «superinteligencia» en su prospecto (DiarioBitcoin).",
+   "news": "Anthropic se incorpora al Nasdaq-100 (los fondos necesitarían unos 19.000 M$, con Broadcom respaldando la financiación) y la SEC le pidió usar «superinteligencia» en su prospecto (TradingView, fomoera.com).",
    "risk": "Precio/ventas 56 con margen neto −343 %: una pausa del apetito por IA puede devolver gran parte del avance.",
    "thesis": "Crecimiento por agentes de IA, valoración de 2 billones y demanda empresarial; muy sensible al sentimiento.",
    "breaks": "Prospecto con ingresos muy por debajo de lo esperado o pérdida de un cliente clave.",
@@ -327,48 +347,6 @@
     }
    ]
   },
-  "AZN": {
-   "verdict": "mantener",
-   "confidence": 55,
-   "entry": "vigilar",
-   "entryConfidence": 45,
-   "watchFor": "Cierre semanal sobre la media de 50 sesiones (179,6 $) con volumen.",
-   "title": "AstraZeneca: lateral con PER de 25",
-   "reason": "Fase lateral a 178,47 $ (−14,8 % desde máximos), entre sus medias de 50 y 200 sesiones. Beneficio por acción +17 % y margen 17,7 con PER 24,6: sin descuento claro.",
-   "news": "Una filial de Ionis recibirá 374 millones USD de AstraZeneca tras ejercer su opción de salida.",
-   "risk": "Crecimiento de ventas de solo +7,3 %.",
-   "thesis": "Cartera oncológica (Imfinzi, Enhertu, Calquence), Saphnelo en nuevas indicaciones y beneficio por acción +17 %.",
-   "breaks": "Cierre semanal bajo 174 $ o beneficio creciendo menos del +10 %.",
-   "valuation": "PER 24,6, ventas +7,3 %, dividendo 2,3 %: media del sector farmacéutico, sin descuento.",
-   "catalysts": [],
-   "sources": [
-    {
-     "t": "Una filial de Ionis recibirá 374 millones USD de AstraZeneca tras ejercer su opción de salida",
-     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd0gwYTRXVklmNVREN2JsNG5nZkQwZGYyMGFXRHZzc0xyU21tdTYyWDcwa1RmM0YtdTBLdUY1N0Z3Y0NYZmx1aTYtSTV2WGVPdGN1b0wwT3FycThhS2h1RHMySGUyemFKMHJyUWFSM1JEVGprZVdUNWR3YWJuaTEzQ2FyRlNUT25SY1kwMjU4NTZqbVFRdHBUTGNkZW5TUXlVenZuOFN1bUVMQjRQb2l5eGx1UEM2RXpEemh4M2VQMURZNkk4WFFyZ3RMc25vaE5QeHpuZkJmZmF0NEhaYkxjODJn?oc=5"
-    }
-   ]
-  },
-  "LMT": {
-   "catalysts": [],
-   "verdict": "mantener",
-   "confidence": 55,
-   "entry": "vigilar",
-   "entryConfidence": 45,
-   "watchFor": "Retroceso hacia 590 $ o nuevos contratos con cifra.",
-   "title": "Lockheed: contrato F-35 Block 4",
-   "reason": "Fase lateral (624,8 $, −7,7 % desde máximos). PER 22 con beneficio +57 % y dividendo 2,79 %; contrato F-35 Block 4 de la Marina de EE. UU.",
-   "news": "La Marina de EE. UU. adjudica a Lockheed Martin un contrato F-35 Block 4 (Envanter Medya).",
-   "risk": "Ventas +7,9 % con margen 8,2 %: poco crecimiento.",
-   "thesis": "Cartera de defensa con F-35, dividendo 2,8 % y beta 0,14.",
-   "breaks": "Recorte del presupuesto de defensa o retrasos de entrega del F-35.",
-   "valuation": "PER 22, precio/ventas 1,8, dividendo 2,79 %: en línea con el sector.",
-   "sources": [
-    {
-     "t": "La Marina de EE. UU. da a Lockheed Martin un contrato F-35 Block 4 (Envanter Medya)",
-     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZWRLUFE2MWczTC1SZ1VsSEhtQkg3Zm5XVGEtSHRidWYtQjIwRTRMdnNDcmlOSENsOVV3bExQSzFsR0JKT3pvcm9iQ1MtTEJXWXdJTFBxWkZHRkVHaXNzeWxMNkVYdnpyNEVQcDRjeFpmNElRRC1iQWZieE9RN01PR0prM24tbTlHMjZYLVhYdUo3dw?oc=5"
-    }
-   ]
-  },
   "IBM": {
    "catalysts": [],
    "verdict": "mantener",
@@ -453,7 +431,7 @@
    "watchFor": "Bitcoin recuperando su media de 200 sesiones.",
    "title": "Strategy: +7 % pero bajista, apalancada",
    "reason": "Tendencia bajista (65,9 $, −66 % desde máximos). Sube un 8 % con el rebote de Bitcoin, pero cada 1.000 $ de Bitcoin mueve 855 millones en su cartera.",
-   "news": "Strategy sube un 8 % con el rebote de Bitcoin (TIKR); cada 1.000 $ mueve 855 millones (TradingView).",
+   "news": "Strategy compró 1.500 BTC y sus 855.000 bitcoin valían unos 22.000 M$ menos que su coste (TradingView); la acción sube un 7-8 % con el rebote de bitcoin (TIKR).",
    "risk": "Beta 3,8 y margen −2760 %: la caída de Bitcoin se amplifica.",
    "thesis": "Exposición apalancada a Bitcoin.",
    "breaks": "Bitcoin bajo su mínimo reciente.",
@@ -491,6 +469,60 @@
     {
      "t": "USA Rare Earth cae un 6 % al deshacer la tregua con China (TIKR)",
      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTQxUXNoYVJDOVpEcDVLU1Nod0xMYUVBZnUwbDFXcUs2dFhSOGFsdGh1ekVkNHZWQkZUQ1Q4a2hOb1Bzcm1YVHoyZktEQkg0QzJaRDk4T0Nuc2VBaEtZVndGejRyU3NOV2xsUkpqVElETTR3eDNDY2huZmN6V0MtaDZlY1JvYjlKRGtRZW5ESGdSSkk1cUh6SmlpNzJHYncwZ240THFXMjJmMlRNUVNMeQ?oc=5"
+    }
+   ]
+  },
+  "IREN": {
+   "catalysts": [],
+   "verdict": "vigilar",
+   "confidence": 35,
+   "entry": "evitar",
+   "entryConfidence": 30,
+   "watchFor": "Cierre semanal sobre 16,30 $ (objetivo citado por tradingnews) o financiación cerrada de los ~6.000 M$ que le faltan para su cartera de 20.300 M$.",
+   "title": "IREN: rebote desde mínimos, aún −80 % del máximo",
+   "reason": "Fase de tendencia bajista (13,74 $, −79,8 % desde máximos, RSI 44,9) pese a +8,6 % hoy y +7,5 % el 20-dic al recibir 3,2 GW de proyectos en Texas el estatus de carga base (247wallst). Ventas +1,1 %, margen neto −194 % y beta 4,6: valoración sostenida solo por la cartera de contratos.",
+   "news": "El 20-dic la acción subió un 7,5 % hasta 14,18 $ por el estatus de carga base de 3,2 GW en Texas; el 17-dic subió tras entregar su primera capacidad de servicios gestionados en Mackenzie (Unusual Whales).",
+   "risk": "Hueco de financiación de unos 6.000 M$ frente a una cartera de 20.300 M$ (tradingnews) y beta 4,6: caídas de doble dígito en una sesión son habituales.",
+   "thesis": "Capacidad eléctrica propia para centros de datos de IA (3,2 GW con estatus de carga base en Texas) y cartera de contratos de 20.300 M$.",
+   "breaks": "Que no cierre la financiación pendiente de ~6.000 M$ o que pierda el mínimo de 11,07 $ del 14-dic.",
+   "valuation": "Precio/ventas 7,5 con ventas +1,1 % y margen neto −194 %: se paga la cartera futura, no los resultados actuales.",
+   "sources": [
+    {
+     "t": "IREN sube un 7,5 % al recibir 3,2 GW de proyectos en Texas el estatus de carga base (247wallst)",
+     "u": "https://247wallst.com/investing/2026/12/20/iren-stock-jumps-7-5-as-3-2-gw-of-texas-projects-get-base-load-status/"
+    },
+    {
+     "t": "IREN (13,23 $) sube un 7,7 % desde el mínimo de 11,07 $ con una cartera de 20.300 M$ y un hueco de financiación de 6.000 M$ (tradingnews)",
+     "u": "https://www.tradingnews.com/news/iren-13-23-jumps-7-7-percent-off-11-07-low-16-30-usd-target-rides-20-3b-backlog-against-6b-funding-gap"
+    },
+    {
+     "t": "Jefferies recorta el objetivo de TeraWulf a 12 $ desde 14 $ (TIKR)",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxORG1lSEQwem9pTWtYa2VmSW5Ub1VxRzZudWJLSEdUR1Q4ZlFETVg0VU5HbDFhVEVXa1MzOHRlTE5TN0h4NkdkU1EwbHUxakxxTUFycDZ1LU5tMktOQy1NQ1dWdXY4LXNndDZaYV93TUV4b09JUkJ5NHI3RlNJeGRPcTVRdkV1ZEY5VGlzMzVpc0NOc1BXM0Jnbk4za3hTdw?oc=5"
+    }
+   ]
+  },
+  "TPG0.DE": {
+   "catalysts": [],
+   "verdict": "vigilar",
+   "confidence": 25,
+   "entry": "evitar",
+   "entryConfidence": 20,
+   "watchFor": "Que la empresa publique una explicación oficial del salto del +34,7 % y resultados del cuarto trimestre con ventas y margen confirmados.",
+   "title": "The Platform Group: +35 % en un día, −92 % del máximo",
+   "reason": "Fase de tendencia bajista (0,431 €, −92,3 % desde máximos) con un rebote del +34,7 % hoy y +59 % en 30 días sin ningún titular que lo explique en las últimas 48 h. Sin datos de valoración en Finnhub; en un valor tan castigado y de cotización errática el salto no es señal fiable.",
+   "news": "Sin titulares de las últimas 48 h; el último dato de empresa es el resultado del tercer trimestre de 2026 (7-dic), con plan de 5-6 adquisiciones y 2 desinversiones en 2026 (Quartr).",
+   "risk": "Cotización inferior a 0,5 € con movimientos de ±35 % en un día: riesgo de pérdida total y poca liquidez.",
+   "thesis": "Plataforma de adquisición de pymes digitales que creció un 23 % en ventas y EBITDA en el primer semestre de 2026 con deuda de 1,8x EBITDA (Quartr).",
+   "breaks": "Que no cumpla la guía de 2026 o que el apalancamiento supere 2x EBITDA en los resultados anuales.",
+   "valuation": "Sin PER ni ventas disponibles en los datos; la caída del 92 % frente a un crecimiento del 23 % en el semestre indica un precio muy descontado pero con riesgo de datos poco fiables.",
+   "sources": [
+    {
+     "t": "The Platform Group: resumen de resultados del tercer trimestre de 2026 (Quartr)",
+     "u": "https://quartr.com/events/the-platform-group-ag-tpg-q3-2026_FPUxoOVJ"
+    },
+    {
+     "t": "The Platform Group: resumen de resultados del primer semestre de 2026 (Quartr)",
+     "u": "https://quartr.com/events/the-platform-group-ag-tpg-q2-2026_FPUxX00d"
     }
    ]
   }
