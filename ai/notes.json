@@ -1,8 +1,8 @@
 {
- "at": "2026-12-26T07:45:00.000Z",
+ "at": "2026-12-26T13:35:42.286Z",
  "market": {
   "regime": "neutral",
-  "summary": "Wall Street cerró el 24-dic en una sesión corta con el S&P 500 en 7.431 (+0,7 %, su mayor cierre en seis semanas), el Dow en 50.539 (+0,86 %) y el Nasdaq en 25.187; 438 de las 500 acciones del S&P subieron y el VIX bajó a 14,8 (Reuters, investingLive). Lo impulsó la prórroga de la tregua comercial EE. UU.-China. Hoy 26-dic los mercados de EE. UU. están cerrados. El foco es si Trump firma antes del 1-ene la ley de control de exportación de chips (dijo a NBC que no la vetará), mientras las cripto siguen en riesgo-fuera (régimen 12,4/100).",
+  "summary": "Wall Street cerró el 24-dic con el S&P 500 en 7.430,93 (+1,78 % en la semana) y el VIX en 14,8, impulsado por la prórroga de la tregua comercial EE. UU.-China. Hoy sábado 26-dic no hay sesión; el foco es si Trump firma antes del 1-ene la ley de control de exportación de chips (dijo que sí, pese a haber dudado el martes). En Europa el Ibex 35 roza los 19.500 puntos y cierra 2026 con una subida cercana al 13 %, mientras las cripto siguen en riesgo-fuera (régimen 12,4/100) y los ETF de bitcoin acumulan 7.100 M$ de salidas en el año.",
   "events": [
    {
     "t": "Wall Street cierra Nochebuena con el S&P 500 en 7.431 y el VIX en 14,8 por la prórroga de la tregua con China (investingLive)",
@@ -23,12 +23,6 @@
     "u": "https://scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
    },
    {
-    "t": "Bitcoin suma un 4,4 % en siete días, pero con cruz de la muerte y régimen cripto en 12,4/100 (DiarioBitcoin)",
-    "impact": "medio",
-    "affects": "Cripto y valores ligados (MSTR)",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzkwd2Jlc1lySDZDQmNhOVFlVXpiVE51c1VpQ2Y1S1pPaVI1NmV3el9tODhSTHA1eUFVQmw3U2RyTjVZbnIxOW9oMUhUVXplLWNMWm1ZbHNNLVBscTVub21xcmdDRDJsNDJsZWlKY3lvaHlJR0R1YjdlZWd1MC1PM0x4N2J2N1BsNTZzLUlUcTJUYVVzU1pZYV9ISVBKTFNnS0gyN1BFcGtUNXM?oc=5"
-   },
-   {
     "t": "El BCE admite que mantener los estímulos tras la pandemia «fue un error»; De Cos llega con la misión de controlar la inflación (Libertad Digital)",
     "impact": "medio",
     "affects": "Bolsa y deuda europeas, bancos",
@@ -39,6 +33,18 @@
     "impact": "medio",
     "affects": "MSTR y cripto",
     "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM3hiQXk3WWlVN1NKOFE2UzZnUHJ1R0FudXZHN2VZclZxOTE1ZjZTaFB0UkJhV2ZUYy0tNGhRdVg3V0J0MzFlYW1lbk8zUGdCa1pQcjFHOVZUbzhQLS13NFFHdTd3MFpXQ2FGaXUwQ0VLWlpVblVTRHdUQnZtWmxlZEtUbFdYRXE0S080Q0t5WklPVEMtaTJLdEwwbEJaVzc2aHVZZE9td2I2S3BCNzJuT3FWazJVZHYtVHJ1WmdpSWtzNlY0bnJKaS0yeHJ3Q2JLNWx5MFhR?oc=5"
+   },
+   {
+    "t": "Los ETF de bitcoin van a su primer año en rojo: salidas de 7.100 M$ en 2026 (DiarioBitcoin)",
+    "impact": "medio",
+    "affects": "Cripto, MSTR y mineras de bitcoin",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSVhtUHNxS3dsdUZ0b0lLLVZUZjJpMkxwdE1MbGdjZDBDZUlsX2ZFeDd0NURzYi1YY0lRaWJhajJ2NFdvQlRaeURJZDVoZjlYRHhRY0JDRnF2NEY4MGZyUHowRHNZVlRxbHdOZzY3NXJwcF9MZUxiSS1yNlRXQlJhUGMwQXNzWDVGVjlmMDNvenZTcEFscFNoWkVCUzNZb0xZbEF6Zmc5THBFNW9RYkRNLXMtdFJfUWdTUFM2LXNwenFtTkpaaVVEZWpwSm5KeTFaYWYtZ2lVTDJXZWh6?oc=5"
+   },
+   {
+    "t": "El Ibex 35 conquista los 19.500 puntos en su rally navideño y cierra 2026 con una subida cercana al 13 % (Negocios.com, Merca2)",
+    "impact": "bajo",
+    "affects": "Bolsa española y bancos europeos",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNGVLc2xrQ24tclRYQU4xUDEzSEpJUnNIcWRDbkRybkVzTGIyNmNaTGhtckJ0dVoxaTI4WGg4RHA2cVVCVXNhcGUzRnVnWG5DUWlPclo0enp5aGozSl9NTzBJVUZId2hQdncwRkVHNFdTbzl2Wjkwa0Z6QjkxSVlCZHZIWmlKdzUxNG91bWlFa3A1NUMwZmswWEMtZ0dsU1hLa0dLQ2stcElndF8wbWtNcjBHaG5FZGZJRERFUnJn0gHDAUFVX3lxTE9ZYURXcy1VWU55THZWMm13a0lnTEZDVElrOVNNdlA5MXR1RFN3UFBEWHlMcTE5cWZqb1pxdHBRcEJ3b0toMDdkbElaTHRtWkwwdW14QVJ2ckJDZF9QSVdvaU95OUpacllGVVByX1FkS3BBNDYtUGFqUmNGaHBtSzhCSzZobzAwVlNwZ1p1OGN4SVpVamoxdGRWLU8zVElQd3JCTjIwQkNzRU5zWVhHMEU4RUs5QU1pWWp2WDRuUzhjVFhmUQ?oc=5"
    }
   ],
   "scenarios": [
@@ -55,7 +61,7 @@
    {
     "name": "Contagio del riesgo cripto",
     "prob": 25,
-    "effect": "Con el régimen cripto en 12,4/100 y salidas de ETF de unos 2.000 M$ en diciembre, un nuevo mínimo del bitcoin presionaría a MSTR y a la tecnología especulativa."
+    "effect": "Con el régimen cripto en 12,4/100 y 7.100 M$ de salidas de ETF en el año, un nuevo mínimo del bitcoin presionaría a MSTR y a la tecnología especulativa."
    }
   ],
   "catalysts": [
@@ -98,7 +104,7 @@
   ]
  },
  "crypto": {
-  "summary": "Régimen cripto en riesgo-fuera, 12,4/100: bitcoin en estructura bajista (precio bajo las medias de 50 y 200 sesiones, con la de 200 cayendo), 0 % de las 19 altcoins sobre su media de 200 y solo el 15 % de 20 monedas sube en 30 días; la dominancia del 55,2 % cae 2,6 puntos (desriesgo). Bitcoin suma un 4,4 % en siete días con interés abierto al alza y los ETF acumulan unos 2.000 M$ de salidas en diciembre; prudencia aunque haya rebotes."
+  "summary": "Régimen cripto en riesgo-fuera, 12,4/100: bitcoin en estructura bajista (precio bajo las medias de 50 y 200 sesiones, con la de 200 cayendo), 0 % de las 19 altcoins sobre su media de 200 y solo el 15 % de 20 monedas sube en 30 días; la dominancia del 55,2 % cae 2,6 puntos (desriesgo). Bitcoin cae un 43 % en 2026 y los ETF de bitcoin suman salidas de 7.100 M$ en el año (DiarioBitcoin, Merca2); Strategy sigue comprando (1.500 BTC, 855.000 en total), pero el rebote del +16 % en 30 días no ha girado la tendencia: prudencia."
  },
  "notes": {
   "NVDA": {
@@ -294,24 +300,24 @@
    "entryConfidence": 20,
    "watchFor": "Bitcoin recuperando la media de 50 sesiones (51.420 €) y régimen cripto por encima de 40.",
    "title": "Strategy: −66 % y deja de emitir deuda",
-   "reason": "Tendencia bajista (65,9 $, −66 % desde máximos, −15 % en 30 días) pese al rebote del +7,3 % de hoy; el motor no da un motivo concreto y los titulares no lo explican. Saylor anuncia que dejará de emitir bonos y de endeudarse con bitcoin como garantía (WEEX), lo que corta su vía de compra de más bitcoin, y el régimen cripto está en 12,4/100.",
-   "news": "Saylor afirma que Strategy dejará de emitir bonos y de pedir préstamos respaldados por bitcoin (WEEX); TEPCO vende su minera de bitcoin Agile Energy X (CoinDesk).",
-   "risk": "Beta 3,78 y ligada a bitcoin: un nuevo mínimo del bitcoin arrastra a la acción más que proporcionalmente.",
+   "reason": "Tendencia bajista (65,9 $, −66 % desde máximos, −15 % en 30 días) pese al +7,3 % del cierre del 24-dic, que coincide con el rally navideño general y no con una noticia propia. Strategy compró 1.500 BTC por 68,3 M$ a 45.551 $ de media (855.000 BTC, coste medio de unos 75.340 $, pérdida latente) financiándolo con 629,5 M$ de venta de acciones, y el bitcoin por acción cae un 8,7 %: cada compra diluye al accionista; con el régimen cripto en 12,4/100 conviene reducir.",
+   "news": "Strategy suma 1.500 BTC (855.000 en total, 8.ª semana seguida) con 629,5 M$ de acciones vendidas, de los que 328,3 M$ fueron a recomprar STRC (GuruFocus, DiarioBitcoin); Saylor dice que dejará de emitir bonos y de pedir préstamos con bitcoin como garantía (WEEX).",
+   "risk": "Beta 3,78 y ligada a bitcoin: con 855.000 BTC a un coste medio de unos 75.340 $, un bitcoin cerca de 46.000 € mantiene la pérdida latente y la dilución.",
    "thesis": "Exposición apalancada a bitcoin con tesorería acumulada; hoy lastrada por un régimen cripto de 12,4/100.",
    "breaks": "Bitcoin bajo su mínimo reciente o una venta de bitcoin para financiar deuda.",
    "valuation": "Precio/valor contable 0,95 y precio/ventas 56 con margen neto −2.760 %: cotiza casi a valor de sus tenencias, sin negocio que lo respalde.",
    "sources": [
     {
-     "t": "Saylor afirma que Strategy dejará de emitir bonos y de endeudarse con bitcoin (WEEX)",
+     "t": "Strategy alcanza los 855.000 BTC, pero el bitcoin por acción cae un 8,7 % (DiarioBitcoin)",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSS1VRGhrVFBkaFQ1Tm1SRnlsTThsd3FQSEtTYjhZMjRBTUVINE5fdWJmTXJPdUhuR3RiVFZDS3pTa1pUR1hKZUVrblU5dVV6cUdQOFQwWEE5Yk4taVV2ZFdmcGFYNllnX2xVMFJDSG5rTDB0ZFpyT24zTnN0Ukw0RGpMZ1ZTN2RwSFg3WlJGSnNHb0NhR0dXejBaTnhzeHNrWGNOMkZjZWNqc3Y1R1ZOckQxMk1MUk55UnRvOUhsbWVrNnJ2Tnp1WQ?oc=5"
+    },
+    {
+     "t": "Strategy compra 1.500 bitcoin y llega a 855.000 (GuruFocus)",
+     "u": "https://www.gurufocus.com/news/9265782/mstr-strategy-buys-1500-bitcoin-holdings-hit-855000"
+    },
+    {
+     "t": "Saylor afirma que Strategy dejará de emitir bonos y de endeudarse con bitcoin como garantía (WEEX)",
      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVi1zcUNxRjBHRGdGRms1V1M3d0NGWFZod0FQbkliaUNGWU1VaVZTNGQwb0R2U0ZrdVZVUDkzSzViU3JYNVlwUG9hdExRamIzeUtER01BVkEtVFoyekh4OVJhbFRXSkctNi1Dc0ZQX004b2VVMGo2RGFrb0w0R09lOEJtTVhSbzVXa0ZQSzdwRzhFWjhQdno2Rm1ERXgyRzJ2dThYUko3RzlTZ3NFVlhYVG1iSlFkbTlkY1p5TGgtMkRqVTR4c1hFSVRNVklOVHBPSGpOQ0J3Y0VRdw?oc=5"
-    },
-    {
-     "t": "La mayor eléctrica de Japón vende su minera de bitcoin (CoinDesk)",
-     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaXF3Y09PeHFacTZyMVVNZVZRR3M1a2o4VzVSMXN2WXhFTUVBMFl0bmk2N2M4R2FlSDRxSzBqMy1QSVoyclNSU3k3WHkzWVdZWUJiS2Z1Uk1JdWdyVFVMbnhEQzc4M2hvd1RwcTVIWHlZbXE4bEk0b3dXdGo5SS1td1RjRFVuR1c3bnhvNm5OQ0lSdW04RHJ1a0lCOVBxUFkteHp4M2w1ekJIZG0zWm9Cc0tGaHpJaU45M19CTklvR21sWlFYbE1lUUFqWi1aSmJFRmMzSHpXVQ?oc=5"
-    },
-    {
-     "t": "Coinbase pierde 80 millones de dólares en un ataque (CoinDesk)",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEhtMF85ZnNMZWVUUGd2VE53TGZyU3Q0RVlyRnZLRlNDTUg2R3BtRjhYZ0VISkFfSFAzaGNoQko1SHJkZThrMDIzVWI0N19uby1kTVhUd1c2UEVKQzg4RzdDdTRSbWE2bGFNWHYweU53c19mcmZsX1FaLXRSM1hGV3RTNnJmZnZ1WmlYeA?oc=5"
     }
    ],
    "catalysts": []
@@ -323,24 +329,24 @@
    "entryConfidence": 30,
    "watchFor": "Cierre sobre la media de 50 sesiones (51.420 €) y régimen cripto por encima de 40.",
    "title": "Bitcoin: cruz de la muerte y régimen 12/100",
-   "reason": "Tendencia bajista (45.780 €, −45 % desde máximos, por debajo de las medias de 50 y 200 sesiones) y régimen cripto en riesgo-fuera (12,4/100: 0 % de las altcoins sobre su media de 200). El rebote del +15 % en 30 días sigue sin girar la tendencia; la prudencia manda.",
-   "news": "Bitcoin suma un 4,4 % en siete días pero el interés abierto también crece (DiarioBitcoin); TradingView señala una cruz de la muerte con dos avisos previos; TEPCO vende su minera de bitcoin (CoinDesk).",
+   "reason": "Tendencia bajista (46.062 €, −45 % desde máximos, por debajo de las medias de 50 y 200 sesiones) y régimen cripto en riesgo-fuera (12,4/100: 0 % de las altcoins sobre su media de 200). Bitcoin cae un 43 % en 2026 y los ETF suman salidas de 7.100 M$ en el año; el rebote del +16 % en 30 días no ha girado la tendencia, así que manda la prudencia.",
+   "news": "Los ETF de bitcoin van a su primer año en rojo, con salidas de 7.100 M$ en 2026 (DiarioBitcoin); Strategy añade 1.500 BTC (855.000 en total) y China propone ampliar las restricciones a la minería (TradingView); bitcoin cae un 2,2 % en una sesión débil (DiarioBitcoin).",
    "risk": "Cierre bajo el mínimo reciente: con 49,5 % de caída desde el máximo anual y volatilidad en el tercio alto, hay poca red de seguridad.",
    "thesis": "Escasez y compras de grandes tenedores, hoy sin flujos de ETF que lo respalden.",
-   "breaks": "Cierre bajo el mínimo reciente o nuevas salidas de ETF (unos 2.000 M$ en diciembre).",
-   "valuation": "Sin PER: el régimen cripto es 12,4/100 (tendencia 5, amplitud de altcoins 10, dominancia 10 con 55,2 %), los ETF acumulan salidas de unos 2.000 M$ en diciembre.",
+   "breaks": "Cierre bajo el mínimo reciente o que las salidas de ETF sigan superando los 7.100 M$ acumulados en 2026.",
+   "valuation": "Sin PER: el régimen cripto es 12,4/100 (tendencia 5, amplitud de altcoins 10, dominancia 10 con 55,2 %) y los ETF acumulan 7.100 M$ de salidas en 2026.",
    "sources": [
     {
-     "t": "Bitcoin suma un 4,4 % en siete días, pero el interés abierto también crece (DiarioBitcoin)",
-     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzkwd2Jlc1lySDZDQmNhOVFlVXpiVE51c1VpQ2Y1S1pPaVI1NmV3el9tODhSTHA1eUFVQmw3U2RyTjVZbnIxOW9oMUhUVXplLWNMWm1ZbHNNLVBscTVub21xcmdDRDJsNDJsZWlKY3lvaHlJR0R1YjdlZWd1MC1PM0x4N2J2N1BsNTZzLUlUcTJUYVVzU1pZYV9ISVBKTFNnS0gyN1BFcGtUNXM?oc=5"
+     "t": "Los ETF de bitcoin se encaminan a su primer año en rojo: salidas de 7.100 M$ en 2026 (DiarioBitcoin)",
+     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSVhtUHNxS3dsdUZ0b0lLLVZUZjJpMkxwdE1MbGdjZDBDZUlsX2ZFeDd0NURzYi1YY0lRaWJhajJ2NFdvQlRaeURJZDVoZjlYRHhRY0JDRnF2NEY4MGZyUHowRHNZVlRxbHdOZzY3NXJwcF9MZUxiSS1yNlRXQlJhUGMwQXNzWDVGVjlmMDNvenZTcEFscFNoWkVCUzNZb0xZbEF6Zmc5THBFNW9RYkRNLXMtdFJfUWdTUFM2LXNwenFtTkpaaVVEZWpwSm5KeTFaYWYtZ2lVTDJXZWh6?oc=5"
     },
     {
-     "t": "Cruz de la muerte en Bitcoin (TradingView)",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9keG0tekpOVFhVRDZvMkRtZ2taMFMycEdTTTBxV3RlSDM1bHVPYi1kZmVkeDZlSGlUdGNhR2tBQ1FBbGJnR2ZJLXJVQVExX0ZxODZ0a3BpTkVVaUJOZUE?oc=5"
+     "t": "Bitcoin rompe su patrón anual: cae un 43 % en 2026 (Merca2.es)",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1heDBFSEVpUjFpcTlzSUhjRlozUVppS1RCSE9CcWw2TlhCU0JIaWhuclVoWHFhbmdMMEcxbF8tZDNHQkViSlNfbEtRdzItRjJMUjNKYmhEbUFJZnFmeXdZWmhhOVdpakxsWUtaLVhrQWJwRVJoYU1tVl93?oc=5"
     },
     {
-     "t": "La mayor eléctrica de Japón vende su minera de bitcoin (CoinDesk)",
-     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaXF3Y09PeHFacTZyMVVNZVZRR3M1a2o4VzVSMXN2WXhFTUVBMFl0bmk2N2M4R2FlSDRxSzBqMy1QSVoyclNSU3k3WHkzWVdZWUJiS2Z1Uk1JdWdyVFVMbnhEQzc4M2hvd1RwcTVIWHlZbXE4bEk0b3dXdGo5SS1td1RjRFVuR1c3bnhvNm5OQ0lSdW04RHJ1a0lCOVBxUFkteHp4M2w1ekJIZG0zWm9Cc0tGaHpJaU45M19CTklvR21sWlFYbE1lUUFqWi1aSmJFRmMzSHpXVQ?oc=5"
+     "t": "China propone ampliar las restricciones a la minería de bitcoin; los ETF captan 281,7 M$ (TradingView)",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HekN4YTNlNTlEcDQ2NnlSdThPdWtOQzBnNEJSNUI0S0xSQ1E3S2RXcE5OM1lpYkZvdWV5TWdHeWptLS0zTURCZkNlNzNnMjZ6WnpwVFpMTXRHUXlwQ21tWlh3SjQ3UkZOYV9jSQ?oc=5"
     }
    ],
    "catalysts": []
@@ -435,16 +441,24 @@
    "entryConfidence": 20,
    "watchFor": "Cierre de la financiación pendiente de unos 6.000 M$ y recuperación de la media de 50 sesiones (18,3 $).",
    "title": "IREN: −80 % y financiación pendiente",
-   "reason": "Tendencia bajista (13,74 $, −80 % desde máximos); el +8,6 % de hoy no tiene motivo concreto en los titulares. Ventas +1 %, margen neto −194 % y beta 4,56: el modelo depende de cerrar la financiación de unos 6.000 M$ para sus centros de datos de IA.",
-   "news": "Sin titulares concretos de la empresa en las últimas 48 h (solo la ficha de Yahoo); el último hecho verificado es el mínimo de 11,07 $ del 14-dic.",
+   "reason": "Tendencia bajista (13,74 $, −80 % desde máximos). El +8,6 % del 24-dic llegó con el rally navideño de Santa Claus (Insider Monkey), sin noticia propia; la subida de verdad fue el 18-dic (+7,5 %, hasta 14,18 $) al confirmar socios eléctricos cuatro proyectos de 3,2 GW en Texas como carga base en el proceso «Batch Zero» de ERCOT (Yahoo Finance). Ventas +1 %, margen neto −194 % y beta 4,56: sigue dependiendo de la financiación de unos 6.000 M$.",
+   "news": "El 18-dic subió un 7,5 % al confirmarse como carga base 3,2 GW de proyectos en Texas (Yahoo Finance); el 24-dic repuntó un 8,6 % hasta 13,74 $ con el rally navideño, aún cerca del mínimo de 52 semanas de 11,07 $ (Investing.com, Insider Monkey).",
    "risk": "Perder el mínimo de 11,07 $ con beta 4,56 puede suponer otro −20 %.",
    "thesis": "Capacidad eléctrica propia para centros de datos de IA (3,2 GW en Texas) y cartera de contratos de 20.300 M$.",
    "breaks": "Que no cierre la financiación de unos 6.000 M$ o que pierda el mínimo de 11,07 $.",
    "valuation": "Precio/ventas 7,5 y margen neto −194 % sin PER: la cartera de contratos de 20.300 M$ aún no se refleja en ventas (+1 %).",
    "sources": [
     {
-     "t": "Precio, noticias y cotización de IREN (Yahoo)",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53Z3VrblZnRVhjbjUxbGFCSTlseVlWOHZFMTdGbzJaVGpYWTY0MDdZbmxNLVRRQ3duUTJ3NllabkFlR3FkOFJIM0VLQThZZXVEalE?oc=5"
+     "t": "IREN sube un 7,5 % al recibir 3,2 GW de proyectos en Texas el estatus de carga base (Yahoo Finance)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-jumps-7-5-164212164.html"
+    },
+    {
+     "t": "El rally de Santa Claus dispara a IREN: +8,62 % hasta 13,74 $ (Insider Monkey)",
+     "u": "https://insidermonkey.com/news/santa-claus-rally-sends-iren-ltd-iren-stock-soaring-1881760"
+    },
+    {
+     "t": "¿Por qué sube hoy la acción de IREN? (Investing.com)",
+     "u": "https://uk.investing.com/news/stock-market-news/why-is-iren-stock-climbing-today-93CH-5052108"
     }
    ],
    "catalysts": []
