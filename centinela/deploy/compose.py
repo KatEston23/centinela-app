@@ -4,7 +4,7 @@ from centinela.portfolio.holdings import holdings_from_ledger
 from centinela.portfolio.revolut_csv import rows_from_dicts
 from centinela.state.schema import Ledger, State
 
-ONLY_V2 = ("equity_history", "pnl", "drive", "signal_choices")
+ONLY_V2 = ("equity_history", "pnl", "drive", "signal_choices", "push")
 
 
 def _size(ledger: Ledger | None) -> tuple[int, str]:

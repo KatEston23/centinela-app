@@ -59,6 +59,18 @@ def fetch_daily(
     raise DataError(f"{symbol}: sin datos tras {ATTEMPTS} intentos; último fallo: {last}")
 
 
+def fetch_last_price(symbol: str, *, client: httpx.Client) -> tuple[float, float] | None:
+    """(último precio, cierre anterior) para los avisos. None si no se puede saber."""
+    url = f"https://{HOSTS[0]}/v8/finance/chart/{quote(symbol)}"
+    try:
+        response = client.get(url, params={"range": "1d", "interval": "5m"}, headers=HEADERS)
+        meta = response.raise_for_status().json()["chart"]["result"][0]["meta"]
+        price, previous = float(meta["regularMarketPrice"]), float(meta["chartPreviousClose"])
+    except (httpx.HTTPError, KeyError, IndexError, TypeError, ValueError):
+        return None
+    return (price, previous) if price > 0 and previous > 0 else None
+
+
 def load_chart_file(path: Path, *, now: datetime | None = None) -> Bars:
     raw = path.read_bytes()
     if path.suffix == ".gz":

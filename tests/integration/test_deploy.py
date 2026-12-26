@@ -216,7 +216,7 @@ def load(name: str) -> dict[Any, Any]:
 
 def test_templates_are_inert_where_they_are() -> None:
     names = {p.name for p in TEMPLATES.glob("*.yml")}
-    assert names == {"v2-ensayo.yml", "v2-paralelo.yml", "v2-produccion.yml"}
+    assert names == {"v2-alta-avisos.yml", "v2-ensayo.yml", "v2-paralelo.yml", "v2-produccion.yml"}
     assert not names & {p.name for p in (ROOT / ".github" / "workflows").glob("*.yml")}
 
 
@@ -226,7 +226,7 @@ def test_rehearsal_is_manual_and_read_only() -> None:
     assert doc["permissions"] == {"contents": "read"}
 
 
-@pytest.mark.parametrize("name", ["v2-ensayo.yml", "v2-paralelo.yml", "v2-produccion.yml"])
+@pytest.mark.parametrize("name", ["v2-alta-avisos.yml", "v2-ensayo.yml", "v2-paralelo.yml", "v2-produccion.yml"])
 def test_templates_never_push_to_main_or_gh_pages_and_parse(name: str) -> None:
     text = (TEMPLATES / name).read_text()
     assert "git push" not in text and "save --branch main" not in text and "save --branch gh-pages" not in text
@@ -238,6 +238,16 @@ def test_template_commands_exist_in_the_cli() -> None:
 
     runner = CliRunner()
     for path in TEMPLATES.glob("*.yml"):
-        for command in re.findall(r"centinela ((?:deploy )?[a-z-]+)", path.read_text()):
+        for command in re.findall(r"centinela ((?:deploy )?[a-z][a-z-]*)", path.read_text()):
             result = runner.invoke(app, [*command.split(), "--help"])
             assert result.exit_code == 0, f"{path.name}: {command}"
+
+
+def test_registration_code_never_goes_inside_a_shell_command() -> None:
+    doc = load("v2-alta-avisos.yml")
+    assert not any("inputs." in str(step.get("run", "")) for step in doc["jobs"]["alta"]["steps"])
+
+
+def test_only_production_writes_to_the_phones_of_v1() -> None:
+    assert "--include-v1" not in (TEMPLATES / "v2-paralelo.yml").read_text()
+    assert "--include-v1" in (TEMPLATES / "v2-produccion.yml").read_text()

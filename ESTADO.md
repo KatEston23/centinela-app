@@ -19,7 +19,8 @@ La v1 sigue como estaba; no hay PR, ni despliegue, ni avisos.
 
 ## Qué falta (requiere tu sí)
 - Activar la fase 9 siguiendo `docs-v2/fase9/README.md`: ensayo, semana en paralelo y sustitución.
-- Antes de retirar la v1, la v2 necesita avisos al móvil y otras funciones (tabla en ese manual).
+- Los avisos al móvil están programados y probados con datos inventados; **no en un móvil real**. Faltan otras
+  funciones de la v1 (tabla en ese manual).
 - Las decisiones tomadas en la app se guardan solo en el dispositivo.
 - Encender GitHub Pages y ajustar la rutina de noticias.
 

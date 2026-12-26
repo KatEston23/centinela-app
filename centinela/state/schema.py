@@ -41,6 +41,7 @@ class State(Model):
     portfolio: dict[str, Any] | None = None  # calculado al publicar
     pnl: dict[str, Any] | None = None  # extracto de ganancias y pérdidas, para contrastar
     drive: dict[str, Any] | None = None  # marcas de la sincronización
+    push: dict[str, Any] | None = None  # dispositivos dados de alta en la v2 y avisos ya enviados
     v1_extra: dict[str, Any] = Field(default_factory=dict)
 
     def movement_count(self) -> int:

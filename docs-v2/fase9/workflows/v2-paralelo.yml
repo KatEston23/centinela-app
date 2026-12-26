@@ -50,12 +50,17 @@ jobs:
             --previous build/prev/data.enc.json --output build/composed.enc.json
           if [ -f build/prev/signals.json ]; then cp build/prev/signals.json lab/signals.json; fi
 
-      - name: Mercado, seguimiento y cartera
+      - name: Mercado, seguimiento, cartera y avisos
+        env:
+          VAPID: ${{ secrets.VAPID_JWK }}
         run: |
           uv run --no-dev centinela scan --fetch
           uv run --no-dev centinela track
           uv run --no-dev centinela build-state --fetch --input build/composed.enc.json --output build/new/data.enc.json
           cp lab/signals.json build/new/signals.json
+          # Solo a los móviles dados de alta en la v2: a los de la v1 ya les avisa la v1
+          VAPID_JWK="$VAPID" uv run --no-dev centinela notify --fetch --state build/new/data.enc.json \
+            --signals build/new/signals.json || echo "avisos: se reintentará"
           uv run --no-dev centinela deploy save --branch v2-estado --from build/new --read-as build/prev
 
       - name: App

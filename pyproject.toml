@@ -18,7 +18,16 @@ dependencies = [
 centinela = "centinela.cli:app"
 
 [dependency-groups]
-dev = ["pytest", "hypothesis", "ruff", "mypy", "pytest-cov", "types-pyyaml", "pandas-stubs"]
+dev = [
+    "pytest",
+    "hypothesis",
+    "ruff",
+    "mypy",
+    "pytest-cov",
+    "types-pyyaml",
+    "pandas-stubs",
+    "http-ece>=1.2.3",
+]
 
 [build-system]
 requires = ["hatchling"]
@@ -43,7 +52,7 @@ files = ["centinela", "tests"]
 plugins = ["pydantic.mypy"]
 
 [[tool.mypy.overrides]]
-module = ["pyarrow.*"]
+module = ["pyarrow.*", "http_ece"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]

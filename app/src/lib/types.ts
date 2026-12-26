@@ -85,6 +85,9 @@ export interface Portfolio {
   };
 }
 
+export interface PushInfo { key?: string; subs?: { endpoint: string }[] }
+
 export interface PrivateState {
   v: 2; at: string; watch: { symbol: string }[]; portfolio: Portfolio | null;
+  push?: PushInfo | null; v1_extra?: { push?: PushInfo };
 }

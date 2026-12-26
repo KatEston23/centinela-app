@@ -18,6 +18,7 @@ from centinela.data.bars import Bars, DataError
 from centinela.deploy.cli import app as deploy_app
 from centinela.lab import gates, report, run
 from centinela.lab.registry import Registry
+from centinela.notify import collect, deliver, messages, subscriptions
 from centinela.paths import CACHE, LAB, OUT, ROOT, STRATEGIES
 from centinela.portfolio import drive as drive_sync
 from centinela.portfolio import revolut_csv, revolut_pnl, revolutx
@@ -259,3 +260,59 @@ def drive(
             raise fail(found.error)
         typer.echo(f"Drive: extracto {'nuevo' if found.statement else 'sin cambios'}, robot "
                    f"{'nuevo' if found.robot else 'sin cambios'}, P&L {'nuevo' if found.pnl else 'sin cambios'}")
+
+
+@app.command(name="push-add")
+def push_add(
+    key: KeyOption,
+    code: Annotated[str, typer.Option(envvar="PUSH_CODE", help="Código que genera la app", show_default=False)],
+    state: Annotated[Path, typer.Option(help="Estado cifrado")] = STATE_FILE,
+    new_key: NewKeyOption = "",
+) -> None:
+    """Da de alta o de baja un dispositivo para los avisos."""
+    with quiet():
+        secret = keys(key, new_key)
+        try:
+            updated = subscriptions.apply(publish.read(state, secret), code, secret)
+        except subscriptions.CodeError as error:
+            raise fail(str(error)) from None
+        publish.publish(updated, state, secret)
+        typer.echo("dispositivo actualizado")
+
+
+@app.command()
+def notify(
+    key: KeyOption,
+    state: Annotated[Path, typer.Option(help="Estado cifrado")] = STATE_FILE,
+    data: Annotated[Path, typer.Option(help="Caché de velas")] = CACHE,
+    signals: Annotated[Path, typer.Option(help="Registro público de señales")] = LAB / "signals.json",
+    fetch: Annotated[bool, typer.Option(help="Precios del momento desde Yahoo")] = False,
+    include_v1: Annotated[bool, typer.Option(help="Avisar también a los móviles dados de alta en la v1")] = False,
+    new_key: NewKeyOption = "",
+) -> None:
+    """Envía los avisos pendientes (máximo 3 por pasada). Necesita VAPID_JWK."""
+    with quiet():
+        raw = os.environ.get("VAPID_JWK")
+        if not raw:
+            typer.echo("avisos sin configurar (falta VAPID_JWK): no se envía nada")
+            return
+        secret = keys(key, new_key)
+        current = publish.read(state, secret)
+        now = datetime.now(UTC)
+        with httpx.Client(timeout=30) as client:
+            online = client if fetch else None
+            held = collect.holdings(current, data, collect.notes(ROOT / "ai"), client=online)
+            names = {r.id: r.name for r in schema.load_all(STRATEGIES)}
+            items = messages.build(
+                held, now=now, braked=bool((current.portfolio or {}).get("braked")),
+                signals=collect.new_signals(signals, None, names),
+            )
+            updated, outcome = deliver.deliver(
+                current, items, json.loads(raw), client=client, include_v1=include_v1, now=now)
+        publish.publish(updated, state, secret)
+        if not outcome.devices:
+            typer.echo("no hay dispositivos dados de alta")
+        else:
+            typer.echo("avisos enviados" if outcome.delivered else "sin avisos nuevos")
+        if outcome.failed:
+            typer.echo("algún envío ha fallado; se reintentará")

@@ -23,6 +23,7 @@ TODAY = date(2026, 12, 25)
 STAMP = "2026-12-25T06:00:00+00:00"
 DEMO_KEY = "DEMO-CLAVE-1234"  # solo protege datos inventados (pruebas automáticas)
 STRATEGY = "donchian_20"
+DEMO_PUSH_KEY = "BGsX0fLhLEJH-Lzm5WOkQPJ3A32BLeszoPShOUXYmMKWT-NC4v4af5uO5-tKfA-eFivOM1drMV7Oy7ZAaDe_UfU"
 SPECS: tuple[tuple[str, Kind, str, float, float, int], ...] = (
     # símbolo, tipo, divisa, deriva diaria, volatilidad, semilla
     ("ACME", "equity", "USD", 0.0016, 0.015, 3), ("GLOBEX", "equity", "USD", 0.0012, 0.018, 11),
@@ -83,6 +84,8 @@ def _state(book: signals_log.Book) -> dict[str, Any]:
         ]}},
         "crypto": {"configured": True, "at": STAMP, "assets": [{"asset": "KOINA", "qty": 1.2, "avgEur": 110.0}]},
         "watch": [{"symbol": "HOOLI"}],
+        # clave pública de ejemplo (un punto válido de la curva); no hay privada en ninguna parte
+        "push": {"key": DEMO_PUSH_KEY, "subs": []},
     }
 
 

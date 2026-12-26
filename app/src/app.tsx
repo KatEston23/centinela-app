@@ -5,6 +5,7 @@ import { Market } from "./screens/Market";
 import { Wallet } from "./screens/Wallet";
 import { LabScreen } from "./screens/Lab";
 import { Following } from "./screens/Following";
+import { encrypt, type Envelope } from "./lib/crypto";
 import { isStale, NO_DECISIONS, type Decisions } from "./lib/logic";
 import { loadDecisions, loadDocuments, saveDecisions, type Documents, type Mode } from "./lib/store";
 import { day, moment } from "./lib/format";
@@ -19,6 +20,8 @@ export interface Context {
   decide: (next: Decisions) => void;
   reload: () => void;
   param: string | null;
+  /** Cifra con la clave de la sesión (la clave no sale de la app). */
+  seal: (value: unknown) => Promise<Envelope>;
 }
 
 const TABS: { id: string; label: string; icon: IconName }[] = [
@@ -85,6 +88,7 @@ export function App() {
     state: session.state,
     decisions,
     param,
+    seal: (value) => encrypt(value, session.key),
     reload: () => setAttempt((n) => n + 1),
     decide: (next) => {
       setDecisions(next);

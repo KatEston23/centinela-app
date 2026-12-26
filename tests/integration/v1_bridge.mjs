@@ -15,6 +15,13 @@ if (op === "parse") {
   const { encrypt, decrypt } = await import("../../engine/state.mjs");
   try { out({ ok: op === "encrypt" ? encrypt(input) : decrypt(input) }); }
   catch (e) { out({ error: String(e.message) }); }
+} else if (op === "appencrypt") {
+  // El cifrado de la app v2 (TypeScript), tal cual
+  const { encrypt } = await import("../../app/src/lib/crypto.ts");
+  out(await encrypt(input, process.env.PWA_KEY));
+} else if (op === "vapidpublic") {
+  const { vapidPublic } = await import("../../engine/webpush.mjs");
+  out(vapidPublic(input));
 } else if (op === "costbasis") {
   const { costBasis } = await import("../../engine/revx.mjs");
   out(await costBasis(input.asset, input.txs));

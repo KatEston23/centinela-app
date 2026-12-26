@@ -4,7 +4,7 @@
 
 ## Qué incluye
 - Paquete `centinela/` (datos, laboratorio F0-F7, riesgo, escáner, seguimiento, cartera, estado cifrado).
-- App en `app/` con modo demostración.
+- App en `app/` con modo demostración y avisos al móvil (sin activar).
 - Plantillas y manual del cambio a producción en `docs-v2/fase9/`.
 
 ## Qué pasa al fusionarlo

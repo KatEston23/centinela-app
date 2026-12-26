@@ -5,28 +5,42 @@ Cada paso es tuyo o necesita tu sí.
 
 ## Antes de decidir: lo que la v2 todavía no hace
 
-Si se retira la v1 hoy, se pierde esto:
-
 | Función de la v1 | En la v2 |
 |---|---|
-| Avisos al móvil (Web Push) y resumen matinal | No |
+| Avisos al móvil | **Sí** (ver abajo) |
+| Resumen matinal | Sí, más corto: variación de tu cartera y de cada valor |
+| Señales de euforia y pánico (`engine/quant.mjs`) | No (avisa de movimientos fuertes, sin la estadística) |
 | Vigilar o quitar valores desde el móvil | No |
-| Señales de euforia y pánico (`engine/quant.mjs`) | No |
+| Aviso de nuevas salidas a bolsa | No |
 | Alto riesgo y grandes subidas del día | No |
-| Titulares cada hora y métricas de valoración | No (solo el resumen de la rutina de noticias) |
+| Titulares cada hora («Última hora») y métricas de valoración | No (solo la rutina de noticias) |
 | Excel diario en Drive | No |
 | Disponibilidad de cada valor en Revolut | No |
-| Actualización cada hora | Cada 2 horas |
 
 Además, las decisiones que tomes en la app (aprobar, enlazar compras, revisar) se quedan en el dispositivo.
 
-**Recomendación:** hacer el ensayo y la semana en paralelo, pero **no retirar la v1** hasta que la v2 tenga al
-menos los avisos al móvil.
+Antes de retirar la v1, repasa la tabla: lo marcado con «No» se pierde.
+
+## Avisos al móvil
+
+Se envían como mucho 3 por pasada, sin importes, cifrados de extremo a extremo:
+caída o subida de un 5 % o más en algo que tienes, stop tocado, cruce de la media de 200, noticias que
+sugieren vender o reducir, freno de la cartera, señales nuevas en seguimiento y resumen matinal (07-11 h de Dublín).
+
+- **Los móviles que ya reciben avisos de la v1** los seguirán recibiendo al sustituirla, sin hacer nada: la v2
+  usa la misma dirección y la misma clave (`VAPID_JWK`). Esto está razonado y probado en local, **no en un móvil real**.
+- **Móviles nuevos** (o para probar durante el paralelo): en la app, Hoy → «Avisos en el móvil» → activar, copiar
+  el código y pegarlo en Actions → «v2 alta de avisos» (copiar antes `v2-alta-avisos.yml` a `.github/workflows/`).
+- En iPhone, la app tiene que estar en la pantalla de inicio.
+- Durante el paralelo un móvil dado de alta en la v2 recibirá los avisos de las dos versiones. Al pasar a
+  producción esa alta de `/v2/` caduca sola.
+- La primera alta solo se puede hacer cuando el paralelo ya se haya ejecutado una vez.
 
 ## Paso 0 · Preparativos
 1. Revisar y aceptar el PR (texto propuesto en `PR.md`). Al fusionarlo no se ejecuta nada nuevo.
 2. Los secretos que hacen falta ya existen para la v1: `PWA_KEY` (y `PWA_KEY_NEW` si cambias de clave),
-   `REVX_API_KEY`, `REVX_PRIVATE_KEY`, `DRIVE_BRIDGE_URL`, `DRIVE_BRIDGE_KEY`. El ensayo y el paralelo solo usan los dos primeros.
+   `VAPID_JWK`, `REVX_API_KEY`, `REVX_PRIVATE_KEY`, `DRIVE_BRIDGE_URL`, `DRIVE_BRIDGE_KEY`. El ensayo usa solo la
+   clave; el paralelo, además `VAPID_JWK`.
 3. Comprobar que la clave es larga: el estado cifrado es público y se puede atacar sin límite de intentos.
 
 ## Paso 1 · Ensayo de migración (no escribe nada)

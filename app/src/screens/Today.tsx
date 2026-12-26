@@ -1,4 +1,5 @@
 import type { Context } from "../app";
+import { PushCard } from "../components/PushCard";
 import { Card, Empty, Loaded, Pill } from "../components/ui";
 import { day } from "../lib/format";
 import { pendingDecisions, type Pending } from "../lib/logic";
@@ -47,7 +48,7 @@ function Decision({ item, context }: { item: Pending; context: Context }) {
 }
 
 export function Today(context: Context) {
-  const { docs, state, decisions, reload } = context;
+  const { docs, state, decisions, reload, mode, seal } = context;
   const tracking = docs.tracking.status === "ok" ? docs.tracking.data : null;
   const pending = pendingDecisions(tracking, state?.portfolio, decisions);
   const portfolio = state?.portfolio;
@@ -107,6 +108,7 @@ export function Today(context: Context) {
           );
         }}
       </Loaded>
+      {mode === "private" && state && <PushCard state={state} seal={seal} />}
     </>
   );
 }

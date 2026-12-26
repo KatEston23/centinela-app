@@ -20,6 +20,7 @@ class Link:
     entry_price: float
     pct: float | None  # None mientras siga abierta
     r: float | None
+    stop: float | None = None  # solo mientras la posición siga abierta
 
 
 @dataclass(frozen=True)
@@ -99,4 +100,5 @@ def _result(signal: Signal, buys: Sequence[LedgerRow], sells: Sequence[LedgerRow
         pct = proceeds / (qty * price) - 1
         risk = (signal.entry - signal.stop) / signal.entry
         r_multiple = pct / risk if risk > 0 else None
-    return Link(signal.id, signal.symbol, first[:10], price, pct, r_multiple)
+    stop = (signal.current_stop or signal.stop) if pct is None and signal.status == "open" else None
+    return Link(signal.id, signal.symbol, first[:10], price, pct, r_multiple, stop)

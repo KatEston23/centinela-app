@@ -4,7 +4,7 @@ name: v2 producción
 
 on:
   schedule:
-    - cron: "43 0-23/2 * * *"
+    - cron: "43 * * * *" # cada hora, como la v1: los avisos miran el precio del momento
   push:
     branches: [main]
     paths: ["ai/notes.json"]
@@ -67,7 +67,9 @@ jobs:
           if [ -f build/prev/signals.json ]; then cp build/prev/signals.json lab/signals.json; fi
           cp build/prev/data.enc.json build/state.enc.json
 
-      - name: Drive, Revolut X, mercado y cartera
+      - name: Drive, Revolut X, mercado, cartera y avisos
+        env:
+          VAPID: ${{ secrets.VAPID_JWK }}
         run: |
           uv run --no-dev centinela drive --state build/state.enc.json || echo "Drive: se conserva lo último"
           if [ -n "$REVX" ]; then uv run --no-dev centinela portfolio --revx --fetch --state build/state.enc.json; fi
@@ -75,6 +77,8 @@ jobs:
           uv run --no-dev centinela track
           uv run --no-dev centinela build-state --fetch --input build/state.enc.json --output build/new/data.enc.json
           cp lab/signals.json build/new/signals.json
+          VAPID_JWK="$VAPID" uv run --no-dev centinela notify --fetch --include-v1 --state build/new/data.enc.json \
+            --signals build/new/signals.json || echo "avisos: se reintentará"
           uv run --no-dev centinela deploy save --branch v2-estado --from build/new --read-as build/prev
 
       - name: App

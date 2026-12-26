@@ -116,3 +116,4 @@ th:first-child { text-align: left; }
   .list.cards { margin-bottom: 0.75rem; }
 }
 .spaced { margin-top: 0.75rem; }
+textarea { width: 100%; min-width: 0; margin-top: 0.25rem; padding: 0.5rem; border-radius: 10px; border: 1px solid var(--muted); background: var(--bg); color: var(--text); font: 0.75rem/1.4 ui-monospace, monospace; word-break: break-all; }

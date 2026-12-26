@@ -14,6 +14,33 @@ self.addEventListener("activate", (event) => {
   );
 });
 
+// Avisos: el motor los envía cifrados (Web Push); sirve el mismo formato que usaba la v1
+self.addEventListener("push", (event) => {
+  let message = {};
+  try {
+    message = event.data ? event.data.json() : {};
+  } catch {
+    message = { body: event.data.text() };
+  }
+  event.waitUntil(self.registration.showNotification(message.title || "Centinela", {
+    body: message.body || "", icon: "icons/icon-192.png", badge: "icons/icon-192.png",
+    tag: message.tag || "centinela", renotify: true, data: { url: message.url || "./" },
+  }));
+});
+
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  const scope = self.registration.scope;
+  let url = new URL(event.notification.data?.url || "./", scope).href;
+  if (!url.startsWith(scope)) url = scope; // nunca se abre otra web
+  event.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((windows) => {
+    const open = windows.find((w) => w.url.startsWith(scope));
+    if (!open) return self.clients.openWindow(url);
+    open.navigate(url).catch(() => {});
+    return open.focus();
+  }));
+});
+
 self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
   if (event.request.method !== "GET" || url.origin !== self.location.origin) return;
