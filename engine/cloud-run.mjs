@@ -38,12 +38,12 @@ const TAG_ICON = { chart_with_downwards_trend: "📉", chart_with_upwards_trend:
 if (process.env.REVX_ENABLED !== "0") {
   s.crypto = await syncRevx(s.crypto, now);
   const C = s.crypto;
-  if (C.stale) log.push(`Revolut X no respondió (${C.failures} seguidas); uso el saldo de ${C.at}: ${C.lastError}`);
+  if (C.stale) log.push(`Revolut X no respondió (${C.failures} seguidas); uso el saldo de ${C.at}`);
   else if (C.configured) {
-    log.push(`Revolut X: ${C.assets.map((x) => `${x.asset} ${x.qty}${x.staked ? ` (staking ${x.staked})` : ""}${x.qtyGap ? ` ⚠ historial no cuadra ${(x.qtyGap * 100).toFixed(1)} %` : ""}`).join(", ") || "sin saldo"}` +
-      ` · precio en vivo ${C.diag?.live || 0} pares${C.diag?.liveError ? " (error: " + C.diag.liveError + ")" : ""}` +
-      ` · movimientos ${JSON.stringify(C.diag?.tx || {})}${C.diag?.errors?.length ? " · errores: " + C.diag.errors.join("; ") : ""}`);
-  } else log.push("Revolut X sin configurar: " + (C.error || ""));
+    const gaps = C.assets.filter((x) => x.qtyGap).length, errs = C.diag?.errors?.length || 0;
+    log.push(`Revolut X: ${C.assets.length} activos leídos · precio en vivo ${C.diag?.live || 0} pares${C.diag?.liveError ? " (con error)" : ""}` +
+      `${gaps ? ` · ⚠ historial no cuadra en ${gaps}` : ""}${errs ? ` · ${errs} error(es)` : ""}`);
+  } else log.push("Revolut X sin configurar");
 }
 
 // ---------- 1b. Órdenes del móvil (vigilar / quitar), cifradas, por el canal ntfy «<topic>-cmd» ----------
@@ -94,12 +94,12 @@ for (const sub of [...(s.push?.subs || [])].filter((x) => x.welcome)) {
 // Extractos nuevos subidos a Google Drive (Invest o Robo-Advisor), sin pasar por el PC
 try {
   const d = await syncDrive(s, now);
-  if (!d.off && (d.invest || d.robot)) log.push(`Drive: ${d.invest ? "Invest " + d.invest : ""}${d.invest && d.robot ? " · " : ""}${d.robot ? "Robo-Advisor " + d.robot : ""}`);
-} catch (e) { log.push("Drive: " + e.message); }
+  if (!d.off && (d.invest || d.robot)) log.push(`Drive: extracto nuevo de ${[d.invest && "Invest", d.robot && "Robo-Advisor"].filter(Boolean).join(" y ")}`);
+} catch (e) { log.push(`Drive: error (${e.name})`); }
 // Tickers europeos de Revolut (p. ej. TPG0) → símbolo de Yahoo
 Object.assign(tickerMap, s.settings?.map || {});
 {
-  const f = await resolveTickers(s, s.ledger?.rows); if (f.length) log.push("Tickers resueltos: " + f.join(", "));
+  const f = await resolveTickers(s, s.ledger?.rows); if (f.length) log.push(`Tickers resueltos: ${f.length}`);
   // Cotizaciones y señales de una empresa equivocada (p. ej. SND = Smart Sand en vez de Schneider): fuera
   for (const old of s._staleQuotes || []) {
     delete s.quotes[docId(old)];
@@ -143,9 +143,9 @@ for (let i = 0; i < fresh.length; i++) {
   const day = Math.floor(now.getTime() / 864e5), h = fresh[i].history.filter((x) => x[0] !== day);
   fresh[i].history = [...h, [day, p]].slice(-400);
 }
-let ok = 0;
+let ok = 0, sinPrecio = 0;
 for (const q of fresh) {
-  if (q.error || q.price == null) { log.push(`${q.symbol}: sin precio (${q.error || "vacío"})`); continue; }
+  if (q.error || q.price == null) { sinPrecio++; continue; }
   const prev = s.quotes[docId(q.symbol)];
   q.prevSma200Side = prev && prev.sma200 ? Math.sign(prev.price - prev.sma200) : null;
   s.quotes[docId(q.symbol)] = { ...q, eurPer: fx[q.currency] ?? null, priceEur: fx[q.currency] ? roundPx(q.price * fx[q.currency]) : null, updatedAt: at };
@@ -168,7 +168,8 @@ await mapLimit(symbols, 3, async (sym) => {
 });
 {
   const hot = symbols.map((x) => [x, s.quotes[docId(x)]?.quant]).filter(([, Q]) => Q?.state && Q.state !== "normal");
-  if (hot.length) log.push("Cuantitativo: " + hot.map(([x, Q]) => `${x} ${Q.state} ${(Q.event.move * 100).toFixed(1)} % (devuelto ${Math.round(Q.event.givenBack * 100)} %, n=${Q.stats.n})`).join("; "));
+  if (hot.length) log.push(`Cuantitativo: ${hot.length} valor(es) en euforia o pánico`);
+  if (sinPrecio) log.push(`Sin precio: ${sinPrecio} valor(es)`);
 }
 
 // Salidas a bolsa en vigilancia: el primer precio que llega significa que ya cotiza
@@ -235,7 +236,7 @@ async function pushTo(sub, title, message, priority, tags) {
     if (r.ok) { sub.lastOk = at; delete sub.fails; delete sub.lastErr; return true; }
     if (r.gone) { s.push.subs = s.push.subs.filter((x) => x !== sub); log.push(`Avisos: un dispositivo ya no admite avisos (${r.status}); se olvida`); return false; }
     sub.fails = (sub.fails || 0) + 1; sub.lastErr = `${r.status} ${r.text}`.slice(0, 160);
-    log.push(`Avisos: error ${r.status} ${r.text}`.slice(0, 200));
+    log.push(`Avisos: error ${r.status}`);
   } catch (e) { sub.fails = (sub.fails || 0) + 1; sub.lastErr = String(e.message || e).slice(0, 160); }
   return false;
 }
@@ -257,7 +258,7 @@ for (const { w, q } of listed) {
   const sg = { code: "empieza_cotizar", action: "vigilar", confidence: 50, title, reason, risk: "Sin historial todavía: los indicadores técnicos tardarán semanas en ser fiables.", at, symbol: w.symbol, tier: 2, sources: [], price: q.price, currency: q.currency, by: "motor" };
   sg.notified = await notify(title, reason, 4, "bell");
   newSignals.push(sg);
-  log.push(`${w.symbol}: empieza a cotizar (${q.price})`);
+  log.push("Un valor vigilado empieza a cotizar");
 }
 let sent = 0;
 for (const sg of newSignals) {
@@ -382,14 +383,14 @@ try {
 if (s.robot?.ledger?.rows?.length) {
   try {
     const R = await updateRobot(s, holdingsFromLedger, now);
-    log.push(`Robo-Advisor: ${R.positions.length} fondos, ${R.priced} con precio, hoy ${R.todayPct != null ? (R.todayPct * 100).toFixed(2) + " %" : "—"}`);
+    log.push(`Robo-Advisor: ${R.positions.length} fondos, ${R.priced} con precio`);
     // Aviso solo si cae con fuerza en el día (una vez por día; solo porcentajes)
     const dkey = at.slice(0, 10);
     if (R.todayPct != null && R.todayPct <= -0.03 && s.status.robotAlertDate !== dkey) {
       const sent = await notify(`Robo-Advisor cae ${pct(R.todayPct)} hoy`, `Sus fondos del robot bajan en conjunto. Resultado desde que empezó: ${pct(R.pnlPct ?? 0)}.`, 3, "chart_with_downwards_trend");
       if (sent) s.status.robotAlertDate = dkey;
     }
-  } catch (e) { log.push("Robo-Advisor: " + e.message); }
+  } catch (e) { log.push(`Robo-Advisor: error (${e.name})`); }
 }
 
 // ---------- 7. Capa 2 (IA): integra ai/notes.json si es más nuevo que lo último integrado ----------
@@ -552,7 +553,7 @@ if (existsSync(notesFile)) {
     const okSent = await notify(`Buenos días · cartera ${pc(tot)}`, body, 3, "sunrise");
     if (okSent) { s.status.summaryDate = today; log.push("Resumen matinal enviado"); }
     else log.push("Resumen matinal: no se pudo enviar");
-    if (process.env.FORCE_SUMMARY === "1") console.log("RESUMEN:\n" + body);
+    if (process.env.FORCE_SUMMARY === "1") console.log("Resumen generado (no se muestra: el registro es público)");
   }
 }
 
@@ -561,7 +562,7 @@ if (driveOn()) {
   const dk = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Dublin", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hour12: false }).formatToParts(now);
   const P = Object.fromEntries(dk.map((x) => [x.type, x.value])); const day = `${P.year}-${P.month}-${P.day}`;
   if ((process.env.FORCE_EXCEL === "1" || Number(P.hour) % 24 >= 7) && s.status.excelDate !== day) {
-    try { const r = await uploadExcel(s, docId); s.status.excelDate = day; log.push("Drive: Excel actualizado"); } catch (e) { log.push("Drive: Excel no subido (" + e.message.slice(0, 120) + ")"); }
+    try { const r = await uploadExcel(s, docId); s.status.excelDate = day; log.push("Drive: Excel actualizado"); } catch (e) { log.push(`Drive: Excel no subido (${e.name})`); }
   }
 }
 
@@ -576,5 +577,10 @@ const aiFresh = s.status.aiAt && now - new Date(s.status.aiAt) < 30 * 3600e3;
 s.status.note = `Revisión automática: ${ok}/${symbols.length} precios, ${newSignals.length} señal(es) nueva(s) por reglas, ${sent} aviso(s).` +
   (aiFresh ? "" : " Análisis de noticias con IA en pausa: las señales son solo estadísticas.");
 writeState(s);
-console.log([`Modo ${mode}`, ...log, s.status.note].join("\n"));
+// El registro de Actions es público: ni cantidades ni nombres de lo que tiene o vigila el usuario
+const hide = [...new Set(symbols.flatMap((x) => [x, x.replace(/(-EUR|\.[A-Z]+)$/, "")]))].filter((x) => x.length > 1).sort((a, b) => b.length - a.length);
+const esc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const hidden = hide.length ? new RegExp(`(?<![A-Za-z0-9])(${hide.map(esc).join("|")})(?![A-Za-z0-9])`, "g") : null;
+const publicLog = [`Modo ${mode}`, ...log, s.status.note].join("\n");
+console.log(hidden ? publicLog.replace(hidden, "[valor]") : publicLog);
 if (!ok) process.exit(3); // ningún precio: algo va mal con Yahoo; no se publica
