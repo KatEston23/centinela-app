@@ -19,7 +19,7 @@ Las cifras que enseñan esos vídeos son de sus autores y no están verificadas.
 - Solo posiciones largas, sin apalancamiento.
 - Datos gratuitos de Yahoo: no oficiales, pueden fallar o cambiar.
 - **Sin dinero ficticio** (decisión del usuario): no hay cuenta simulada. Tamaños, límites y concentración se calculan sobre su **cartera real**, que solo existe cifrada. Las señales se siguen en % y en R (múltiplos del riesgo) y se enlazan con sus operaciones reales.
-- **Plan Revolut Metal.** 10 operaciones de acciones/ETF sin comisión al mes; después, `max(1 €, 0,25 %)` como supuesto prudente (las fuentes no coinciden: por confirmar en la app). Revolut X: 0 % *maker* y 0,09 % *taker*, igual en todos los planes. Cambio de divisa: 0 % en días laborables y 1 % en fin de semana (por confirmar). Siempre se suman horquilla y deslizamiento.
+- **Plan Revolut Metal.** 10 operaciones de acciones/ETF sin comisión al mes; después, `max(1 €, 0,25 %)`: el mínimo de 1 € está confirmado con extractos reales; el 0,25 % en órdenes de más de 400 € sigue por confirmar. Revolut X: 0 % *maker* y 0,09 % *taker*, igual en todos los planes. Cambio de divisa: 0 % en días laborables y 1 % en fin de semana (por confirmar). Siempre se suman horquilla y deslizamiento.
 - Todas las cifras de `config/*.toml` son valores iniciales editables.
 
 ## 3. Arquitectura
@@ -126,6 +126,16 @@ Escáner diario con la tubería, registro idempotente de señales en vivo, enlac
 ### Fase 7 · Cartera, estado y migración
 Portar el lector de extractos de Revolut, Revolut X en lectura, Robo-Advisor y cifrado. Migrador de la v1.
 - [x] Python descifra lo cifrado por `engine/state.mjs` y al revés, con datos **sintéticos** · [x] clave errónea o fichero manipulado → error y no se publica · [x] mismas posiciones que `engine/parser.mjs` con CSV sintéticos (compras, ventas, *split*, dividendos, comisiones) · [x] fallo al leer el estado → no se sobrescribe nunca · [x] la migración conserva el número de movimientos y es repetible · [x] ningún comando de la CLI de Revolut X fuera de una lista de lectura
+
+### Fase 7b · Extractos desde Google Drive
+Revolut no ofrece API de Invest para particulares; la única vía son los CSV. El usuario los deja en Drive (carpetas «Invest (Account statement)» e «Invest (Profit & Loss)») y el puente de la v1 (`engine/drive.mjs`, secretos `DRIVE_BRIDGE_URL` y `DRIVE_BRIDGE_KEY`) los entrega. Se porta a `centinela/portfolio/drive.py`, solo lectura.
+
+- **Extracto de cuenta:** fuente de las posiciones. Es acumulado; los nombres son UUID, así que se clasifica por contenido.
+- **Ganancias y pérdidas:** ya no se rechaza; sirve para **contrastar** y para ISIN, nombre y retención de dividendos. Un CSV con dos tablas: `Income from Sells` (`Date acquired,Date sold,Symbol,Security name,ISIN,Country,Quantity,Cost basis,Gross proceeds,Gross PnL,Currency`) y `Other income & fees` (`Date,Symbol,Security name,ISIN,Country,Gross amount,Withholding tax,Net Amount,Currency`). Los importes de la segunda pueden llevar símbolo (`€0.05`, `$0`) aunque la columna de divisa diga otra cosa.
+- **Comisiones:** el extracto no trae columna; van dentro del total. Compra: `total − cantidad × precio`; venta: al revés. El precio viene redondeado a 2 decimales, así que una diferencia ≤ `cantidad × 0,005` no es comisión.
+- **Resultado realizado:** debe incluir posiciones ya cerradas y distinguir bruto y neto de comisiones.
+
+- [ ] Lee ambos formatos (es/en, con espacios al final y líneas vacías) · [ ] comisión de compra, de venta y falsa comisión por redondeo · [ ] posición cerrada → su resultado no se pierde · [ ] resultado bruto = P&L, ± 0,02 por línea; si no cuadra, aviso visible · [ ] varios lotes vendidos a la vez · [ ] extracto con menos movimientos o más antiguo → no sustituye al actual · [ ] dos ejecuciones no duplican · [ ] puente caído o respuesta inválida → se conserva lo último y se marca la fecha · [ ] la URL y la clave no aparecen en errores ni logs · [ ] la app muestra la fecha del último extracto y avisa si tiene más de 14 días
 
 ### Fase 8 · App
 PWA estática, estado descifrado en el dispositivo y modo demostración con datos sintéticos.
