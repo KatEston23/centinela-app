@@ -43,6 +43,11 @@ def position_notional(
     return Size(max(0.0, candidates[binding]), binding)
 
 
+def size_fraction(*, entry: float, stop: float, kind: Kind, limits: Limits) -> Size:
+    """Sin cartera cargada no se inventa un capital: el tamaño es una fracción del patrimonio."""
+    return position_notional(equity=1.0, cash=1.0, entry=entry, stop=stop, kind=kind, limits=limits)
+
+
 @dataclass(frozen=True)
 class RiskAllocator:
     """El mismo tamaño que se recomienda en vivo, aplicado a la cartera del laboratorio."""

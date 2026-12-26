@@ -113,11 +113,11 @@ Motor A y motor B escritos por separado: B no importa nada de A.
 ### Fase 4 · Laboratorio
 Filtros F0-F7, *walk-forward*, azar, *Deflated Sharpe* y registro JSONL con huella de receta, datos, configuración y commit. `v2-lab.yml` descarga datos en Actions y guarda los resultados en la rama de trabajo.
 Seis recetas iniciales: cruce de tendencia, ruptura Donchian de 20 días, retroceso en tendencia, RSI(2) en tendencia, momento de 12-1 meses y compresión de volatilidad.
-- [ ] **Control negativo:** 200 estrategias sobre paseos aleatorios → ≤ 2 llegan a F6 · [ ] **control positivo:** serie con ventaja sembrada → pasa F1-F5 · [ ] estrategia sobreajustada a propósito → muere en F2 o F4 · [ ] segundo uso de la reserva → error · [ ] las particiones no se solapan · [ ] el registro no permite borrar ni reescribir · [ ] las seis recetas ejecutadas con datos reales, con su resultado sea el que sea
+- [x] **Control negativo:** 200 estrategias sobre paseos aleatorios → ≤ 2 llegan a F6 · [x] **control positivo:** serie con ventaja sembrada → pasa F1-F5 · [x] estrategia sobreajustada a propósito → muere en F2 o F4 · [x] segundo uso de la reserva → error · [x] las particiones no se solapan · [x] el registro no permite borrar ni reescribir · [x] las seis recetas ejecutadas con datos reales, con su resultado sea el que sea
 
 ### Fase 5 · Riesgo y simulación
 Tamaño por riesgo, límites, freno y simulación por bloques (10.000 caminos) con probabilidad de objetivo, stop o ninguno.
-- [ ] El tamaño nunca supera ningún límite (hypothesis) · [ ] stop ≥ entrada → rechazo · [ ] el freno bloquea entradas y permite salidas · [ ] cambio EUR/USD · [ ] simulación reproducible, probabilidades que suman 1 y coincidencia con un caso de solución conocida · [ ] la skill `trader-timemachine` instalada sigue dando 29,4 / 25,5 / 45,1 % con el fixture de TSLA y semilla 19
+- [x] El tamaño nunca supera ningún límite (hypothesis) · [x] stop ≥ entrada → rechazo · [x] el freno bloquea entradas y permite salidas · [x] cambio EUR/USD · [x] simulación reproducible, probabilidades que suman 1 y coincidencia con un caso de solución conocida · [x] la skill `trader-timemachine` instalada sigue dando 29,4 / 25,5 / 45,1 % con el fixture de TSLA y semilla 19
 
 ### Fase 6 · Escáner y seguimiento
 Escáner diario con la tubería, registro idempotente de señales en vivo, enlace con operaciones reales importadas y revisión.
