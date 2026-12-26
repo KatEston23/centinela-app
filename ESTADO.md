@@ -1,6 +1,7 @@
 # Estado de Centinela v2
 
 **Fases 0 a 8 (incluida la 7b) terminadas. La 9 está preparada, sin activar: ver `docs-v2/fase9/`.**
+El PR hacia `main` incluye solo el ensayo de migración (manual, no escribe nada).
 La v1 sigue como estaba; no hay PR, ni despliegue, ni avisos.
 
 ## Qué funciona

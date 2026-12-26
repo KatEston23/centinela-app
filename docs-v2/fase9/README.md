@@ -1,6 +1,7 @@
 # Fase 9 · Cambio a producción
 
 **Nada de esto está activado.** Las plantillas de `workflows/` no se ejecutan mientras estén en `docs-v2/`.
+La única excepción es el ensayo: ya va en `.github/workflows/`, solo se lanza a mano y no escribe nada.
 Cada paso es tuyo o necesita tu sí.
 
 ## Antes de decidir: lo que la v2 todavía no hace
@@ -37,7 +38,7 @@ sugieren vender o reducir, freno de la cartera, señales nuevas en seguimiento y
 - La primera alta solo se puede hacer cuando el paralelo ya se haya ejecutado una vez.
 
 ## Paso 0 · Preparativos
-1. Revisar y aceptar el PR (texto propuesto en `PR.md`). Al fusionarlo no se ejecuta nada nuevo.
+1. Revisar y fusionar el PR. Al fusionarlo no se ejecuta nada por sí solo.
 2. Los secretos que hacen falta ya existen para la v1: `PWA_KEY` (y `PWA_KEY_NEW` si cambias de clave),
    `VAPID_JWK`, `REVX_API_KEY`, `REVX_PRIVATE_KEY`, `DRIVE_BRIDGE_URL`, `DRIVE_BRIDGE_KEY`. El ensayo usa solo la
    clave; el paralelo, además `VAPID_JWK`.
@@ -46,9 +47,8 @@ sugieren vender o reducir, freno de la cartera, señales nuevas en seguimiento y
 ## Paso 1 · Ensayo de migración (no escribe nada)
 Necesita el paso 0 hecho: el código de la v2 tiene que estar en `main`.
 
-1. Copiar `docs-v2/fase9/workflows/v2-ensayo.yml` a `.github/workflows/` en `main`.
-2. Actions → «v2 ensayo de migración» → *Run workflow*.
-3. Debe terminar con «ensayo correcto». Si falla, parar aquí.
+1. Actions → «v2 ensayo de migración» → *Run workflow*, con la rama `main`.
+2. Debe terminar con «ensayo correcto». Si falla, parar aquí.
 
 Comprueba que tu clave descifra el estado real, que encaja en el formato nuevo y que no se pierden movimientos,
 activos de Revolut X, vigilancia, posiciones manuales, tickers ni dispositivos con avisos. **No** comprueba que

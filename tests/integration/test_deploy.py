@@ -214,10 +214,22 @@ def load(name: str) -> dict[Any, Any]:
     return dict(yaml.safe_load((TEMPLATES / name).read_text()))
 
 
-def test_templates_are_inert_where_they_are() -> None:
+ACTIVE = ROOT / ".github" / "workflows"
+
+
+def test_only_the_read_only_rehearsal_is_installed() -> None:
     names = {p.name for p in TEMPLATES.glob("*.yml")}
     assert names == {"v2-alta-avisos.yml", "v2-ensayo.yml", "v2-paralelo.yml", "v2-produccion.yml"}
-    assert not names & {p.name for p in (ROOT / ".github" / "workflows").glob("*.yml")}
+    # Lo demás sigue como plantilla: nada que escriba, publique o avise se puede ejecutar
+    assert names & {p.name for p in ACTIVE.glob("*.yml")} == {"v2-ensayo.yml"}
+    assert yaml.safe_load((ACTIVE / "v2-ensayo.yml").read_text()) == load("v2-ensayo.yml")
+
+
+def test_rehearsal_key_is_only_visible_to_the_step_that_needs_it() -> None:
+    job = load("v2-ensayo.yml")["jobs"]["ensayo"]
+    assert "env" not in job
+    with_key = [s for s in job["steps"] if "secrets." in str(s)]
+    assert len(with_key) == 1 and "rehearse" in with_key[0]["run"]
 
 
 def test_rehearsal_is_manual_and_read_only() -> None:
