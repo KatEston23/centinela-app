@@ -7,6 +7,7 @@ from typing import Any
 
 import pytest
 import yaml
+from typer.main import get_command
 from typer.testing import CliRunner
 
 from centinela.cli import app
@@ -297,14 +298,26 @@ def test_v1_phones_are_only_notified_after_the_explicit_switch() -> None:
     assert step["run"].count("--include-v1") == 1 and '= "true" ]; then extra="--include-v1"' in step["run"]
 
 
+def declared_options(path: list[str]) -> set[str] | None:
+    """Opciones que admite una orden; None si no existe. Sobre su definición, no sobre el texto de ayuda."""
+    command: Any = get_command(app)
+    for name in path:
+        command = getattr(command, "commands", {}).get(name)
+        if command is None:
+            return None
+    return {option for parameter in command.params for option in (*parameter.opts, *parameter.secondary_opts)}
+
+
 def test_template_commands_exist_in_the_cli() -> None:
     import re
 
-    runner = CliRunner()
+    seen = 0
+    pattern = r"centinela ((?:deploy )?[a-z][a-z-]*)((?: --[a-z0-9-]+(?: [^\s|\\-][^\s|]*)?)*)"
     for path in [PRIVATE, *TEMPLATES.glob("*.yml")]:
-        for command in re.findall(r"centinela ((?:deploy )?[a-z][a-z-]*)((?: --[a-z0-9-]+(?: [^\s|\\-][^\s|]*)?)*)", path.read_text()):
-            name, options = command
-            result = runner.invoke(app, [*name.split(), "--help"], env={"COLUMNS": "200"})
-            assert result.exit_code == 0, f"{path.name}: {name}"
-            for option in re.findall(r"--[a-z0-9-]+", options):
-                assert option in result.output, f"{path.name}: {name} no admite {option}"
+        for name, options in re.findall(pattern, path.read_text().replace(" $extra", "")):
+            known = declared_options(name.split())
+            assert known is not None, f"{path.name}: {name}"
+            used = set(re.findall(r"--[a-z0-9-]+", options))
+            assert used <= known, f"{path.name}: {name} no admite {used - known}"
+            seen += len(used)
+    assert seen > 20
