@@ -16,9 +16,13 @@ from centinela.data import cache, download, universe
 from centinela.data.bars import Bars, DataError
 from centinela.lab import gates, report, run
 from centinela.lab.registry import Registry
-from centinela.paths import CACHE, LAB, ROOT, STRATEGIES
+from centinela.paths import CACHE, LAB, OUT, ROOT, STRATEGIES
+from centinela.portfolio import revolut_csv
 from centinela.risk import limits as risk_limits
 from centinela.signals import market
+from centinela.state import build as state_build
+from centinela.state import publish, quotes
+from centinela.state import schema as state_schema
 from centinela.strategy import schema
 from centinela.tracking import publish as tracking_publish
 from centinela.tracking import signals_log
@@ -131,3 +135,74 @@ def track(
     write_json(results / "tracking.json", tracking_publish.document(
         book, recipes, bars, gates.load(), lab_report, today=datetime.now(UTC).date()))
     typer.echo(f"{len(followed)} estrategias en seguimiento; {len(events)} novedades")
+
+
+KeyOption = Annotated[str, typer.Option(envvar="CENTINELA_KEY", help="Clave del estado (mejor por variable de entorno)",
+                                        show_default=False)]
+STATE_FILE = OUT / "state.enc.json"
+
+
+def fail(message: str) -> typer.Exit:
+    typer.echo(message, err=True)
+    return typer.Exit(2)
+
+
+@app.command()
+def portfolio(
+    key: KeyOption,
+    statement: Annotated[Path | None, typer.Option(help="Extracto de cuenta de Invest (CSV)")] = None,
+    robot: Annotated[Path | None, typer.Option(help="Extracto del Robo-Advisor (CSV)")] = None,
+    state: Annotated[Path, typer.Option(help="Estado cifrado local")] = STATE_FILE,
+) -> None:
+    """Importa extractos al estado cifrado. Por pantalla solo salen recuentos, nunca importes."""
+    try:
+        current = publish.read(state, key) if state.exists() else state_schema.State()
+        update: dict[str, Any] = {"at": datetime.now(UTC).isoformat(timespec="seconds")}
+        for path, field in ((statement, "ledger"), (robot, "robot_ledger")):
+            if path is None:
+                continue
+            rows = revolut_csv.import_statement(path.read_text(encoding="utf-8-sig"))
+            update[field] = state_schema.Ledger(
+                rows=[state_schema.Row(**r.to_dict()) for r in rows], file_name=path.name,
+                imported_at=update["at"],
+            )
+        new = current.model_copy(update=update)
+        publish.publish(new, state, key, allow_empty=True)
+    except (publish.PublishError, revolut_csv.StatementError, OSError) as error:
+        raise fail(str(error)) from error
+    typer.echo(f"estado guardado: {new.movement_count()} movimientos")
+
+
+@app.command(name="build-state")
+def build_state(
+    key: KeyOption,
+    source: Annotated[Path, typer.Option("--input", help="Estado cifrado de partida (v1 o v2)")] = STATE_FILE,
+    output: Annotated[Path, typer.Option(help="Destino cifrado")] = OUT / "publish" / "data.enc.json",
+    fetch: Annotated[bool, typer.Option(help="Descargar precios y cambios de Yahoo")] = False,
+    data: Annotated[Path, typer.Option(help="Caché de velas")] = CACHE,
+    signals: Annotated[Path, typer.Option(help="Registro público de señales")] = LAB / "signals.json",
+    allow_empty: Annotated[bool, typer.Option(help="Permitir crear el primer estado")] = False,
+) -> None:
+    """Valora la cartera y escribe el estado cifrado que lee la app. No publica en ningún sitio."""
+    try:
+        if source.exists():
+            state = publish.read(source, key)
+        elif allow_empty:
+            state = state_schema.State()
+        else:
+            raise publish.PublishError("no hay estado de partida")
+        prices, per_eur = quotes.collect(state, data, fetch=fetch)
+        book = signals_log.load(signals) if signals.exists() else None
+        today = datetime.now(UTC).date().isoformat()
+        valued = state_build.value(
+            state, prices, per_eur, limits=risk_limits.load(), today=today,
+            signals=[*book.open, *book.closed] if book else None,
+        )
+        new = state.model_copy(update={
+            "at": datetime.now(UTC).isoformat(timespec="seconds"), "portfolio": valued,
+            "equity_history": valued["equity_history"],
+        })
+        publish.publish(new, output, key, allow_empty=True, previous=source if source.exists() else None)
+    except publish.PublishError as error:
+        raise fail(str(error)) from error
+    typer.echo(f"{output}: {new.movement_count()} movimientos, {len(valued['unpriced'])} valores sin precio")

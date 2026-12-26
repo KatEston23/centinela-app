@@ -125,7 +125,7 @@ Escáner diario con la tubería, registro idempotente de señales en vivo, enlac
 
 ### Fase 7 · Cartera, estado y migración
 Portar el lector de extractos de Revolut, Revolut X en lectura, Robo-Advisor y cifrado. Migrador de la v1.
-- [ ] Python descifra lo cifrado por `engine/state.mjs` y al revés, con datos **sintéticos** · [ ] clave errónea o fichero manipulado → error y no se publica · [ ] mismas posiciones que `engine/parser.mjs` con CSV sintéticos (compras, ventas, *split*, dividendos, comisiones) · [ ] fallo al leer el estado → no se sobrescribe nunca · [ ] la migración conserva el número de movimientos y es repetible · [ ] ningún comando de la CLI de Revolut X fuera de una lista de lectura
+- [x] Python descifra lo cifrado por `engine/state.mjs` y al revés, con datos **sintéticos** · [x] clave errónea o fichero manipulado → error y no se publica · [x] mismas posiciones que `engine/parser.mjs` con CSV sintéticos (compras, ventas, *split*, dividendos, comisiones) · [x] fallo al leer el estado → no se sobrescribe nunca · [x] la migración conserva el número de movimientos y es repetible · [x] ningún comando de la CLI de Revolut X fuera de una lista de lectura
 
 ### Fase 8 · App
 PWA estática, estado descifrado en el dispositivo y modo demostración con datos sintéticos.

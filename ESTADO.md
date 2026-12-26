@@ -1,6 +1,6 @@
 # Estado de Centinela v2
 
-**Fase actual:** 6 cerrada (escáner y seguimiento).
+**Fase actual:** 7 cerrada (cartera, estado y migración).
 
 ## Qué funciona
 - Fase 0: paquete `centinela`, CI `v2-ci.yml` en verde, higiene del repo y v1 intacta.
@@ -10,6 +10,7 @@
 - Fase 4: embudo F0-F7, registro encadenado, `v2-lab.yml`. Primera ejecución real (47 símbolos, 2016-2026): 6 recetas, **0 supervivientes** (2 mueren en F1, 1 en F2, 3 en F5). Ver `lab/results/run-summary.md`.
 - Fase 5: tamaño por riesgo, límites y freno, divisas, simulación por bloques de 10.000 caminos.
 - Fase 6: `centinela scan` (tubería con motivo de cada bloqueo, simulación a 15 velas, régimen, agenda) y `centinela track` (señales de supervivientes en % y R, idempotente; enlace con compras reales y F8). Hoy no hay supervivientes: el seguimiento está vacío.
+- Fase 7: lector de extractos (igual que `parser.mjs`), Revolut X solo lectura, Robo-Advisor, cifrado compatible con `state.mjs`, migrador v1→v2 y órdenes `centinela portfolio` / `build-state`. Probado solo con datos sintéticos.
 
 ## Decisiones
 - «La v1 no cambia» se comprueba contra el punto en que la rama salió de `main` (`main` avanza solo).
@@ -19,6 +20,10 @@
 ```bash
 uv sync                 # Python 3.12
 uv run ruff check . && uv run mypy && uv run pytest
+uv run centinela lab --fetch      # necesita acceso a Yahoo (en Actions: cambiar lab/request.json)
+uv run centinela scan && uv run centinela track
+CENTINELA_KEY=... uv run centinela portfolio --statement extracto.csv
+CENTINELA_KEY=... uv run centinela build-state --fetch
 ```
 - 2026-12-26: el plan cambió en la rama (GitHub Pages, Revolut Metal, sin dinero ficticio: seguimiento sobre la cartera real). Se sigue la versión nueva.
 - Salida por tiempo en la apertura de la vela `entrada + N`; si la apertura salta el objetivo, se vende a la apertura.
@@ -31,3 +36,5 @@ uv run ruff check . && uv run mypy && uv run pytest
 - El plan y la v1 llaman al seguimiento «papel»; el paquete es `centinela/tracking/` (sin cuenta ficticia).
 - Escáner: stop a 2 ATR, objetivo a 2R, liquidez mínima 5 M (acciones) / 1 M (cripto) de media de 20 velas. Son detecciones, no estrategias validadas, y la app lo dice.
 - Una compra real se enlaza si cae en la fecha de entrada o hasta 2 días hábiles después; si encaja con varias señales (o hay compras en dos días), se pregunta.
+- Si al nuevo estado le faltan movimientos respecto al anterior, no se publica.
+- El patrimonio y el freno solo se anotan cuando todos los valores tienen precio.
