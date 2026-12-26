@@ -2,7 +2,7 @@
 
 ## 1. Qué es y de dónde sale
 
-Un embudo: **idea → regla → prueba → papel → decisión humana**, más el escáner, la cartera y los avisos que ya tenía la v1.
+Un embudo: **idea → regla → prueba → seguimiento en vivo → decisión humana**, más el escáner, la cartera y los avisos que ya tenía la v1.
 
 | Fuente | Qué hace | Qué copiamos | Qué no |
 |---|---|---|---|
@@ -18,12 +18,14 @@ Las cifras que enseñan esos vídeos son de sus autores y no están verificadas.
 - **Velas diarias, operaciones de días a semanas.** GitHub Actions se retrasa y no sirve para intradía. Para un día concreto se usan las skills `trader-*` desde Claude.
 - Solo posiciones largas, sin apalancamiento.
 - Datos gratuitos de Yahoo: no oficiales, pueden fallar o cambiar.
-- Todas las cifras de `config/*.toml` son valores iniciales editables. Los costes de Revolut hay que confirmarlos con el usuario.
+- **Sin dinero ficticio** (decisión del usuario): no hay cuenta simulada. Tamaños, límites y concentración se calculan sobre su **cartera real**, que solo existe cifrada. Las señales se siguen en % y en R (múltiplos del riesgo) y se enlazan con sus operaciones reales.
+- **Plan Revolut Metal.** 10 operaciones de acciones/ETF sin comisión al mes; después, `max(1 €, 0,25 %)` como supuesto prudente (las fuentes no coinciden: por confirmar en la app). Revolut X: 0 % *maker* y 0,09 % *taker*, igual en todos los planes. Cambio de divisa: 0 % en días laborables y 1 % en fin de semana (por confirmar). Siempre se suman horquilla y deslizamiento.
+- Todas las cifras de `config/*.toml` son valores iniciales editables.
 
 ## 3. Arquitectura
 
 ```
-ideas/*.yaml ──► strategies/*.yaml ──► motor A ──► filtros ──► papel ──► decisión del usuario
+ideas/*.yaml ──► strategies/*.yaml ──► motor A ──► filtros ──► seguimiento ──► decisión del usuario
  (propone IA)      (receta cerrada)     motor B      (código)   (diario)
                                        (contraste)      │
 datos Yahoo ──► caché Parquet ──────────┘         registro JSONL (solo crece)
@@ -38,11 +40,11 @@ centinela/            paquete Python
   backtest/           engine.py (A)  reference.py (B, bucle simple)  costs.py  metrics.py
   lab/                gates.py  walkforward.py  luck.py  registry.py  run.py
   risk/               sizing.py  limits.py  montecarlo.py
-  paper/              broker.py  review.py
+  tracking/           signals_log.py  match_real.py  review.py
   portfolio/          revolut_csv.py  revolutx.py  holdings.py
   signals/            scanner.py  regime.py  alerts.py
   state/              crypto.py  schema.py  migrate_v1.py  publish.py
-  cli.py              `centinela scan|lab|paper|portfolio|build-state`
+  cli.py              `centinela scan|lab|track|portfolio|build-state`
 config/               costs.toml  gates.toml  limits.toml  universe.toml
 ideas/  strategies/   YAML revisables
 lab/                  registry.jsonl  results/  (solo datos públicos)
@@ -66,12 +68,12 @@ Dependencias Python: numpy, pandas, pyarrow, pydantic, pyyaml, httpx, cryptograp
 | F0 Validez | Receta válida, ≤ 4 parámetros libres, prueba de futuro superada, motores A y B iguales |
 | F1 Entrenamiento | ≥ 100 operaciones, esperanza neta > 0, factor de beneficio ≥ 1,15 |
 | F2 Datos no vistos | Esperanza neta > 0 en validación, ≥ 60 % de ventanas positivas, ≥ 40 operaciones |
-| F3 Costes | Sigue siendo positiva con los costes ×2 |
+| F3 Costes | Sigue siendo positiva con los costes ×2 **y** sin ninguna operación gratuita |
 | F4 Estabilidad | ≥ 70 % de las variantes con parámetros ±20 % son positivas |
 | F5 Azar | p < 0,01 frente a 1.000 entradas aleatorias con igual nº de operaciones, duración y costes; *Deflated Sharpe* ≥ 0,95 usando **todas** las pruebas del registro |
 | F6 Reserva | Positiva en la reserva final y caída máxima ≤ 1,5 × la de validación |
 | F7 Referencia | Mejor rentabilidad/caída máxima que comprar y mantener el mismo universo |
-| F8 Papel | ≥ 8 semanas y ≥ 30 operaciones, resultado dentro del rango 5-95 % simulado |
+| F8 Seguimiento | ≥ 8 semanas y ≥ 30 señales en vivo, resultado en R dentro del rango 5-95 % simulado. Mientras tanto sus señales se ven con la etiqueta «En prueba» |
 | F9 Humano | El usuario pulsa «Aprobar». Aprobar = mostrar sus señales como destacadas, **no** operar |
 
 **Sesgo conocido:** el universo son empresas que existen hoy, así que los resultados salen mejores de lo real. La app lo dice junto a cada resultado, y cada estrategia se prueba además solo con ETF y cripto grandes.
@@ -84,7 +86,7 @@ Dependencias Python: numpy, pandas, pyarrow, pydantic, pyyaml, httpx, cryptograp
 2. **Mercado** · tubería por candidata: detectada → tendencia → liquidez → noticias → riesgo → lista, con el motivo del bloqueo; detalle con entrada, stop, objetivo, tamaño y simulación.
 3. **Cartera** · posiciones, resultado, reparto y concentración.
 4. **Laboratorio** · embudo con contadores, motivos de descarte, ficha de estrategia (curva, meses, caída, operaciones) y banco de ideas.
-5. **Papel** · operaciones abiertas y cerradas, y revisión una a una con gráfico y «Cumple las reglas / No las cumple».
+5. **Seguimiento** · señales abiertas y cerradas (en % y R), cuáles siguió el usuario con dinero real y con qué resultado, y revisión una a una con gráfico y «Cumple las reglas / No las cumple».
 
 Cada pantalla tiene estado vacío, de carga, de error y de datos antiguos, con hora de la última actualización. Tema claro y oscuro. Nada de «compra segura» ni rentabilidades prometidas.
 
@@ -117,9 +119,9 @@ Seis recetas iniciales: cruce de tendencia, ruptura Donchian de 20 días, retroc
 Tamaño por riesgo, límites, freno y simulación por bloques (10.000 caminos) con probabilidad de objetivo, stop o ninguno.
 - [ ] El tamaño nunca supera ningún límite (hypothesis) · [ ] stop ≥ entrada → rechazo · [ ] el freno bloquea entradas y permite salidas · [ ] cambio EUR/USD · [ ] simulación reproducible, probabilidades que suman 1 y coincidencia con un caso de solución conocida · [ ] la skill `trader-timemachine` instalada sigue dando 29,4 / 25,5 / 45,1 % con el fixture de TSLA y semilla 19
 
-### Fase 6 · Papel y escáner
-Escáner diario con la tubería, cartera ficticia idempotente y revisión de operaciones.
-- [ ] Ejecutar dos veces el mismo día no duplica nada · [ ] día sin datos → se recupera al siguiente sin inventar precios · [ ] el papel da lo mismo que el motor A sobre el mismo periodo · [ ] cada bloqueo lleva motivo · [ ] F8 no pasa antes de 8 semanas aunque gane
+### Fase 6 · Escáner y seguimiento
+Escáner diario con la tubería, registro idempotente de señales en vivo, enlace con operaciones reales importadas y revisión.
+- [ ] Ejecutar dos veces el mismo día no duplica nada · [ ] día sin datos → se recupera al siguiente sin inventar precios · [ ] el seguimiento da lo mismo, en R, que el motor A sobre el mismo periodo · [ ] una operación real se enlaza con su señal por símbolo, sentido y fecha; las ambiguas quedan sin enlazar y se preguntan · [ ] sin cartera cargada no se inventa un capital: se muestra el tamaño en % · [ ] el registro público de señales no revela cuáles siguió el usuario ni importes · [ ] cada bloqueo lleva motivo · [ ] F8 no pasa antes de 8 semanas aunque gane
 
 ### Fase 7 · Cartera, estado y migración
 Portar el lector de extractos de Revolut, Revolut X en lectura, Robo-Advisor y cifrado. Migrador de la v1.
@@ -145,8 +147,10 @@ Una rutina propone como mucho 5 ideas por semana en `ideas/*.yaml`, con fuente y
 | Sobreajuste por muchas pruebas | Registro completo, *Deflated Sharpe* y reserva de un solo uso |
 | Romper la v1 | Rutas intocables hasta la fase 9 y comprobación en CI |
 
-## 9. Decisiones pendientes del usuario
-1. Dónde se verá la app: GitHub Pages está apagado (404). Opciones: volver a activarlo, servidor propio o Cloudflare Pages.
-2. Plan de Revolut, para fijar las comisiones reales.
-3. Capital ficticio inicial del modo papel (por defecto 1.000 €) y límites de riesgo.
-4. Permiso para la fase 9.
+## 9. Decisiones del usuario
+Tomadas el 2026-12-26:
+1. **La app se verá en GitHub Pages** (`https://kateston23.github.io/centinela-app/`, así que la base de Vite es `/centinela-app/`). Pages está apagado; lo enciende el usuario en Settings → Pages en la fase 9. La rama `gh-pages` guarda hoy el estado de la v1: el cambio debe convivir con él y tener vuelta atrás.
+2. **Plan Revolut Metal** (costes en el apartado 2).
+3. **Nada de dinero ficticio**: se trabaja sobre la cartera real.
+
+Pendientes: confirmar en la app la comisión tras las 10 operaciones gratuitas, ajustar los límites de riesgo si los iniciales no encajan y dar permiso para la fase 9.
