@@ -108,7 +108,7 @@ Indicadores causales y esquema YAML cerrado: entrada, filtros, salida (stop, obj
 
 ### Fase 3 · Motor de pruebas
 Motor A y motor B escritos por separado: B no importa nada de A.
-- [ ] Casos a mano: stop, objetivo, ambos en la misma vela, hueco bajista, salida por tiempo, stop dinámico, última vela · [ ] A = B operación a operación en 500 series aleatorias (tolerancia 1e-9) · [ ] caja + posiciones = patrimonio en cada vela · [ ] más costes nunca mejora el resultado de las mismas operaciones · [ ] métricas contra valores calculados a mano · [ ] misma semilla, mismo resultado
+- [x] Casos a mano: stop, objetivo, ambos en la misma vela, hueco bajista, salida por tiempo, stop dinámico, última vela · [x] A = B operación a operación en 500 series aleatorias (tolerancia 1e-9) · [x] caja + posiciones = patrimonio en cada vela · [x] más costes nunca mejora el resultado de las mismas operaciones · [x] métricas contra valores calculados a mano · [x] misma semilla, mismo resultado
 
 ### Fase 4 · Laboratorio
 Filtros F0-F7, *walk-forward*, azar, *Deflated Sharpe* y registro JSONL con huella de receta, datos, configuración y commit. `v2-lab.yml` descarga datos en Actions y guarda los resultados en la rama de trabajo.
