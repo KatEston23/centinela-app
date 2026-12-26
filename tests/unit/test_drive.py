@@ -188,3 +188,16 @@ def test_portfolio_shows_realized_results_statement_date_and_warnings() -> None:
     assert valued["realized"][0]["net"] == pytest.approx(48) and valued["realized"][0]["closed"]
     assert valued["warnings"] and "AAA" in valued["warnings"][0]
     assert valued["withholding"] == [{"currency": "USD", "amount": 0.15}]
+
+
+def test_open_positions_show_their_purchase_fees_apart_from_the_v1_cost() -> None:
+    lines = statement(BUY, ("2026-03-09", "AAA", "BUY - MARKET", 10.0, 30.0, 301.0),
+                      ("2026-04-02", "AAA", "SELL - MARKET", 5.0, 35.0, 174.0))
+    state = State(ledger=Ledger(rows=[Row(**r.to_dict()) for r in revolut_csv.import_statement(lines)]))
+    valued = build.value(state, {"AAA": build.Quote(40, "USD", "equity")}, {"USD": 1.25}, limits=None,
+                         today="2026-12-26")
+    (position,) = valued["positions"]
+    # quedan medio primer lote (0,50 de comisión) y el segundo entero (1,00)
+    assert position["fees_eur"] == pytest.approx(1.5 / 1.25)
+    assert position["cost_eur"] == pytest.approx(15 * 25 / 1.25)  # coste medio bruto, como la v1
+    assert position["pnl_net_eur"] == pytest.approx(position["pnl_eur"] - position["fees_eur"])

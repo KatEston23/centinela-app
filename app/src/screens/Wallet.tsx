@@ -73,6 +73,9 @@ export function Wallet({ state, mode }: Context) {
                 <strong>{p.symbol}</strong>{" "}
                 {portfolio.over_limit.includes(p.symbol) && <Pill tone="warn">concentrada</Pill>}
                 <div class="muted small">{number(p.qty, 6)} · {p.source} · {percent(p.weight)}</div>
+                {!!p.fees_eur && p.pnl_net_eur != null && (
+                  <div class="muted small">Comisiones {amount(p.fees_eur)} · neto {amount(p.pnl_net_eur)}</div>
+                )}
               </div>
               <div class="right">
                 <strong>{p.value_eur === null ? "sin precio" : amount(p.value_eur, "EUR")}</strong>
