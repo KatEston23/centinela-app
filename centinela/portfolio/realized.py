@@ -54,7 +54,7 @@ class Result:
     closed: bool
 
 
-def _replay(rows: Sequence[LedgerRow]) -> tuple[list[Sale], dict[str, float]]:
+def _replay(rows: Sequence[LedgerRow]) -> tuple[list[Sale], dict[str, list[Lot]]]:
     """Primero en entrar, primero en salir (así detalla los lotes el extracto de pérdidas y ganancias)."""
     lots: dict[str, list[Lot]] = {}
     sales: list[Sale] = []
@@ -88,17 +88,24 @@ def _replay(rows: Sequence[LedgerRow]) -> tuple[list[Sale], dict[str, float]]:
                 part = sold / quantity
                 sales.append(Sale(row.t, row.d[:10], row.cur, sold, gross_of(row) * part - cost,
                                   cost_fee + fee_of(row) * part))
-    return sales, {symbol: sum(x.qty for x in queue) for symbol, queue in lots.items()}
+    return sales, lots
 
 
 def results(rows: Sequence[LedgerRow]) -> list[Result]:
-    sales, held = _replay(rows)
+    sales, lots = _replay(rows)
+    held = {symbol: sum(x.qty for x in queue) for symbol, queue in lots.items()}
     out: list[Result] = []
     for symbol, currency in sorted({(s.symbol, s.currency) for s in sales}):
         mine = [s for s in sales if (s.symbol, s.currency) == (symbol, currency)]
         gross, fees = sum(s.gross for s in mine), sum(s.fees for s in mine)
         out.append(Result(symbol, currency, gross, fees, gross - fees, held.get(symbol, 0.0) <= 1e-9))
     return out
+
+
+def open_fees(rows: Sequence[LedgerRow]) -> dict[str, float]:
+    """Comisiones de compra de lo que sigue en cartera, en la divisa de cada valor."""
+    _, lots = _replay(rows)
+    return {symbol: sum(x.fee for x in queue) for symbol, queue in lots.items() if queue}
 
 
 def contrast(rows: Sequence[LedgerRow], pnl: Sequence[Sell]) -> list[str]:

@@ -66,6 +66,7 @@ export interface Lab {
 export interface Position {
   symbol: string; label: string; qty: number; source: string; kind: string; currency: string;
   value_eur: number | null; cost_eur: number | null; pnl_eur: number | null; weight: number;
+  fees_eur?: number | null; pnl_net_eur?: number | null;
 }
 
 export interface Portfolio {

@@ -45,7 +45,8 @@ def value(
             return None
 
     def add(symbol: str, quote_symbol: str, qty: float, avg: float | None, currency: str, source: str,
-            kind: str, live_eur: float | None = None, cost_eur: float | None = None) -> None:
+            kind: str, live_eur: float | None = None, cost_eur: float | None = None,
+            fees: float | None = None) -> None:
         quote = quotes.get(quote_symbol)
         price_eur: float | None = live_eur
         if price_eur is None and quote is not None:
@@ -55,17 +56,22 @@ def value(
         if cost_eur is None and avg is not None:
             cost_eur = euros(qty * avg, currency)
         worth = None if price_eur is None else qty * price_eur
+        fees_eur = None if fees is None else euros(fees, currency)
+        pnl = None if worth is None or cost_eur is None else worth - cost_eur
         positions.append({
             "symbol": quote_symbol, "label": symbol, "qty": qty, "avg": avg, "currency": currency, "source": source,
             "kind": kind, "price_eur": price_eur, "value_eur": worth, "cost_eur": cost_eur,
-            "pnl_eur": None if worth is None or cost_eur is None else worth - cost_eur,
+            "pnl_eur": pnl, "fees_eur": fees_eur,
+            "pnl_net_eur": None if pnl is None or fees_eur is None else pnl - fees_eur,
         })
 
     if state.ledger:
         rows = rows_from_dicts(r.model_dump() for r in state.ledger.rows)
+        paid = realized.open_fees(rows)
         for h in holdings.holdings_from_ledger(rows, state.ticker_map):
             quote = quotes.get(h.quote)
-            add(h.symbol, h.quote, h.qty, h.avg, h.cur, h.source, quote.kind if quote else "equity")
+            add(h.symbol, h.quote, h.qty, h.avg, h.cur, h.source, quote.kind if quote else "equity",
+                fees=paid.get(h.symbol, 0.0))
     for a in (state.crypto or {}).get("assets") or []:
         if a.get("asset") not in ("EUR", "USD", "GBP"):
             add(a["asset"], f"{a['asset']}-EUR", a["qty"], a.get("avgEur"), "EUR", "Revolut X", "crypto",
