@@ -106,7 +106,7 @@ export function Market({ docs, state, param, reload }: Context) {
                           <div><strong>{c.symbol}</strong><div class="muted small">{c.setups.join(" · ")}</div></div>
                           <div class="right">
                             <strong>{money(c.close, c.currency)}</strong>
-                            <div><Pill tone={blocked ? "bad" : "good"}>{blocked ? blocked.label : "Lista"}</Pill></div>
+                            <div><Pill tone={blocked ? "bad" : "warn"}>{blocked ? blocked.label : "Pasa filtros"}</Pill></div>
                           </div>
                         </div>
                         <Pipeline candidate={c} />

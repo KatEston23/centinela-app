@@ -19,7 +19,7 @@ from centinela.text import num
 
 State = Literal["pass", "block", "skipped"]
 STAGES = (("detected", "Detectada"), ("trend", "Tendencia"), ("liquidity", "Liquidez"),
-          ("news", "Noticias"), ("risk", "Riesgo"), ("ready", "Lista"))
+          ("news", "Noticias"), ("risk", "Riesgo"), ("ready", "Pasa filtros"))
 MIN_TURNOVER = {"equity": 5_000_000.0, "crypto": 1_000_000.0}  # media de 20 velas, en la divisa del símbolo
 STOP_ATR = 2.0
 TARGET_R = 2.0
@@ -74,7 +74,7 @@ def setups(bars: Bars) -> list[str]:
 
 def _news_block(note: dict[str, Any] | None) -> tuple[State, str]:
     if note is None:
-        return "pass", "sin noticias analizadas"
+        return "skipped", "sin noticias analizadas: míralas tú antes"
     title = str(note.get("title") or "noticia desfavorable")
     if note.get("entry") == "evitar" or note.get("verdict") == "vender":
         return "block", title
@@ -128,7 +128,7 @@ def evaluate(
         state, reason = check()
         blocked = state == "block"
         stages.append(Stage(stage_id, label, state, reason))
-    stages.append(Stage("ready", "Lista", "skipped" if blocked else "pass",
+    stages.append(Stage("ready", "Pasa filtros", "skipped" if blocked else "pass",
                         "no se evalúa" if blocked else "sin estrategia validada detrás"))
 
     simulation = None

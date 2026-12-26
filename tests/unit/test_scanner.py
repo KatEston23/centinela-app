@@ -66,3 +66,11 @@ def test_alerts() -> None:
     stale = alerts.stale_alert("2026-03-01", today="2026-03-10")
     assert stale is not None and stale.code == "stale"
     assert alerts.stale_alert("2026-03-09", today="2026-03-10") is None
+
+
+def test_news_not_analysed_is_never_shown_as_passed() -> None:
+    from centinela.signals.scanner import _news_block
+
+    assert _news_block(None)[0] == "skipped"
+    assert _news_block({"title": "Buenos resultados"})[0] == "pass"
+    assert _news_block({"title": "Fraude", "entry": "evitar"})[0] == "block"
