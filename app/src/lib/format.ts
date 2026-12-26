@@ -14,6 +14,12 @@ export function amount(value: number, currency = "EUR"): string {
   return new Intl.NumberFormat(LOCALE, { style: "currency", currency, maximumFractionDigits: 2 }).format(value);
 }
 
+/** Precio en un eje: decimales fijos (4 por debajo de 1). */
+export function price(value: number): string {
+  const digits = Math.abs(value) < 1 ? 4 : 2;
+  return new Intl.NumberFormat(LOCALE, { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(value);
+}
+
 export function number(value: number, digits = 2): string {
   return new Intl.NumberFormat(LOCALE, { maximumFractionDigits: digits }).format(value);
 }

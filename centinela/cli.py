@@ -19,7 +19,7 @@ from centinela.lab import gates, report, run
 from centinela.lab.registry import Registry
 from centinela.paths import CACHE, LAB, OUT, ROOT, STRATEGIES
 from centinela.portfolio import drive as drive_sync
-from centinela.portfolio import revolut_csv, revolut_pnl
+from centinela.portfolio import revolut_csv, revolut_pnl, revolutx
 from centinela.risk import limits as risk_limits
 from centinela.signals import market
 from centinela.state import build as state_build
@@ -155,6 +155,9 @@ def portfolio(
     statement: Annotated[Path | None, typer.Option(help="Extracto de cuenta de Invest (CSV)")] = None,
     robot: Annotated[Path | None, typer.Option(help="Extracto del Robo-Advisor (CSV)")] = None,
     state: Annotated[Path, typer.Option(help="Estado cifrado local")] = STATE_FILE,
+    revx: Annotated[bool, typer.Option(help="Leer saldos de Revolut X con su CLI (solo lectura)")] = False,
+    fetch: Annotated[bool, typer.Option(help="Descargar cambios de divisa de Yahoo")] = False,
+    data: Annotated[Path, typer.Option(help="Caché de velas")] = CACHE,
 ) -> None:
     """Importa extractos al estado cifrado. Por pantalla solo salen recuentos, nunca importes."""
     try:
@@ -172,6 +175,12 @@ def portfolio(
                 rows=[state_schema.Row(**r.to_dict()) for r in rows], file_name=path.name,
                 imported_at=update["at"],
             )
+        if revx:
+            with httpx.Client(timeout=30) as client:
+                update["crypto"] = revolutx.sync(
+                    current.crypto, eur_rate=quotes.eur_rates(data, client=client if fetch else None),
+                    now_iso=update["at"],
+                )
         new = current.model_copy(update=update)
         publish.publish(new, state, key, allow_empty=True)
     except (publish.PublishError, revolut_csv.StatementError, OSError) as error:

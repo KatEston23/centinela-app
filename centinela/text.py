@@ -2,7 +2,8 @@
 
 
 def num(value: float, digits: int = 2) -> str:
-    return f"{value:.{digits}f}".replace(".", ",")
+    grouped = f"{value:,.{digits}f}" if abs(value) >= 10_000 else f"{value:.{digits}f}"
+    return grouped.translate(str.maketrans(",.", ".,"))
 
 
 def price(value: float) -> str:

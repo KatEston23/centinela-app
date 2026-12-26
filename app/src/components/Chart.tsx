@@ -3,7 +3,7 @@ import {
   type AutoscaleInfo, type IChartApi, type Time,
 } from "lightweight-charts";
 import { useEffect, useRef, useState } from "preact/hooks";
-import { number } from "../lib/format";
+import { price } from "../lib/format";
 import type { Bar } from "../lib/types";
 
 export interface Level { price: number; label: string; tone: "good" | "bad" | "neutral" }
@@ -39,7 +39,7 @@ function base(element: HTMLElement): IChartApi {
     handleScroll: false,
     handleScale: false,
     crosshair: { mode: CrosshairMode.Hidden, vertLine: { visible: false, labelVisible: false }, horzLine: { visible: false, labelVisible: false } },
-    localization: { locale: "es-ES", priceFormatter: (p: number) => number(p, Math.abs(p) < 1 ? 4 : 2) },
+    localization: { locale: "es-ES", priceFormatter: (p: number) => price(p) },
   });
 }
 

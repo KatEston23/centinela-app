@@ -27,7 +27,8 @@ def _subprocess_runner(command: list[str]) -> str:
     return subprocess.run(command, capture_output=True, text=True, timeout=90, check=True).stdout
 
 
-def run_revx(args: Sequence[str], *, runner: Runner = _subprocess_runner) -> str:
+def run_revx(args: Sequence[str], *, runner: Runner | None = None) -> str:
+    runner = runner or _subprocess_runner
     if len(args) < 2 or (args[0], args[1]) not in ALLOWED:
         raise ForbiddenCommandError(f"orden no permitida: {' '.join(args[:2]) or '(vacía)'}")
     return runner(["revx", *args])
@@ -108,7 +109,7 @@ def _rows(payload: Any, key: str) -> list[dict[str, Any]]:
 
 
 def sync(
-    previous: dict[str, Any] | None, *, eur_rate: EurRate, now_iso: str, runner: Runner = _subprocess_runner
+    previous: dict[str, Any] | None, *, eur_rate: EurRate, now_iso: str, runner: Runner | None = None
 ) -> dict[str, Any]:
     """Bloque `crypto` del estado. Si la CLI falla se conserva el anterior, marcado como desfasado."""
     try:

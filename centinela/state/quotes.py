@@ -1,13 +1,16 @@
 """Precios y cambios para valorar la cartera: de la caché y, si se pide, de Yahoo."""
 
+from datetime import date, timedelta
 from pathlib import Path
 
 import httpx
+import pandas as pd
 
 from centinela.data import cache, yahoo
 from centinela.data.bars import Bars, DataError
 from centinela.portfolio.holdings import holdings_from_ledger
 from centinela.portfolio.revolut_csv import rows_from_dicts
+from centinela.portfolio.revolutx import EurRate
 from centinela.state.build import Quote, symbol_map
 from centinela.state.schema import State
 
@@ -55,3 +58,40 @@ def collect(
     finally:
         if own and session is not None:
             session.close()
+
+
+DOLLAR_PEGS = frozenset({"USD", "USDC", "USDT", "DAI", "PYUSD", "RLUSD"})
+
+
+def eur_rates(folder: Path, *, client: httpx.Client | None) -> EurRate:
+    """Euros por 1 unidad de una divisa o cripto en un día (último cierre en o antes de ese día)."""
+    loaded: dict[str, pd.Series | None] = {}
+
+    def series(symbol: str) -> pd.Series | None:
+        if symbol not in loaded:
+            bars = None
+            if client is not None:
+                try:
+                    bars = yahoo.fetch_daily(symbol, client=client, span="5y")
+                except DataError:
+                    bars = None
+            bars = bars or cache.read(symbol, folder)
+            loaded[symbol] = None if bars is None else bars.frame["close"]
+        return loaded[symbol]
+
+    def rate(currency: str, day: int) -> float | None:
+        currency = currency.upper()
+        if currency == "EUR":
+            return 1.0
+        fiat = "USD" if currency in DOLLAR_PEGS else currency
+        symbol = f"EUR{fiat}=X" if fiat in ("USD", "GBP") else f"{currency}-EUR"
+        closes = series(symbol)
+        if closes is None:
+            return None
+        known = closes[closes.index <= pd.Timestamp(date(1970, 1, 1) + timedelta(days=day))]
+        if known.empty:
+            return None
+        value = float(known.iloc[-1])
+        return 1 / value if fiat in ("USD", "GBP") else value
+
+    return rate
