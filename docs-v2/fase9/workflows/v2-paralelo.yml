@@ -1,0 +1,76 @@
+# Plantilla: no se ejecuta mientras esté en docs-v2/. Paso 2: una semana con las dos versiones.
+# La v1 no cambia. Tras cada ejecución suya se publica en Pages: v1 en la raíz y v2 en /v2/.
+# Requiere Pages con origen «GitHub Actions».
+name: v2 en paralelo
+
+on:
+  workflow_run:
+    workflows: [Centinela]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write # solo ramas v2-estado y backup/
+  pages: write
+  id-token: write
+
+concurrency:
+  group: v2-publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    env:
+      CENTINELA_KEY: ${{ secrets.PWA_KEY }}
+      CENTINELA_KEY_NEW: ${{ secrets.PWA_KEY_NEW }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: uv sync --locked --no-dev
+
+      - name: Traer la v1 publicada y la copia previa
+        run: |
+          uv run --no-dev centinela deploy fetch --branch gh-pages --into build/v1 --require
+          uv run --no-dev centinela deploy backup --branch backup/v1-estado-previo --file build/v1/data.enc.json
+
+      - name: Estado de la v2
+        run: |
+          uv run --no-dev centinela deploy fetch --branch v2-estado --into build/prev
+          uv run --no-dev centinela deploy compose --v1 build/v1/data.enc.json \
+            --previous build/prev/data.enc.json --output build/composed.enc.json
+          if [ -f build/prev/signals.json ]; then cp build/prev/signals.json lab/signals.json; fi
+
+      - name: Mercado, seguimiento y cartera
+        run: |
+          uv run --no-dev centinela scan --fetch
+          uv run --no-dev centinela track
+          uv run --no-dev centinela build-state --fetch --input build/composed.enc.json --output build/new/data.enc.json
+          cp lab/signals.json build/new/signals.json
+          uv run --no-dev centinela deploy save --branch v2-estado --from build/new --read-as build/prev
+
+      - name: App
+        working-directory: app
+        env:
+          VITE_BASE: /centinela-app/v2/
+        run: npm ci && npm run build
+
+      - name: Montar el sitio
+        run: >
+          uv run --no-dev centinela deploy site --mode parallel --app app/dist
+          --state build/new/data.enc.json --v1-site build/v1 --out build/site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/site
+      - id: pages
+        uses: actions/deploy-pages@v4

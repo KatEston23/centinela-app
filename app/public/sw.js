@@ -41,5 +41,11 @@ async function cacheFirst(request) {
     const shell = await caches.match("./", { ignoreVary: true });
     if (shell) return shell;
   }
-  return fetch(request);
+  // Si falta (la v1 borra cachés ajenas al activarse), se trae y se vuelve a guardar
+  const response = await fetch(request);
+  if (response.ok) {
+    const cache = await caches.open(CACHE);
+    await cache.put(request, response.clone());
+  }
+  return response;
 }

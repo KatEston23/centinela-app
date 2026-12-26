@@ -1,6 +1,6 @@
 # Estado de Centinela v2
 
-**Fases 0 a 8 (incluida la 7b) terminadas en la rama de trabajo. La 9 (producción) no se ha tocado.**
+**Fases 0 a 8 (incluida la 7b) terminadas. La 9 está preparada, sin activar: ver `docs-v2/fase9/`.**
 La v1 sigue como estaba; no hay PR, ni despliegue, ni avisos.
 
 ## Qué funciona
@@ -17,11 +17,11 @@ La v1 sigue como estaba; no hay PR, ni despliegue, ni avisos.
 - La app en un teléfono de verdad (solo Chromium a tamaño móvil; no Safari).
 - F8 con señales reales: no hay ninguna estrategia en seguimiento.
 
-## Qué falta (fase 9, requiere tu sí)
-- Workflow programado en `main`: hoy los datos solo se renuevan al cambiar `lab/request.json`.
-- Publicar en `gh-pages` (app + datos públicos + `data.enc.json`) conviviendo con la v1, con copia previa y vuelta atrás.
-- Las decisiones tomadas en la app (aprobar, enlazar, revisar) se guardan solo en el dispositivo; el motor aún no las lee.
-- Encender GitHub Pages y adaptar la rutina de noticias.
+## Qué falta (requiere tu sí)
+- Activar la fase 9 siguiendo `docs-v2/fase9/README.md`: ensayo, semana en paralelo y sustitución.
+- Antes de retirar la v1, la v2 necesita avisos al móvil y otras funciones (tabla en ese manual).
+- Las decisiones tomadas en la app se guardan solo en el dispositivo.
+- Encender GitHub Pages y ajustar la rutina de noticias.
 
 ## Cómo ejecutarlo
 ```bash

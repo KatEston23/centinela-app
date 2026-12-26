@@ -15,11 +15,13 @@ from centinela import demo as demo_data
 from centinela.backtest import costs as cost_config
 from centinela.data import cache, download, universe
 from centinela.data.bars import Bars, DataError
+from centinela.deploy.cli import app as deploy_app
 from centinela.lab import gates, report, run
 from centinela.lab.registry import Registry
 from centinela.paths import CACHE, LAB, OUT, ROOT, STRATEGIES
 from centinela.portfolio import drive as drive_sync
 from centinela.portfolio import revolut_csv, revolut_pnl, revolutx
+from centinela.private import KeyOption, NewKeyOption, fail, keys, quiet
 from centinela.risk import limits as risk_limits
 from centinela.signals import market
 from centinela.state import build as state_build
@@ -29,7 +31,8 @@ from centinela.strategy import schema
 from centinela.tracking import publish as tracking_publish
 from centinela.tracking import signals_log
 
-app = typer.Typer(no_args_is_help=True, add_completion=False)
+app = typer.Typer(no_args_is_help=True, add_completion=False, pretty_exceptions_enable=False)
+app.add_typer(deploy_app, name="deploy")
 
 
 @app.callback()
@@ -139,14 +142,7 @@ def track(
     typer.echo(f"{len(followed)} estrategias en seguimiento; {len(events)} novedades")
 
 
-KeyOption = Annotated[str, typer.Option(envvar="CENTINELA_KEY", help="Clave del estado (mejor por variable de entorno)",
-                                        show_default=False)]
 STATE_FILE = OUT / "state.enc.json"
-
-
-def fail(message: str) -> typer.Exit:
-    typer.echo(message, err=True)
-    return typer.Exit(2)
 
 
 @app.command()
@@ -158,34 +154,37 @@ def portfolio(
     revx: Annotated[bool, typer.Option(help="Leer saldos de Revolut X con su CLI (solo lectura)")] = False,
     fetch: Annotated[bool, typer.Option(help="Descargar cambios de divisa de Yahoo")] = False,
     data: Annotated[Path, typer.Option(help="Caché de velas")] = CACHE,
+    new_key: NewKeyOption = "",
 ) -> None:
     """Importa extractos al estado cifrado. Por pantalla solo salen recuentos, nunca importes."""
-    try:
-        current = publish.read(state, key) if state.exists() else state_schema.State()
-        update: dict[str, Any] = {"at": datetime.now(UTC).isoformat(timespec="seconds")}
-        for path, field in ((statement, "ledger"), (robot, "robot_ledger")):
-            if path is None:
-                continue
-            text = path.read_text(encoding="utf-8-sig")
-            if drive_sync.classify(text) == "pnl":
-                update["pnl"] = revolut_pnl.parse(text).to_dict()
-                continue
-            rows = revolut_csv.import_statement(text)
-            update[field] = state_schema.Ledger(
-                rows=[state_schema.Row(**r.to_dict()) for r in rows], file_name=path.name,
-                imported_at=update["at"],
-            )
-        if revx:
-            with httpx.Client(timeout=30) as client:
-                update["crypto"] = revolutx.sync(
-                    current.crypto, eur_rate=quotes.eur_rates(data, client=client if fetch else None),
-                    now_iso=update["at"],
+    with quiet():
+        try:
+            current = publish.read(state, keys(key, new_key)) if state.exists() else state_schema.State()
+            update: dict[str, Any] = {"at": datetime.now(UTC).isoformat(timespec="seconds")}
+            for path, field in ((statement, "ledger"), (robot, "robot_ledger")):
+                if path is None:
+                    continue
+                text = path.read_text(encoding="utf-8-sig")
+                if drive_sync.classify(text) == "pnl":
+                    update["pnl"] = revolut_pnl.parse(text).to_dict()
+                    continue
+                rows = revolut_csv.import_statement(text)
+                update[field] = state_schema.Ledger(
+                    rows=[state_schema.Row(**r.to_dict()) for r in rows], file_name=path.name,
+                    imported_at=update["at"],
                 )
-        new = current.model_copy(update=update)
-        publish.publish(new, state, key, allow_empty=True)
-    except (publish.PublishError, revolut_csv.StatementError, OSError) as error:
-        raise fail(str(error)) from error
-    typer.echo(f"estado guardado: {new.movement_count()} movimientos")
+            if revx:
+                with httpx.Client(timeout=30) as client:
+                    update["crypto"] = revolutx.sync(
+                        current.crypto, eur_rate=quotes.eur_rates(data, client=client if fetch else None),
+                        now_iso=update["at"],
+                    )
+            new = current.model_copy(update=update)
+            publish.publish(new, state, keys(key, new_key), allow_empty=True)
+        except (publish.PublishError, revolut_csv.StatementError, OSError) as error:
+            raise fail(str(error)) from error
+        typer.echo(f"estado guardado: {new.movement_count()} movimientos")
+
 
 
 @app.command(name="build-state")
@@ -197,30 +196,33 @@ def build_state(
     data: Annotated[Path, typer.Option(help="Caché de velas")] = CACHE,
     signals: Annotated[Path, typer.Option(help="Registro público de señales")] = LAB / "signals.json",
     allow_empty: Annotated[bool, typer.Option(help="Permitir crear el primer estado")] = False,
+    new_key: NewKeyOption = "",
 ) -> None:
     """Valora la cartera y escribe el estado cifrado que lee la app. No publica en ningún sitio."""
-    try:
-        if source.exists():
-            state = publish.read(source, key)
-        elif allow_empty:
-            state = state_schema.State()
-        else:
-            raise publish.PublishError("no hay estado de partida")
-        prices, per_eur = quotes.collect(state, data, fetch=fetch)
-        book = signals_log.load(signals) if signals.exists() else None
-        today = datetime.now(UTC).date().isoformat()
-        valued = state_build.value(
-            state, prices, per_eur, limits=risk_limits.load(), today=today,
-            signals=[*book.open, *book.closed] if book else None,
-        )
-        new = state.model_copy(update={
-            "at": datetime.now(UTC).isoformat(timespec="seconds"), "portfolio": valued,
-            "equity_history": valued["equity_history"],
-        })
-        publish.publish(new, output, key, allow_empty=True, previous=source if source.exists() else None)
-    except publish.PublishError as error:
-        raise fail(str(error)) from error
-    typer.echo(f"{output}: {new.movement_count()} movimientos, {len(valued['unpriced'])} valores sin precio")
+    with quiet():
+        try:
+            if source.exists():
+                state = publish.read(source, keys(key, new_key))
+            elif allow_empty:
+                state = state_schema.State()
+            else:
+                raise publish.PublishError("no hay estado de partida")
+            prices, per_eur = quotes.collect(state, data, fetch=fetch)
+            book = signals_log.load(signals) if signals.exists() else None
+            today = datetime.now(UTC).date().isoformat()
+            valued = state_build.value(
+                state, prices, per_eur, limits=risk_limits.load(), today=today,
+                signals=[*book.open, *book.closed] if book else None,
+            )
+            new = state.model_copy(update={
+                "at": datetime.now(UTC).isoformat(timespec="seconds"), "portfolio": valued,
+                "equity_history": valued["equity_history"],
+            })
+            publish.publish(new, output, keys(key, new_key), allow_empty=True, previous=source if source.exists() else None)
+        except publish.PublishError as error:
+            raise fail(str(error)) from error
+        typer.echo(f"{output}: estado escrito" + ("; hay valores sin precio" if valued["unpriced"] else ""))
+
 
 
 @app.command()
@@ -237,21 +239,23 @@ def demo(
 def drive(
     key: KeyOption,
     state: Annotated[Path, typer.Option(help="Estado cifrado local")] = STATE_FILE,
+    new_key: NewKeyOption = "",
 ) -> None:
     """Trae de Drive los extractos nuevos (solo lectura). Necesita DRIVE_BRIDGE_URL y DRIVE_BRIDGE_KEY."""
-    url, bridge_key = os.environ.get("DRIVE_BRIDGE_URL"), os.environ.get("DRIVE_BRIDGE_KEY")
-    if not url or not bridge_key:
-        typer.echo("Drive sin configurar: no se hace nada")
-        return
-    try:
-        current = publish.read(state, key) if state.exists() else state_schema.State()
-        with httpx.Client(timeout=60) as client:
-            new, found = drive_sync.sync(
-                current, url=url, key=bridge_key, client=client, now=datetime.now(UTC).isoformat(timespec="seconds"))
-        publish.publish(new, state, key, allow_empty=True)
-    except publish.PublishError as error:
-        raise fail(str(error)) from error
-    if found.error:
-        raise fail(found.error)
-    typer.echo(f"Drive: extracto {'nuevo' if found.statement else 'sin cambios'}, robot "
-               f"{'nuevo' if found.robot else 'sin cambios'}, P&L {'nuevo' if found.pnl else 'sin cambios'}")
+    with quiet():
+        url, bridge_key = os.environ.get("DRIVE_BRIDGE_URL"), os.environ.get("DRIVE_BRIDGE_KEY")
+        if not url or not bridge_key:
+            typer.echo("Drive sin configurar: no se hace nada")
+            return
+        try:
+            current = publish.read(state, keys(key, new_key)) if state.exists() else state_schema.State()
+            with httpx.Client(timeout=60) as client:
+                new, found = drive_sync.sync(
+                    current, url=url, key=bridge_key, client=client, now=datetime.now(UTC).isoformat(timespec="seconds"))
+            publish.publish(new, state, keys(key, new_key), allow_empty=True)
+        except publish.PublishError as error:
+            raise fail(str(error)) from error
+        if found.error:
+            raise fail(found.error)
+        typer.echo(f"Drive: extracto {'nuevo' if found.statement else 'sin cambios'}, robot "
+                   f"{'nuevo' if found.robot else 'sin cambios'}, P&L {'nuevo' if found.pnl else 'sin cambios'}")

@@ -42,7 +42,8 @@ function offline(): Plugin {
 }
 
 export default defineConfig({
-  base: "/centinela-app/",
+  // Durante la semana en paralelo se compila con VITE_BASE=/centinela-app/v2/
+  base: process.env.VITE_BASE ?? "/centinela-app/",
   plugins: [preact(), offline()],
   build: { target: "es2022", chunkSizeWarningLimit: 800 },
   test: { include: ["tests/unit/**/*.test.ts"] },
