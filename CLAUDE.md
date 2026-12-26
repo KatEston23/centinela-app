@@ -1,6 +1,6 @@
 # Centinela
 
-Laboratorio de trading personal en español: busca oportunidades, prueba estrategias y las opera **solo en papel**.
+Laboratorio de trading personal en español: busca oportunidades, prueba estrategias y sigue sus señales sobre la **cartera real** del usuario, que es quien opera a mano. No hay cuenta ficticia.
 El plan de la v2 está en `PLAN.md`. Léelo entero antes de tocar código.
 
 ## Reglas que no se rompen
