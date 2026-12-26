@@ -94,11 +94,11 @@ Cada fase acaba con sus tests en verde, commit y push. No se empieza una fase co
 
 ### Fase 0 · Base
 Paquete, `uv.lock`, ruff, mypy estricto, pytest, `v2-ci.yml` (solo rama de trabajo y PR, sin secretos).
-- [ ] CI en verde · [ ] `test_repo_hygiene`: ningún fichero versionado contiene claves, correos ni rutas `trader/` u `out/` · [ ] la v1 no cambia (`git diff origin/main` vacío en sus rutas)
+- [x] CI en verde · [x] `test_repo_hygiene`: ningún fichero versionado contiene claves, correos ni rutas `trader/` u `out/` · [x] la v1 no cambia (`git diff origin/main` vacío en sus rutas)
 
 ### Fase 1 · Datos
 Descarga con reintentos y espera creciente, caché Parquet, ajuste por *splits* y dividendos, control de calidad.
-- [ ] Lee los fixtures de `tests/fixtures/market` · [ ] 429/5xx/JSON roto → error claro, nunca datos parciales en silencio · [ ] detecta huecos, duplicados, OHLC imposible y saltos por *split* · [ ] zona horaria y cambio de hora · [ ] cripto 365 días y bolsa 252 · [ ] releer la caché da los mismos datos
+- [x] Lee los fixtures de `tests/fixtures/market` · [x] 429/5xx/JSON roto → error claro, nunca datos parciales en silencio · [x] detecta huecos, duplicados, OHLC imposible y saltos por *split* · [x] zona horaria y cambio de hora · [x] cripto 365 días y bolsa 252 · [x] releer la caché da los mismos datos
 
 ### Fase 2 · Indicadores y recetas
 Indicadores causales y esquema YAML cerrado: entrada, filtros, salida (stop, objetivo, stop dinámico, tiempo) y parámetros con rango.

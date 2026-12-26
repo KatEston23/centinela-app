@@ -1,6 +1,14 @@
 # Estado de Centinela v2
 
-**Fase actual:** 0 (base).
+**Fase actual:** 1 cerrada (datos).
+
+## Qué funciona
+- Fase 0: paquete `centinela`, CI `v2-ci.yml` en verde, higiene del repo y v1 intacta.
+- Fase 1: descarga de Yahoo con reintentos, ajuste por splits y dividendos, control de calidad y caché Parquet.
+
+## Decisiones
+- «La v1 no cambia» se comprueba contra el punto en que la rama salió de `main` (`main` avanza solo).
+- `.gitignore`: `data/` pasa a `/data/` para no ignorar `centinela/data/`.
 
 ## Cómo ejecutarlo
 ```bash
