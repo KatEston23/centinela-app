@@ -15,3 +15,4 @@
 uv sync                 # Python 3.12
 uv run ruff check . && uv run mypy && uv run pytest
 ```
+- 2026-12-26: el plan cambió en la rama (GitHub Pages, Revolut Metal, sin dinero ficticio: seguimiento sobre la cartera real). Se sigue la versión nueva.
