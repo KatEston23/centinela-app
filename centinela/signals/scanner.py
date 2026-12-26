@@ -15,6 +15,7 @@ from centinela.data.bars import Bars
 from centinela.indicators import core as ind
 from centinela.risk import montecarlo, sizing
 from centinela.risk.limits import AccountState, Limits, entry_blocks
+from centinela.text import num
 
 State = Literal["pass", "block", "skipped"]
 STAGES = (("detected", "Detectada"), ("trend", "Tendencia"), ("liquidity", "Liquidez"),
@@ -105,7 +106,7 @@ def evaluate(
         # Yahoo da el volumen de la cripto ya en la divisa del par; el de acciones, en títulos
         turnover = volume[-20:] if bars.kind == "crypto" else volume[-20:] * close[-20:]
         average = float(np.mean(turnover))
-        text = f"{average / 1e6:.1f} M {bars.currency} negociados de media"
+        text = f"{num(average / 1e6, 1)} M {bars.currency} negociados de media"
         return ("pass" if average >= MIN_TURNOVER[bars.kind] else "block"), text
 
     def risk() -> tuple[State, str]:
@@ -115,7 +116,7 @@ def evaluate(
             return "block", f"stop a más del {MAX_STOP * 100:.0f} %: demasiado volátil"
         if account is not None and (reasons := entry_blocks(account, bars.kind, limits)):
             return "block", "; ".join(reasons)
-        return "pass", f"stop a un {(last - stop) / last * 100:.1f} % ({STOP_ATR:g} ATR)"
+        return "pass", f"stop a un {num((last - stop) / last * 100, 1)} % ({num(STOP_ATR, 0)} ATR)"
 
     stages = [Stage("detected", "Detectada", "pass", ", ".join(found))]
     blocked = False

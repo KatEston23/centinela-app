@@ -11,6 +11,7 @@ from typing import Annotated, Any
 import httpx
 import typer
 
+from centinela import demo as demo_data
 from centinela.backtest import costs as cost_config
 from centinela.data import cache, download, universe
 from centinela.data.bars import Bars, DataError
@@ -206,3 +207,13 @@ def build_state(
     except publish.PublishError as error:
         raise fail(str(error)) from error
     typer.echo(f"{output}: {new.movement_count()} movimientos, {len(valued['unpriced'])} valores sin precio")
+
+
+@app.command()
+def demo(
+    public: Annotated[Path, typer.Option(help="Datos de demostración de la app")] = ROOT / "app" / "public" / "demo",
+    fixtures: Annotated[Path, typer.Option(help="Ficheros para las pruebas")] = ROOT / "app" / "tests" / "fixtures",
+) -> None:
+    """Regenera los datos inventados de la demostración."""
+    demo_data.write(public, fixtures)
+    typer.echo("datos de demostración regenerados")

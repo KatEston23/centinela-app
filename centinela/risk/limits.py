@@ -6,6 +6,7 @@ from pathlib import Path
 
 from centinela.data.bars import Kind
 from centinela.paths import CONFIG
+from centinela.text import num
 
 
 @dataclass(frozen=True)
@@ -42,13 +43,13 @@ def entry_blocks(state: AccountState, kind: Kind, limits: Limits) -> list[str]:
     reasons: list[str] = []
     if braked(state, limits):
         fall = 1 - state.equity / state.peak_equity
-        reasons.append(f"freno total: la cartera ha caído un {fall * 100:.1f} % desde su máximo")
+        reasons.append(f"freno total: la cartera ha caído un {num(fall * 100, 1)} % desde su máximo")
     if state.day_pnl <= -limits.max_daily_loss * state.equity:
-        reasons.append(f"pérdida diaria en el límite del {limits.max_daily_loss * 100:g} %")
+        reasons.append(f"pérdida diaria en el límite del {num(limits.max_daily_loss * 100, 1)} %")
     if state.open_positions >= limits.max_open_positions:
         reasons.append(f"ya hay {state.open_positions} posiciones abiertas (máximo {limits.max_open_positions})")
     if kind == "crypto" and state.crypto_value >= limits.max_crypto * state.equity - 1e-9:
-        reasons.append(f"cripto en el límite del {limits.max_crypto * 100:g} % de la cartera")
+        reasons.append(f"cripto en el límite del {num(limits.max_crypto * 100, 0)} % de la cartera")
     return reasons
 
 

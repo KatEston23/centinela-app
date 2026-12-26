@@ -11,6 +11,7 @@ from centinela.data.bars import Bars
 from centinela.lab.gates import F8
 from centinela.strategy import schema
 from centinela.strategy.compile import compile_recipe
+from centinela.text import day, num, price
 from centinela.tracking.signals_log import Signal
 
 TOLERANCE = 1e-6
@@ -32,10 +33,10 @@ def review(signal: Signal, bars: Bars, recipe: schema.Recipe) -> list[Check]:
     opening = float(bars.frame["open"].iloc[j])
     scale = opening / signal.entry if signal.entry else 1.0
     checks = [
-        Check("Había señal al cierre", bool(plan.entry[i]), signal.signal_date),
+        Check("Había señal al cierre", bool(plan.entry[i]), day(signal.signal_date)),
         Check("Entrada en la apertura siguiente", j == i + 1 and abs(signal.entry / opening - 1) < TOLERANCE,
-              f"apertura {opening:.4f}, registrada {signal.entry:.4f}"),
-        Check("Stop fijado antes de entrar", 0 < signal.stop < signal.entry, f"{signal.stop:.4f}"),
+              f"apertura {price(opening)}, registrada {price(signal.entry)}"),
+        Check("Stop fijado antes de entrar", 0 < signal.stop < signal.entry, price(signal.stop)),
     ]
     expected = engine.open_position(opening, plan, i)
     checks.append(Check(
@@ -46,7 +47,7 @@ def review(signal: Signal, bars: Bars, recipe: schema.Recipe) -> list[Check]:
     if signal.reason == "stop" and signal.exit is not None and signal.exit_date in days:
         low = float(bars.frame["low"].iloc[days.index(signal.exit_date)])
         checks.append(Check("Salida respetando el stop", low <= signal.exit * scale * (1 + TOLERANCE),
-                            f"salida a {signal.exit:.4f}"))
+                            f"salida a {price(signal.exit)}"))
     return checks
 
 
@@ -54,7 +55,7 @@ def f8(live_r: Sequence[float], *, since: date, today: date, lab_r: Sequence[flo
     """Media en R de las señales en vivo, dentro del rango que da remuestrear las del laboratorio."""
     weeks = (today - since).days / 7
     if weeks < config.min_weeks:
-        return Check("F8", False, f"{weeks:.1f} de {config.min_weeks} semanas de seguimiento")
+        return Check("F8", False, f"{num(weeks, 1)} de {config.min_weeks} semanas de seguimiento")
     if len(live_r) < config.min_trades:
         return Check("F8", False, f"{len(live_r)} de {config.min_trades} señales cerradas")
     if not lab_r:
@@ -63,4 +64,4 @@ def f8(live_r: Sequence[float], *, since: date, today: date, lab_r: Sequence[flo
     samples = rng.choice(np.asarray(lab_r, dtype=float), size=(10_000, len(live_r))).mean(axis=1)
     low, high = np.percentile(samples, [config.low_percentile, config.high_percentile])
     mean = float(np.mean(live_r))
-    return Check("F8", bool(low <= mean <= high), f"media {mean:.2f} R; rango esperado {low:.2f} a {high:.2f} R")
+    return Check("F8", bool(low <= mean <= high), f"media {num(mean)} R; rango esperado {num(float(low))} a {num(float(high))} R")

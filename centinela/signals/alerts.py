@@ -6,6 +6,7 @@ from datetime import date
 import numpy as np
 
 from centinela.data.bars import Bars
+from centinela.text import num
 
 BIG_MOVE = 0.05
 STALE_BUSINESS_DAYS = 2
@@ -27,7 +28,7 @@ def price_alerts(universe: dict[str, Bars], stops: dict[str, float]) -> list[Ale
             out.append(Alert("stop", symbol, f"{symbol} cerró en o bajo su stop"))
         if len(close) > 1 and abs(change := close[-1] / close[-2] - 1) >= BIG_MOVE:
             word = "subió" if change > 0 else "cayó"
-            out.append(Alert("move", symbol, f"{symbol} {word} un {abs(change) * 100:.1f} % en la última vela"))
+            out.append(Alert("move", symbol, f"{symbol} {word} un {num(abs(change) * 100, 1)} % en la última vela"))
     return out
 
 

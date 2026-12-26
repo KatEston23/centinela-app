@@ -23,6 +23,7 @@ from centinela.risk.sizing import RiskAllocator
 from centinela.strategy import schema
 from centinela.strategy.blocks import Params
 from centinela.strategy.compile import SignalPlan, base_params, compile_recipe, variants
+from centinela.text import num
 
 GateId = Literal["F0", "F1", "F2", "F3", "F4", "F5", "F6", "F7"]
 ORDER: tuple[GateId, ...] = ("F0", "F1", "F2", "F3", "F4", "F5", "F6", "F7")
@@ -171,7 +172,7 @@ class Lab:
         expectancy, factor = metrics.expectancy(r), metrics.profit_factor(r)
         ok = len(r) >= config.f1.min_trades and expectancy > 0 and factor >= config.f1.min_profit_factor
         if not result.add(
-            "F1", ok, f"{len(r)} operaciones, esperanza {pct(expectancy)}, factor de beneficio {factor:.2f}",
+            "F1", ok, f"{len(r)} operaciones, esperanza {pct(expectancy)}, factor de beneficio {num(factor)}",
             trades=len(r), expectancy=expectancy, profit_factor=factor,
             gross_expectancy=metrics.expectancy([t.gross_return for t in train]),
         ):
@@ -190,7 +191,7 @@ class Lab:
 
         r = net(self.seen(plans, self.stressed))
         if not result.add("F3", metrics.expectancy(r) > 0,
-                          f"Con costes x{config.f3.cost_factor:g} y sin gratuitas: esperanza {pct(metrics.expectancy(r))}",
+                          f"Con costes x{num(config.f3.cost_factor, 0)} y sin gratuitas: esperanza {pct(metrics.expectancy(r))}",
                           expectancy=metrics.expectancy(r)):
             return
 
@@ -216,7 +217,7 @@ class Lab:
         trials = self.registry.trial_sharpes()
         dsr = luck.deflated_sharpe(net([t for g in groups for t in g[2]]), trials)
         if not result.add("F5", p < config.f5.max_p and dsr >= config.f5.min_dsr,
-                          f"p = {p:.3f} frente al azar; Sharpe deflactado {dsr:.2f} con {len(trials)} pruebas",
+                          f"p = {num(p, 3)} frente al azar; Sharpe deflactado {num(dsr)} con {len(trials)} pruebas",
                           p_value=p, deflated_sharpe=dsr, trials=len(trials)):
             return
 
@@ -246,7 +247,7 @@ class Lab:
         unseen = self.run_partition(plans, "validation", self.costs) + self.run_partition(plans, "holdout", self.costs)
         mine = metrics.return_over_drawdown(self.curve(unseen, since).equity)
         theirs = metrics.return_over_drawdown(self.buy_and_hold(self.symbols(recipe), since)[1])
-        result.add("F7", mine > theirs, f"Rentabilidad/caída {mine:.2f} frente a {theirs:.2f} de comprar y mantener",
+        result.add("F7", mine > theirs, f"Rentabilidad/caída {num(mine)} frente a {num(theirs)} de comprar y mantener",
                    strategy=mine, benchmark=theirs)
 
     # ── Apoyo ───────────────────────────────────────────────────────────────
