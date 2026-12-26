@@ -5,6 +5,7 @@ port de `trader-scanner` (Jakeschincariol/day-trader-skill, MIT). Una detección
 validada: solo dice que el gráfico cumple una regla.
 """
 
+from collections.abc import Callable
 from dataclasses import dataclass
 from typing import Any, Literal
 
@@ -118,9 +119,12 @@ def evaluate(
             return "block", "; ".join(reasons)
         return "pass", f"stop a un {num((last - stop) / last * 100, 1)} % ({num(STOP_ATR, 0)} ATR)"
 
+    def news() -> tuple[State, str]:
+        return _news_block(note)
+
     stages = [Stage("detected", "Detectada", "pass", ", ".join(found))]
     blocked = False
-    checks = (trend, liquidity, lambda: _news_block(note), risk)
+    checks: tuple[Callable[[], tuple[State, str]], ...] = (trend, liquidity, news, risk)
     for (stage_id, label), check in zip(STAGES[1:-1], checks, strict=True):
         if blocked:
             stages.append(Stage(stage_id, label, "skipped", "no se evalúa"))
