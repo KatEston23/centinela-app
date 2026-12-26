@@ -11,6 +11,7 @@ El plan de la v2 está en `PLAN.md`. Léelo entero antes de tocar código.
 5. **Todo experimento se registra**, también los que fallan. El registro solo crece.
 6. **No se debilita un test ni un umbral para que algo pase.** Si una estrategia muere, muere. Cero supervivientes es un resultado válido.
 7. **La v1 sigue en producción** (`engine/`, `web/*.html|js|css`, `ai/`, `.github/workflows/centinela.yml|regime.yml`, ramas `main` y `gh-pages`). No se modifica hasta la fase 9, que requiere el sí del usuario.
+   Esto limita el desarrollo de la v2, no el funcionamiento de la v1: sus workflows y la rutina de noticias siguen escribiendo en `main` (`ai/notes.json`) como siempre.
 
 ## Convenciones
 - Python 3.12, tipado estricto; TypeScript en `app/`. Textos de interfaz en español; identificadores en inglés.
