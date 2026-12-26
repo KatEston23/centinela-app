@@ -1,8 +1,7 @@
 # Estado de Centinela v2
 
-**Fases 0 a 8 (incluida la 7b) terminadas. La 9 está preparada, sin activar: ver `docs-v2/fase9/`.**
-El PR hacia `main` incluye solo el ensayo de migración (manual, no escribe nada).
-La v1 sigue como estaba; no hay PR, ni despliegue, ni avisos.
+**Fases 0 a 8 terminadas y fusionadas en `main`. La 9, preparada y sin activar: la parte privada de la v2 irá en el
+repositorio privado `centinela` (ver `docs-v2/fase9/README.md`).** El ensayo de migración con el estado real salió bien.
 
 ## Qué funciona
 - **Datos:** Yahoo con reintentos, control de calidad y caché.
@@ -19,11 +18,9 @@ La v1 sigue como estaba; no hay PR, ni despliegue, ni avisos.
 - F8 con señales reales: no hay ninguna estrategia en seguimiento.
 
 ## Qué falta (requiere tu sí)
-- Activar la fase 9 siguiendo `docs-v2/fase9/README.md`: ensayo, semana en paralelo y sustitución.
-- Los avisos al móvil están programados y probados con datos inventados; **no en un móvil real**. Faltan otras
-  funciones de la v1 (tabla en ese manual).
-- Las decisiones tomadas en la app se guardan solo en el dispositivo.
-- Encender GitHub Pages y ajustar la rutina de noticias.
+- Crear los secretos en `centinela`, fusionar este cambio y activar la plantilla privada (manual de la fase 9).
+- Decidir dónde se ve la app: GitHub Pages está apagado a propósito.
+- Las decisiones tomadas en la app se guardan solo en el dispositivo; faltan funciones de la v1.
 
 ## Cómo ejecutarlo
 ```bash

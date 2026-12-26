@@ -26,7 +26,7 @@ def test_import_build_and_keep_private(tmp_path: Path) -> None:
     env = {"CENTINELA_KEY": KEY}
     done = runner.invoke(app, ["portfolio", "--statement", str(tmp_path / "x.csv"), "--state", str(state)], env=env)
     assert done.exit_code == 0, done.output
-    assert "1 movimientos" in done.output and "400" not in done.output
+    assert "estado guardado" in done.output and "400" not in done.output
     args = ["build-state", "--input", str(state), "--output", str(out), "--data", str(data),
             "--signals", str(tmp_path / "none.json")]
     for _ in range(2):

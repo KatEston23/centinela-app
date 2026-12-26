@@ -1,0 +1,157 @@
+# Plantilla para el repositorio PRIVADO. No se ejecuta mientras esté fuera de .github/workflows/.
+# Cada 2 horas: Drive, Revolut X, cartera, seguimiento y avisos. Sus registros solo los ves tú.
+# Al público solo salen el estado cifrado y los ficheros de mercado (rama v2-datos).
+# __COMMIT__ es el commit de centinela-app cuyo código se ejecuta: nunca una rama.
+name: v2 privado
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      codigo:
+        description: "Código de alta de avisos que muestra la app (opcional)"
+        required: false
+
+permissions:
+  contents: write # solo para la rama v2-estado de este repositorio
+
+concurrency:
+  group: v2-privado
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5 # tope de gasto: 12 pasadas al día x 5 min como mucho
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: privado
+
+      - name: Código (commit fijado)
+        uses: actions/checkout@v4
+        with:
+          repository: KatEston23/centinela-app
+          ref: __COMMIT__
+          path: app
+          persist-credentials: false
+
+      - name: Datos públicos al día (noticias y laboratorio), sin código
+        uses: actions/checkout@v4
+        with:
+          repository: KatEston23/centinela-app
+          ref: main
+          path: datos
+          persist-credentials: false
+          sparse-checkout: |
+            ai
+            lab
+
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --locked --no-dev
+
+      - name: Preparar datos
+        run: |
+          mkdir -p ai lab build
+          cp -r ../datos/ai/. ai/
+          cp -r ../datos/lab/. lab/
+          uv run --no-dev centinela deploy fetch --repo ../privado --branch v2-estado --into build/prev
+          if [ -f build/prev/signals.json ]; then cp build/prev/signals.json lab/signals.json; fi
+
+      - name: Estado de partida
+        env:
+          CENTINELA_KEY: ${{ secrets.PWA_KEY }}
+          CENTINELA_KEY_NEW: ${{ secrets.PWA_KEY_NEW }}
+          SUSTITUYE: ${{ vars.SUSTITUYE_V1 }}
+        run: |
+          # Mientras la v1 siga viva manda su estado; cuando SUSTITUYE_V1 sea "true", solo el de la v2
+          if [ "$SUSTITUYE" = "true" ]; then
+            cp build/prev/data.enc.json build/state.enc.json
+          else
+            uv run --no-dev centinela deploy fetch --branch gh-pages --into build/v1 --require
+            uv run --no-dev centinela deploy compose --v1 build/v1/data.enc.json \
+              --previous build/prev/data.enc.json --output build/state.enc.json
+          fi
+
+      - name: Llaves de Revolut X
+        env:
+          REVX_API_KEY: ${{ secrets.REVX_API_KEY }}
+          REVX_PRIVATE_KEY: ${{ secrets.REVX_PRIVATE_KEY }}
+          REVOLUTX_CONFIG_DIR: /tmp/revolut-x
+        run: |
+          if [ -z "$REVX_API_KEY" ]; then exit 0; fi
+          npm install -g --silent @revolut/revolut-x-cli@1.0.54
+          mkdir -p "$REVOLUTX_CONFIG_DIR" && chmod 700 "$REVOLUTX_CONFIG_DIR"
+          printf '%s\n' "$REVX_PRIVATE_KEY" > "$REVOLUTX_CONFIG_DIR/private.pem"
+          chmod 600 "$REVOLUTX_CONFIG_DIR/private.pem"
+          node -e 'const fs=require("fs"),d=process.env.REVOLUTX_CONFIG_DIR;fs.writeFileSync(d+"/config.json",JSON.stringify({api_key:process.env.REVX_API_KEY,private_key_path:d+"/private.pem"}));fs.chmodSync(d+"/config.json",0o600)'
+          echo "REVX=--revx" >> "$GITHUB_ENV"
+
+      - name: Revolut X (solo lectura)
+        if: env.REVX != ''
+        env:
+          CENTINELA_KEY: ${{ secrets.PWA_KEY }}
+          CENTINELA_KEY_NEW: ${{ secrets.PWA_KEY_NEW }}
+          REVOLUTX_CONFIG_DIR: /tmp/revolut-x
+        run: uv run --no-dev centinela portfolio --revx --fetch --state build/state.enc.json
+
+      - name: Drive (solo lectura)
+        env:
+          CENTINELA_KEY: ${{ secrets.PWA_KEY }}
+          CENTINELA_KEY_NEW: ${{ secrets.PWA_KEY_NEW }}
+          DRIVE_BRIDGE_URL: ${{ secrets.DRIVE_BRIDGE_URL }}
+          DRIVE_BRIDGE_KEY: ${{ secrets.DRIVE_BRIDGE_KEY }}
+        run: uv run --no-dev centinela drive --state build/state.enc.json || echo "Drive - se conserva lo último"
+
+      - name: Mercado y seguimiento (datos públicos)
+        run: |
+          uv run --no-dev centinela scan --fetch
+          uv run --no-dev centinela track
+
+      - name: Cartera
+        env:
+          CENTINELA_KEY: ${{ secrets.PWA_KEY }}
+          CENTINELA_KEY_NEW: ${{ secrets.PWA_KEY_NEW }}
+        run: uv run --no-dev centinela build-state --fetch --input build/state.enc.json --output build/new/data.enc.json
+
+      - name: Alta de avisos
+        if: inputs.codigo != ''
+        env:
+          CENTINELA_KEY: ${{ secrets.PWA_KEY }}
+          CENTINELA_KEY_NEW: ${{ secrets.PWA_KEY_NEW }}
+          PUSH_CODE: ${{ inputs.codigo }} # por variable, nunca dentro de una orden
+        run: uv run --no-dev centinela push-add --state build/new/data.enc.json
+
+      - name: Avisos
+        env:
+          CENTINELA_KEY: ${{ secrets.PWA_KEY }}
+          CENTINELA_KEY_NEW: ${{ secrets.PWA_KEY_NEW }}
+          VAPID_JWK: ${{ secrets.VAPID_JWK }}
+          SUSTITUYE: ${{ vars.SUSTITUYE_V1 }}
+        run: |
+          extra=""
+          if [ "$SUSTITUYE" = "true" ]; then extra="--include-v1"; fi
+          uv run --no-dev centinela notify --fetch $extra --state build/new/data.enc.json \
+            --signals lab/signals.json || echo "avisos - se reintentará"
+
+      - name: Guardar el estado aquí
+        run: |
+          cp lab/signals.json build/new/signals.json
+          uv run --no-dev centinela deploy save --repo ../privado --branch v2-estado --from build/new --read-as build/prev
+
+      - name: Publicar cifrado en el repositorio público
+        env:
+          APP_DEPLOY_KEY: ${{ secrets.APP_DEPLOY_KEY }}
+        run: |
+          printf '%s\n' "$APP_DEPLOY_KEY" > "$RUNNER_TEMP/app_key" && chmod 600 "$RUNNER_TEMP/app_key"
+          export GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/app_key -o User=git -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"
+          uv run --no-dev centinela deploy publish --state build/new/data.enc.json \
+            --url ssh://github.com/KatEston23/centinela-app.git
+
+      - name: Limpiar claves
+        if: always()
+        run: rm -rf /tmp/revolut-x "$RUNNER_TEMP/app_key"

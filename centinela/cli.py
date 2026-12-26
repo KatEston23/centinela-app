@@ -157,7 +157,7 @@ def portfolio(
     data: Annotated[Path, typer.Option(help="Caché de velas")] = CACHE,
     new_key: NewKeyOption = "",
 ) -> None:
-    """Importa extractos al estado cifrado. Por pantalla solo salen recuentos, nunca importes."""
+    """Importa extractos al estado cifrado. Por pantalla no sale ningún dato de la cartera."""
     with quiet():
         try:
             current = publish.read(state, keys(key, new_key)) if state.exists() else state_schema.State()
@@ -184,7 +184,7 @@ def portfolio(
             publish.publish(new, state, keys(key, new_key), allow_empty=True)
         except (publish.PublishError, revolut_csv.StatementError, OSError) as error:
             raise fail(str(error)) from error
-        typer.echo(f"estado guardado: {new.movement_count()} movimientos")
+        typer.echo("estado guardado")
 
 
 

@@ -70,7 +70,7 @@ export function PushCard({ state, seal }: { state: PrivateState; seal: (value: u
             <>
               <label class="small" for="push-code">Código de alta</label>
               <textarea id="push-code" readOnly rows={4} value={code} onFocus={(e) => e.currentTarget.select()} />
-              <p class="muted small">Cópialo y pégalo en GitHub → Actions → «v2 alta de avisos» → Run workflow. Va cifrado con tu clave.</p>
+              <p class="muted small">Cópialo y pégalo en tu repositorio privado → Actions → «v2 privado» → Run workflow. Va cifrado con tu clave.</p>
               <div class="buttons"><button class="primary" onClick={() => void copy()}>Copiar código</button></div>
             </>
           )}

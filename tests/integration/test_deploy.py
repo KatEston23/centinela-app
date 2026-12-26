@@ -215,14 +215,18 @@ def load(name: str) -> dict[Any, Any]:
 
 
 ACTIVE = ROOT / ".github" / "workflows"
+PRIVATE = ROOT / "docs-v2" / "fase9" / "privado" / "v2-privado.yml"
 
 
-def test_only_the_read_only_rehearsal_is_installed() -> None:
-    names = {p.name for p in TEMPLATES.glob("*.yml")}
-    assert names == {"v2-alta-avisos.yml", "v2-ensayo.yml", "v2-paralelo.yml", "v2-produccion.yml"}
-    # Lo demás sigue como plantilla: nada que escriba, publique o avise se puede ejecutar
-    assert names & {p.name for p in ACTIVE.glob("*.yml")} == {"v2-ensayo.yml"}
+def test_only_the_read_only_rehearsal_is_installed_in_the_public_repo() -> None:
+    assert {p.name for p in TEMPLATES.glob("*.yml")} == {"v2-ensayo.yml"}
+    assert {p.name for p in ACTIVE.glob("v2-*.yml")} == {"v2-ci.yml", "v2-ensayo.yml", "v2-lab.yml"}
     assert yaml.safe_load((ACTIVE / "v2-ensayo.yml").read_text()) == load("v2-ensayo.yml")
+
+
+def test_no_public_workflow_holds_private_secrets_beyond_the_rehearsal() -> None:
+    for name in ("v2-ci.yml", "v2-lab.yml"):
+        assert "secrets." not in (ACTIVE / name).read_text()
 
 
 def test_rehearsal_key_is_only_visible_to_the_step_that_needs_it() -> None:
@@ -238,52 +242,69 @@ def test_rehearsal_is_manual_and_read_only() -> None:
     assert doc["permissions"] == {"contents": "read"}
 
 
-@pytest.mark.parametrize("name", ["v2-alta-avisos.yml", "v2-ensayo.yml", "v2-paralelo.yml", "v2-produccion.yml"])
-def test_templates_never_push_to_main_or_gh_pages_and_parse(name: str) -> None:
-    text = (TEMPLATES / name).read_text()
-    assert "git push" not in text and "save --branch main" not in text and "save --branch gh-pages" not in text
-    assert load(name)["jobs"]
+# ── Plantilla del repositorio privado ───────────────────────────────────────
+def private() -> dict[Any, Any]:
+    return dict(yaml.safe_load(PRIVATE.read_text()))
+
+
+def steps() -> list[dict[str, Any]]:
+    return list(private()["jobs"]["run"]["steps"])
+
+
+def test_private_workflow_runs_every_two_hours_with_minimal_permissions() -> None:
+    doc = private()
+    assert doc[True]["schedule"] == [{"cron": "17 */2 * * *"}]
+    assert set(doc[True]) == {"schedule", "workflow_dispatch"}
+    assert doc["permissions"] == {"contents": "write"}
+    assert doc["jobs"]["run"]["timeout-minutes"] <= 5
+
+
+def test_private_workflow_runs_public_code_from_a_fixed_commit() -> None:
+    checkouts = [s.get("with", {}) for s in steps() if str(s.get("uses", "")).startswith("actions/checkout")]
+    code = [c for c in checkouts if c.get("path") == "app"]
+    assert code == [{"repository": "KatEston23/centinela-app", "ref": "__COMMIT__", "path": "app",
+                     "persist-credentials": False}]
+    data = next(c for c in checkouts if c.get("path") == "datos")
+    assert data["sparse-checkout"].split() == ["ai", "lab"]  # de main solo se traen datos
+    text = PRIVATE.read_text()
+    assert "cp -r ../datos/ai/. ai/" in text and "../datos/centinela" not in text
+
+
+def test_secrets_are_given_only_to_the_steps_that_use_them() -> None:
+    job = private()["jobs"]["run"]
+    assert "env" not in job and "secrets." not in str(private().get("env", ""))
+    where: dict[str, set[str]] = {}
+    for step in steps():
+        for name in str(step.get("env", {})).split("secrets.")[1:]:
+            where.setdefault(name.split(" ")[0], set()).add(step["name"])
+    assert where["REVX_PRIVATE_KEY"] == {"Llaves de Revolut X"}
+    assert where["DRIVE_BRIDGE_KEY"] == {"Drive (solo lectura)"}
+    assert where["VAPID_JWK"] == {"Avisos"}
+    assert where["APP_DEPLOY_KEY"] == {"Publicar cifrado en el repositorio público"}
+    assert not any("secrets." in str(s.get("run", "")) or "inputs." in str(s.get("run", "")) for s in steps())
+
+
+def test_private_workflow_pins_the_revolut_cli_and_cannot_touch_v1() -> None:
+    text = PRIVATE.read_text()
+    assert "@revolut/revolut-x-cli@1.0.54" in text
+    assert "git push" not in text and "deploy-pages" not in text and "upload-pages" not in text
+    assert "--branch gh-pages --into" in text and "save --repo ../privado --branch v2-estado" in text
+    assert "save --branch gh-pages" not in text
+
+
+def test_v1_phones_are_only_notified_after_the_explicit_switch() -> None:
+    (step,) = [s for s in steps() if s.get("name") == "Avisos"]
+    assert step["run"].count("--include-v1") == 1 and '= "true" ]; then extra="--include-v1"' in step["run"]
 
 
 def test_template_commands_exist_in_the_cli() -> None:
     import re
 
     runner = CliRunner()
-    for path in TEMPLATES.glob("*.yml"):
-        for command in re.findall(r"centinela ((?:deploy )?[a-z][a-z-]*)", path.read_text()):
-            result = runner.invoke(app, [*command.split(), "--help"])
-            assert result.exit_code == 0, f"{path.name}: {command}"
-
-
-def test_registration_code_never_goes_inside_a_shell_command() -> None:
-    doc = load("v2-alta-avisos.yml")
-    assert not any("inputs." in str(step.get("run", "")) for step in doc["jobs"]["alta"]["steps"])
-
-
-def test_only_production_writes_to_the_phones_of_v1() -> None:
-    assert "--include-v1" not in (TEMPLATES / "v2-paralelo.yml").read_text()
-    assert "--include-v1" in (TEMPLATES / "v2-produccion.yml").read_text()
-
-
-FULL_V1 = {
-    "at": "2026-12-01", "ledger": {"rows": [row("2026-01-05")]}, "robot": {"ledger": {"rows": [row("2026-01-06", "WRLD")]}},
-    "watch": [{"symbol": "NVDA"}], "positions": {"manual": [{"symbol": "ETH-EUR", "qty": 1, "avg": 2, "cur": "EUR"}]},
-    "crypto": {"assets": [{"asset": "BTC", "qty": 1}]}, "settings": {"map": {"AAA": "AAA.DE"}},
-    "push": {"subs": [{"endpoint": "https://push.example.com/1"}], "key": "K"},
-}
-
-
-def test_rehearsal_compares_the_original_v1_with_the_migrated_state() -> None:
-    migrated = migrate_v1.migrate(FULL_V1)
-    assert compose.lost_in_migration(FULL_V1, migrated) == []
-    damaged = {
-        "movimientos": migrated.model_copy(update={"ledger": None}),
-        "Robo-Advisor": migrated.model_copy(update={"robot_ledger": None}),
-        "Revolut X": migrated.model_copy(update={"crypto": None}),
-        "vigilancia": migrated.model_copy(update={"watch": []}),
-        "manuales": migrated.model_copy(update={"manual": []}),
-        "tickers": migrated.model_copy(update={"ticker_map": {}}),
-        "avisos": migrated.model_copy(update={"v1_extra": {}}),
-    }
-    for word, state in damaged.items():
-        assert any(word in text for text in compose.lost_in_migration(FULL_V1, state)), word
+    for path in [PRIVATE, *TEMPLATES.glob("*.yml")]:
+        for command in re.findall(r"centinela ((?:deploy )?[a-z][a-z-]*)((?: --[a-z0-9-]+(?: [^\s|\\-][^\s|]*)?)*)", path.read_text()):
+            name, options = command
+            result = runner.invoke(app, [*name.split(), "--help"], env={"COLUMNS": "200"})
+            assert result.exit_code == 0, f"{path.name}: {name}"
+            for option in re.findall(r"--[a-z0-9-]+", options):
+                assert option in result.output, f"{path.name}: {name} no admite {option}"

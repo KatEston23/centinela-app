@@ -51,8 +51,7 @@ def publish(state: State, path: Path, passphrase: Keys, *, allow_empty: bool = F
     if source.exists():
         old = read(source, passphrase)
         if state.movement_count() < old.movement_count():
-            raise PublishError(f"el nuevo estado tiene menos movimientos ({state.movement_count()} frente a "
-                               f"{old.movement_count()}); no publico")
+            raise PublishError("el nuevo estado tiene menos movimientos que el anterior; no publico")
     elif not allow_empty:
         raise PublishError("no hay estado anterior; empieza de cero solo con --allow-empty")
     first = passphrase if isinstance(passphrase, str) else next(iter(passphrase), "")
