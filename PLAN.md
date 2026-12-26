@@ -104,7 +104,7 @@ Descarga con reintentos y espera creciente, caché Parquet, ajuste por *splits* 
 
 ### Fase 2 · Indicadores y recetas
 Indicadores causales y esquema YAML cerrado: entrada, filtros, salida (stop, objetivo, stop dinámico, tiempo) y parámetros con rango.
-- [ ] Valores de referencia calculados a mano · [ ] **prueba de futuro** (hypothesis): cambiar las velas posteriores a `i` no altera nada hasta `i`, para cada bloque · [ ] receta con campo desconocido, sin stop o con > 4 parámetros → rechazada · [ ] no se ejecuta código desde YAML
+- [x] Valores de referencia calculados a mano · [x] **prueba de futuro** (hypothesis): cambiar las velas posteriores a `i` no altera nada hasta `i`, para cada bloque · [x] receta con campo desconocido, sin stop o con > 4 parámetros → rechazada · [x] no se ejecuta código desde YAML
 
 ### Fase 3 · Motor de pruebas
 Motor A y motor B escritos por separado: B no importa nada de A.

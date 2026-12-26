@@ -1,0 +1,4 @@
+title: "Sobreventa corta en tendencia"
+source: "RSI de 2 periodos, popularizado por Larry Connors"
+rule: "Sobre la media de 200, comprar con RSI(2) < 10 y salir en 5 velas."
+strategy: rsi2_trend

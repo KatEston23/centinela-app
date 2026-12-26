@@ -1,0 +1,4 @@
+title: "Compresión de volatilidad"
+source: "Bollinger squeeze"
+rule: "Tras anchura de bandas en el 20 % más bajo, comprar al cerrar sobre la banda alta."
+strategy: vol_squeeze

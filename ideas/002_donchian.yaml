@@ -1,0 +1,4 @@
+title: "Ruptura de máximos de 20 días"
+source: "Canal de Donchian, sistema de las tortugas; escáner de trader-scanner (MIT)"
+rule: "Comprar al cerrar sobre el máximo de 20 velas estando sobre la media de 200."
+strategy: donchian_20
