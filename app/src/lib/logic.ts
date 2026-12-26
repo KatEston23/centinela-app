@@ -62,4 +62,11 @@ export function monthlyGrid(monthly: Record<string, number>): { year: string; mo
   return [...years.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([year, months]) => ({ year, months }));
 }
 
+export const OLD_STATEMENT_DAYS = 14;
+
+export function statementAge(date: string, now: Date): { days: number; old: boolean } {
+  const days = Math.floor((Date.parse(`${now.toISOString().slice(0, 10)}T00:00:00Z`) - Date.parse(`${date}T00:00:00Z`)) / 86_400_000);
+  return { days, old: days > OLD_STATEMENT_DAYS };
+}
+
 export const EXIT_REASONS: Record<string, string> = { stop: "Stop", target: "Objetivo", time: "Tiempo", end: "Fin de datos" };

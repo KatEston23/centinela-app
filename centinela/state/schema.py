@@ -24,6 +24,7 @@ class Ledger(Model):
     rows: list[Row]
     file_name: str | None = None
     imported_at: str | None = None
+    modified_at: str | None = None  # fecha del fichero de origen
 
 
 class State(Model):
@@ -38,6 +39,8 @@ class State(Model):
     equity_history: dict[str, float] = Field(default_factory=dict)  # fecha → patrimonio en EUR
     signal_choices: dict[str, str] = Field(default_factory=dict)  # respuestas a enlaces ambiguos
     portfolio: dict[str, Any] | None = None  # calculado al publicar
+    pnl: dict[str, Any] | None = None  # extracto de ganancias y pérdidas, para contrastar
+    drive: dict[str, Any] | None = None  # marcas de la sincronización
     v1_extra: dict[str, Any] = Field(default_factory=dict)
 
     def movement_count(self) -> int:

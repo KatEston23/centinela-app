@@ -26,3 +26,4 @@ def test_demo_exercises_every_screen(tmp_path: Path) -> None:
     portfolio = documents["state"]["portfolio"]
     assert portfolio["positions"] and portfolio["robot"] and portfolio["unpriced"] == []
     assert portfolio["matches"]["linked"] and portfolio["matches"]["ambiguous"]
+    assert portfolio["statement_date"] == "2026-12-20" and portfolio["realized"][0]["closed"]

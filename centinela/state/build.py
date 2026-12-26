@@ -3,8 +3,10 @@
 from dataclasses import asdict, dataclass
 from typing import Any
 
-from centinela.portfolio import holdings
+from centinela.portfolio import holdings, realized
 from centinela.portfolio.revolut_csv import rows_from_dicts
+from centinela.portfolio.revolut_pnl import Sell
+from centinela.portfolio.robo import ROBO_MAP
 from centinela.risk import limits as risk_limits
 from centinela.risk.money import Money, Rates
 from centinela.state.schema import State
@@ -12,6 +14,12 @@ from centinela.tracking import match_real
 from centinela.tracking.signals_log import Signal
 
 HISTORY_DAYS = 800
+
+
+def symbol_map(state: State) -> dict[str, str]:
+    """Ticker de Revolut → símbolo de cotización."""
+    saved = (state.v1_extra.get("robot") or {}).get("map") or {}
+    return {**ROBO_MAP, **saved, **state.ticker_map}
 
 
 @dataclass(frozen=True)
@@ -70,7 +78,11 @@ def value(
     robot: dict[str, Any] | None = None
     if state.robot_ledger:
         rows = rows_from_dicts(r.model_dump() for r in state.robot_ledger.rows)
-        prices = {s: eur for s, q in quotes.items() if (eur := euros(q.price, q.currency)) is not None}
+        prices: dict[str, float] = {}
+        for h in holdings.holdings_from_ledger(rows, symbol_map(state)):
+            quote = quotes.get(h.quote)
+            if quote and (eur := euros(quote.price, quote.currency)) is not None:
+                prices[h.symbol] = eur
         robot = holdings.robot_summary(rows, prices, {})
         unpriced += robot["unpriced"]
 
@@ -92,7 +104,22 @@ def value(
         rows = rows_from_dicts(r.model_dump() for r in state.ledger.rows)
         matches = asdict(match_real.link(signals, rows, state.ticker_map, choices=state.signal_choices))
 
+    results: list[dict[str, Any]] = []
+    warnings: list[str] = []
+    withheld: dict[str, float] = {}
+    if state.ledger:
+        rows = rows_from_dicts(r.model_dump() for r in state.ledger.rows)
+        results = [asdict(x) for x in realized.results(rows)]
+        if state.pnl:
+            warnings = realized.contrast(rows, [Sell(**x) for x in state.pnl["sells"]])
+    for line in (state.pnl or {}).get("income", []):
+        withheld[line["currency"]] = withheld.get(line["currency"], 0.0) + line["withholding"]
+    imported = state.ledger and (state.ledger.modified_at or state.ledger.imported_at)
+
     return {
+        "realized": results, "warnings": warnings, "statement_date": imported[:10] if imported else None,
+        "withholding": [{"currency": k, "amount": round(v, 2)} for k, v in sorted(withheld.items())],
+        "drive_error": (state.drive or {}).get("error"),
         "at": today, "total_eur": total, "crypto_eur": crypto_eur, "positions": positions, "robot": robot,
         "unpriced": unpriced, "peak_eur": peak, "drawdown": drawdown,
         "braked": drawdown >= limits.drawdown_brake - 1e-9,

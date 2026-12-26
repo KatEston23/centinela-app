@@ -135,11 +135,11 @@ Revolut no ofrece API de Invest para particulares; la única vía son los CSV. E
 - **Comisiones:** el extracto no trae columna; van dentro del total. Compra: `total − cantidad × precio`; venta: al revés. El precio viene redondeado a 2 decimales, así que una diferencia ≤ `cantidad × 0,005` no es comisión.
 - **Resultado realizado:** debe incluir posiciones ya cerradas y distinguir bruto y neto de comisiones.
 
-- [ ] Lee ambos formatos (es/en, con espacios al final y líneas vacías) · [ ] comisión de compra, de venta y falsa comisión por redondeo · [ ] posición cerrada → su resultado no se pierde · [ ] resultado bruto = P&L, ± 0,02 por línea; si no cuadra, aviso visible · [ ] varios lotes vendidos a la vez · [ ] extracto con menos movimientos o más antiguo → no sustituye al actual · [ ] dos ejecuciones no duplican · [ ] puente caído o respuesta inválida → se conserva lo último y se marca la fecha · [ ] la URL y la clave no aparecen en errores ni logs · [ ] la app muestra la fecha del último extracto y avisa si tiene más de 14 días
+- [x] Lee ambos formatos (es/en, con espacios al final y líneas vacías) · [x] comisión de compra, de venta y falsa comisión por redondeo · [x] posición cerrada → su resultado no se pierde · [x] resultado bruto = P&L, ± 0,02 por línea; si no cuadra, aviso visible · [x] varios lotes vendidos a la vez · [x] extracto con menos movimientos o más antiguo → no sustituye al actual · [x] dos ejecuciones no duplican · [x] puente caído o respuesta inválida → se conserva lo último y se marca la fecha · [x] la URL y la clave no aparecen en errores ni logs · [x] la app muestra la fecha del último extracto y avisa si tiene más de 14 días
 
 ### Fase 8 · App
 PWA estática, estado descifrado en el dispositivo y modo demostración con datos sintéticos.
-- [ ] Vitest en lógica y formatos (es-ES) · [ ] Playwright a 390×844 y 1280×800: desbloqueo, clave errónea, 5 pantallas, decisión, revisión, vacío, error y sin conexión · [ ] sin desplazamiento horizontal ni errores en consola · [ ] axe sin fallos graves · [ ] sin peticiones a terceros · [ ] capturas en `docs-v2/screenshots/`
+- [x] Vitest en lógica y formatos (es-ES) · [x] Playwright a 390×844 y 1280×800: desbloqueo, clave errónea, 5 pantallas, decisión, revisión, vacío, error y sin conexión · [x] sin desplazamiento horizontal ni errores en consola · [x] axe sin fallos graves · [x] sin peticiones a terceros · [x] capturas en `docs-v2/screenshots/`
 
 ### Fase 9 · Cambio a producción — **PARAR Y PEDIR EL SÍ DEL USUARIO**
 Preparar, sin ejecutar: PR, migración real en Actions con copia previa del estado, una semana de v1 y v2 en paralelo, adaptar la rutina de noticias, retirar la v1 y vuelta atrás documentada.

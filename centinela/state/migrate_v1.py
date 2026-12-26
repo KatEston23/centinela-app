@@ -25,7 +25,8 @@ def _ledger(value: Any) -> dict[str, Any] | None:
     if not value:
         return None
     return {"rows": value.get("rows") or [], "file_name": value.get("fileName"),
-            "imported_at": value.get("importedAt")}
+            "imported_at": value.get("importedAt"),
+            "modified_at": value.get("driveModifiedTime")}
 
 
 def migrate(state: Any) -> State:

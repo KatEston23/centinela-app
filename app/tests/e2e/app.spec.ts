@@ -16,6 +16,23 @@ test("desbloqueo con clave errónea y correcta", async ({ page }) => {
   expect(await page.evaluate(() => JSON.stringify(localStorage))).not.toContain("INITECH");
 });
 
+test("la cartera enseña la fecha del extracto y lo ya realizado", async ({ page }) => {
+  await openDemo(page);
+  await go(page, "cartera");
+  await expect(page.getByText(/Último extracto: 20 dic 2026/)).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Resultado ya realizado" })).toBeVisible();
+});
+
+test("un extracto de hace más de 14 días avisa", async ({ page }) => {
+  await servePrivate(page);
+  await page.clock.setFixedTime(new Date("2027-01-15T12:00:00Z"));
+  await page.goto("./");
+  await page.getByLabel("Clave").fill(KEY);
+  await page.getByRole("button", { name: "Desbloquear" }).click();
+  await go(page, "cartera");
+  await expect(page.getByText(/tiene más de 14 días/)).toBeVisible();
+});
+
 test("sin datos privados publicados lo dice", async ({ page, watch }) => {
   watch.allow.push(/404/);
   await page.route("**/data.enc.json", (route) => route.fulfill({ status: 404, body: "no" }));

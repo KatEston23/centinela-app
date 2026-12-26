@@ -1,6 +1,7 @@
 import type { Context } from "../app";
 import { Card, Empty, Pill, Stat, toneOf } from "../components/ui";
 import { amount, day, number, percent } from "../lib/format";
+import { statementAge } from "../lib/logic";
 
 function Bars({ groups }: { groups: { name: string; weight: number }[] }) {
   return (
@@ -55,6 +56,15 @@ export function Wallet({ state, mode }: Context) {
         {portfolio.unpriced.length > 0 && <p class="banner warn">Sin precio: {portfolio.unpriced.join(", ")}. El total está incompleto.</p>}
       </Card>
 
+      {portfolio.statement_date && (
+        <p class={`banner ${statementAge(portfolio.statement_date, new Date()).old && mode !== "demo" ? "warn" : ""}`}>
+          Último extracto: {day(portfolio.statement_date)}
+          {statementAge(portfolio.statement_date, new Date()).old && mode !== "demo" ? " · tiene más de 14 días: sube uno nuevo a Drive." : "."}
+        </p>
+      )}
+      {portfolio.drive_error && <p class="banner warn">No se pudo leer Drive: se muestra lo último que se trajo.</p>}
+      {(portfolio.warnings ?? []).map((w) => <p class="banner bad" key={w}>{w}</p>)}
+
       <Card title="Posiciones">
         <ul class="list">
           {positions.map((p) => (
@@ -88,6 +98,25 @@ export function Wallet({ state, mode }: Context) {
             <Stat label="Efectivo" value={amount(robot.cash, "EUR")} />
           </div>
           <div class="spaced"><Bars groups={robot.by_class} /></div>
+        </Card>
+      )}
+
+      {(portfolio.realized?.length ?? 0) > 0 && (
+        <Card title="Resultado ya realizado">
+          <ul class="list">
+            {portfolio.realized!.map((r) => (
+              <li key={`${r.symbol}${r.currency}`} class="row">
+                <div>
+                  <strong>{r.symbol}</strong> {r.closed && <Pill tone="neutral">cerrada</Pill>}
+                  <div class="muted small">Bruto {amount(r.gross, r.currency)} · comisiones {amount(r.fees, r.currency)}</div>
+                </div>
+                <div class={`right ${toneOf(r.net) ?? ""}`}><strong>{amount(r.net, r.currency)}</strong><div class="small muted">neto</div></div>
+              </li>
+            ))}
+          </ul>
+          {(portfolio.withholding?.length ?? 0) > 0 && (
+            <p class="muted small">Retenciones en dividendos: {portfolio.withholding!.map((w) => amount(w.amount, w.currency)).join(" · ")}.</p>
+          )}
         </Card>
       )}
 

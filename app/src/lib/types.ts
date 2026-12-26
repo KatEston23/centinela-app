@@ -75,6 +75,9 @@ export interface Portfolio {
     value: number; invested: number; cash: number; fees: number; pnl: number; pnl_pct: number | null;
     by_class: { name: string; weight: number }[]; by_region: { name: string; weight: number }[];
   };
+  statement_date?: string | null; warnings?: string[]; drive_error?: string | null;
+  realized?: { symbol: string; currency: string; gross: number; fees: number; net: number; closed: boolean }[];
+  withholding?: { currency: string; amount: number }[];
   matches: null | {
     linked: { signal_id: string; symbol: string; entry_date: string; entry_price: number; pct: number | null; r: number | null }[];
     ambiguous: { key: string; symbol: string; signal_ids: string[] }[];

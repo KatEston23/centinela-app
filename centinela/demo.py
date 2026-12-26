@@ -64,6 +64,8 @@ def _state(book: signals_log.Book) -> dict[str, Any]:
     rows = [_ledger_row("2025-09-01", "ACME", "buy", 3, 92.5, 277.5, "USD"),
             _ledger_row("2025-10-14", "INITECH", "buy", 4, 88.0, 352.0, "EUR"),
             _ledger_row("2026-03-02", "UMBRA", "buy", 2, 61.0, 122.0, "USD"),
+            _ledger_row("2026-04-07", "GLOBEX", "buy", 2, 80.0, 161.0, "USD"),
+            _ledger_row("2026-06-09", "GLOBEX", "sell", 2, 91.0, 181.0, "USD"),
             _ledger_row(linked.entry_date, linked.symbol, "buy", 1.5, round(linked.entry * 1.002, 2),
                         round(1.5 * linked.entry, 2), "USD")]
     second = f"{pd.Timestamp(doubtful.entry_date) + pd.offsets.BDay(1):%Y-%m-%d}"
@@ -72,7 +74,8 @@ def _state(book: signals_log.Book) -> dict[str, Any]:
                                 round(0.5 * doubtful.entry, 2), "USD"))
     return {
         "at": STAMP,
-        "ledger": {"rows": sorted(rows, key=lambda r: str(r["d"])), "importedAt": STAMP},
+        "ledger": {"rows": sorted(rows, key=lambda r: str(r["d"])), "importedAt": STAMP,
+                   "driveModifiedTime": "2026-12-20T09:00:00Z"},
         "robot": {"ledger": {"rows": [
             _ledger_row("2025-06-02", "", "cash", None, None, 600, "EUR"),
             _ledger_row("2025-06-03", "WORLDX", "buy", 4, 100, 400, "EUR"),

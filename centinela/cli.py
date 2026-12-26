@@ -18,7 +18,8 @@ from centinela.data.bars import Bars, DataError
 from centinela.lab import gates, report, run
 from centinela.lab.registry import Registry
 from centinela.paths import CACHE, LAB, OUT, ROOT, STRATEGIES
-from centinela.portfolio import revolut_csv
+from centinela.portfolio import drive as drive_sync
+from centinela.portfolio import revolut_csv, revolut_pnl
 from centinela.risk import limits as risk_limits
 from centinela.signals import market
 from centinela.state import build as state_build
@@ -162,7 +163,11 @@ def portfolio(
         for path, field in ((statement, "ledger"), (robot, "robot_ledger")):
             if path is None:
                 continue
-            rows = revolut_csv.import_statement(path.read_text(encoding="utf-8-sig"))
+            text = path.read_text(encoding="utf-8-sig")
+            if drive_sync.classify(text) == "pnl":
+                update["pnl"] = revolut_pnl.parse(text).to_dict()
+                continue
+            rows = revolut_csv.import_statement(text)
             update[field] = state_schema.Ledger(
                 rows=[state_schema.Row(**r.to_dict()) for r in rows], file_name=path.name,
                 imported_at=update["at"],
@@ -217,3 +222,27 @@ def demo(
     """Regenera los datos inventados de la demostración."""
     demo_data.write(public, fixtures)
     typer.echo("datos de demostración regenerados")
+
+
+@app.command()
+def drive(
+    key: KeyOption,
+    state: Annotated[Path, typer.Option(help="Estado cifrado local")] = STATE_FILE,
+) -> None:
+    """Trae de Drive los extractos nuevos (solo lectura). Necesita DRIVE_BRIDGE_URL y DRIVE_BRIDGE_KEY."""
+    url, bridge_key = os.environ.get("DRIVE_BRIDGE_URL"), os.environ.get("DRIVE_BRIDGE_KEY")
+    if not url or not bridge_key:
+        typer.echo("Drive sin configurar: no se hace nada")
+        return
+    try:
+        current = publish.read(state, key) if state.exists() else state_schema.State()
+        with httpx.Client(timeout=60) as client:
+            new, found = drive_sync.sync(
+                current, url=url, key=bridge_key, client=client, now=datetime.now(UTC).isoformat(timespec="seconds"))
+        publish.publish(new, state, key, allow_empty=True)
+    except publish.PublishError as error:
+        raise fail(str(error)) from error
+    if found.error:
+        raise fail(found.error)
+    typer.echo(f"Drive: extracto {'nuevo' if found.statement else 'sin cambios'}, robot "
+               f"{'nuevo' if found.robot else 'sin cambios'}, P&L {'nuevo' if found.pnl else 'sin cambios'}")

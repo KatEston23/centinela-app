@@ -6,8 +6,8 @@ reference_notional = 400.0
 
 [equity]                      # acciones y ETF (Revolut)
 free_orders_per_month = 10    # Metal: 10 operaciones sin comisión al mes
-commission_pct = 0.0025       # después, máx(1 €, 0,25 %)  · POR CONFIRMAR
-min_commission = 1.0          # EUR                          · POR CONFIRMAR
+commission_pct = 0.0025       # después, máx(1 €, 0,25 %)  · el 0,25 % POR CONFIRMAR
+min_commission = 1.0          # EUR · confirmado con extractos reales
 fx_weekend_pct = 0.01         # cambio de divisa: 0 % laborables, 1 % fin de semana · POR CONFIRMAR
 half_spread_pct = 0.0005      # horquilla (supuesto)
 slippage_pct = 0.0005         # deslizamiento (supuesto)

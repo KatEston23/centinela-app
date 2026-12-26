@@ -8,7 +8,7 @@ from centinela.data import cache, yahoo
 from centinela.data.bars import Bars, DataError
 from centinela.portfolio.holdings import holdings_from_ledger
 from centinela.portfolio.revolut_csv import rows_from_dicts
-from centinela.state.build import Quote
+from centinela.state.build import Quote, symbol_map
 from centinela.state.schema import State
 
 
@@ -19,7 +19,7 @@ def wanted_symbols(state: State) -> set[str]:
         out |= {h.quote for h in holdings_from_ledger(rows, state.ticker_map)}
     if state.robot_ledger:
         rows = rows_from_dicts(r.model_dump() for r in state.robot_ledger.rows)
-        out |= {h.quote for h in holdings_from_ledger(rows, state.ticker_map)}
+        out |= {h.quote for h in holdings_from_ledger(rows, symbol_map(state))}
     for a in (state.crypto or {}).get("assets") or []:
         if a.get("asset") not in ("EUR", "USD", "GBP"):
             out.add(f"{a['asset']}-EUR")

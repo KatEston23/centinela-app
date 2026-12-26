@@ -1,6 +1,6 @@
 # Estado de Centinela v2
 
-**Fase actual:** 7 cerrada (cartera, estado y migración).
+**Fase actual:** 8 (app), con la 7b cerrada.
 
 ## Qué funciona
 - Fase 0: paquete `centinela`, CI `v2-ci.yml` en verde, higiene del repo y v1 intacta.
@@ -11,6 +11,8 @@
 - Fase 5: tamaño por riesgo, límites y freno, divisas, simulación por bloques de 10.000 caminos.
 - Fase 6: `centinela scan` (tubería con motivo de cada bloqueo, simulación a 15 velas, régimen, agenda) y `centinela track` (señales de supervivientes en % y R, idempotente; enlace con compras reales y F8). Hoy no hay supervivientes: el seguimiento está vacío.
 - Fase 7: lector de extractos (igual que `parser.mjs`), Revolut X solo lectura, Robo-Advisor, cifrado compatible con `state.mjs`, migrador v1→v2 y órdenes `centinela portfolio` / `build-state`. Probado solo con datos sintéticos.
+- Fase 7b: `centinela drive` trae extractos y P&L del puente de Drive (solo lectura), calcula comisiones, resultado realizado (también de posiciones cerradas) y lo contrasta con el P&L. Probado con datos inventados y puente simulado; **no** contra el puente real.
+- Fase 8: app en `app/` (Preact, lightweight-charts), con demostración, sin conexión y sin terceros.
 
 ## Decisiones
 - «La v1 no cambia» se comprueba contra el punto en que la rama salió de `main` (`main` avanza solo).
