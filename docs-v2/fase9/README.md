@@ -16,20 +16,15 @@ de más, un campo privado, un símbolo fuera del universo público o un estado s
 El ensayo de `centinela-app` se ejecutó una vez y en su registro solo salió «ensayo correcto». Ya no hace falta:
 conviene borrar `.github/workflows/v2-ensayo.yml` de `main` para que el repositorio público no vuelva a usar tu clave.
 
-## La web está apagada porque tú la apagaste
+## La web: GitHub Pages, decidido por el usuario el 26 de diciembre
 
-Desactivaste GitHub Pages el 16 de diciembre. **No se enciende sin que tú lo digas.** Sin web, el privado puede
-calcular y avisar, pero no hay dónde abrir la app. Alternativas:
+El privado compila la app, le añade los datos ya comprobados y la deja en la rama `v2-web`. Pages solo tiene que
+servir esa rama. En `centinela-app` no se ejecuta nada privado.
 
-| Opción | Cómo | Pegas |
-|---|---|---|
-| En tu ordenador | Compilar `app/`, copiar los ficheros de `v2-datos` y `npm run preview` | Solo en ese ordenador. En el móvil no: sin HTTPS el navegador ni descifra ni admite avisos |
-| Hosting estático con control de acceso (p. ej. Cloudflare Pages + Access) | La web pide identificarse | Otra cuenta y otro proveedor; no he comprobado sus límites gratuitos; dirección nueva |
-| Servidor propio o red privada con HTTPS | Sin exposición pública | Un equipo siempre encendido y su mantenimiento; dirección nueva |
-| Volver a encender GitHub Pages en `centinela-app` | Gratis, misma dirección que antes | La URL es pública (los datos van cifrados) |
-
-Pages desde el repositorio privado no está disponible en el plan Free; en planes de pago la web seguiría siendo
-pública salvo en GitHub Enterprise Cloud.
+Settings → Pages → *Source*: **Deploy from a branch** → rama **`v2-web`**, carpeta `/ (root)`. La rama no existe
+hasta la primera ejecución correcta del privado. La dirección es la de siempre,
+`https://kateston23.github.io/centinela-app/`, y es pública: los datos van cifrados y su única protección es la
+longitud de la clave. La web muestra solo la v2; la v1 sigue calculando y avisando, pero sin web, como hasta ahora.
 
 **Avisos:** dije que los móviles de la v1 seguirían recibiendo avisos sin hacer nada. Eso solo vale si la app vuelve
 a servirse **en la misma dirección**. Con cualquier otra, hay que darlos de alta de nuevo. No sé si la app instalada
@@ -47,10 +42,10 @@ No he podido ver cuáles existen ya. GitHub nunca enseña el valor de un secreto
 | `DRIVE_BRIDGE_URL`, `DRIVE_BRIDGE_KEY` | Tu script de Apps Script |
 | `APP_DEPLOY_KEY` | `ssh-keygen -t ed25519`: la parte pública en `centinela-app` → Settings → Deploy keys (con escritura); la privada, aquí |
 
-La llave de despliegue puede escribir en **cualquier rama** de `centinela-app`; el código solo escribe en `v2-datos`,
+La llave de despliegue puede escribir en **cualquier rama** de `centinela-app`; el código solo escribe en `v2-datos` y `v2-web`,
 pero conviene proteger `main`. No protejas `gh-pages`: la v1 la reescribe.
 
-Variable (no secreto) `SUSTITUYE_V1`: déjala sin crear hasta el paso 5.
+Variable (no secreto) `SUSTITUYE_V1`: déjala sin crear hasta el paso 6.
 
 ## Pasos (todos tuyos o con tu sí)
 1. Crear los secretos.
@@ -59,15 +54,16 @@ Variable (no secreto) `SUSTITUYE_V1`: déjala sin crear hasta el paso 5.
 3. En `centinela`: copiar `v2/plantillas/v2-privado.yml` a `.github/workflows/` en `main` (los horarios solo
    funcionan desde la rama principal). El workflow «Centinela» del privado sigue desactivado.
 4. Lanzarlo a mano una vez, revisar el registro y **anotar cuánto ha tardado**.
-5. Solo cuando tengas dónde ver la app y la v2 te convenza: desactivar «Centinela» en `centinela-app` y crear
+5. Encender Pages con la rama `v2-web` (ver arriba) y comparar la v2 con Revolut durante una semana.
+6. Solo cuando la v2 te convenza: desactivar «Centinela» en `centinela-app` y crear
    `SUSTITUYE_V1` = `true`.
 
 Mientras la v1 siga viva, cada pasada parte de su estado y la v2 solo avisa a los móviles dados de alta en ella.
 
 ## Vuelta atrás
-- **Antes del paso 5:** desactivar «v2 privado». La v1 no se ha tocado. La v2 solo escribe en `v2-estado`
-  (privado) y `v2-datos` (público); se pueden borrar.
-- **Después del paso 5:** quitar `SUSTITUYE_V1`, reactivar «Centinela» en `centinela-app` y lanzarlo. La v2 nunca
+- **Antes del paso 6:** desactivar «v2 privado». La v1 no se ha tocado. La v2 solo escribe en `v2-estado`
+  (privado), `v2-datos` y `v2-web` (público); se pueden borrar.
+- **Después del paso 6:** quitar `SUSTITUYE_V1`, reactivar «Centinela» en `centinela-app` y lanzarlo. La v2 nunca
   escribe en `gh-pages`, así que el estado de la v1 está como quedó.
 
 ## Minutos
@@ -77,6 +73,7 @@ cada job al minuto siguiente. No sé qué plan tienes.
 - 12 pasadas al día × 30 = **360 al mes**.
 - Estimación (la plantilla no se ha ejecutado): 2-3 minutos por pasada → **720-1080 min al mes**.
   La referencia es la descarga de 47 símbolos en Actions, dentro de un paso que tardó 78 s en total.
+- La app se compila solo cuando cambia el commit; después sale de la caché.
 - Tope: cada pasada se corta a los 5 minutos → como mucho 1800.
 - Cada alta de avisos o lanzamiento a mano suma.
 

@@ -12,10 +12,12 @@ from pathlib import Path
 from typing import Any
 
 from centinela.data import universe
-from centinela.deploy import news
+from centinela.deploy import news, site
 from centinela.signals.market import read_optional
 
 BRANCH = "v2-datos"
+WEB_BRANCH = "v2-web"  # lo que sirve GitHub Pages: la app compilada y los mismos datos ya comprobados
+WEB_TOP = frozenset({"assets", "data", "demo", "icons", "index.html", "manifest.webmanifest", "sw.js"})
 STATE = "data.enc.json"
 PUBLIC_KEYS: dict[str, frozenset[str]] = {
     "market.json": frozenset({"generated_at", "data_date", "regime", "candidates", "scanned", "alerts", "agenda",
@@ -101,3 +103,22 @@ def check(folder: Path) -> None:
         if not set(document) <= PUBLIC_KEYS[path.name]:
             raise OutboxError(f"{path.name} lleva campos que no están permitidos")
         _walk(document, known, path.name)
+
+
+def web(folder: Path, *, app: Path, lab: Path, out: Path) -> None:
+    """Monta la web con los ficheros de `folder`, que se vuelven a comprobar aquí."""
+    check(folder)
+    if any(p.name not in WEB_TOP or p.is_symlink() for p in app.iterdir()):
+        raise OutboxError("la app compilada lleva algo que no está en la lista permitida")
+    try:
+        site.assemble("production", app, folder / STATE, out)
+    except site.SiteError as error:
+        raise OutboxError(str(error)) from error
+    # Los datos van al día aunque la app se haya compilado antes
+    shutil.rmtree(out / "data", ignore_errors=True)
+    (out / "data").mkdir()
+    for name in ("market.json", "tracking.json"):
+        if (folder / name).exists():
+            shutil.copyfile(folder / name, out / "data" / name)
+    if (lab / "results" / "latest.json").exists():
+        shutil.copyfile(lab / "results" / "latest.json", out / "data" / "lab.json")

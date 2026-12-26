@@ -321,3 +321,10 @@ def test_template_commands_exist_in_the_cli() -> None:
             assert used <= known, f"{path.name}: {name} no admite {used - known}"
             seen += len(used)
     assert seen > 20
+
+
+def test_the_app_is_built_before_any_secret_or_private_checkout() -> None:
+    names = [str(s) for s in steps()]
+    build = next(i for i, s in enumerate(names) if "npm run build" in s)
+    assert "--ignore-scripts" in names[build]
+    assert all("secrets." not in s and "'path': 'privado'" not in s for s in names[: build + 1])

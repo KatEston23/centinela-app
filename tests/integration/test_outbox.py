@@ -120,3 +120,45 @@ def test_publish_aborts_without_pushing_if_the_state_is_clear(tmp_path: Path, re
 
 def test_the_published_branch_is_a_data_branch() -> None:
     assert outbox.BRANCH.startswith(branch.WRITABLE_PREFIXES)
+
+
+# ── La web (GitHub Pages) ───────────────────────────────────────────────────
+def built_app(tmp_path: Path, **extra: str) -> Path:
+    dist = tmp_path / "dist"
+    files = {"index.html": '<script src="/centinela-app/assets/a.js">', "assets/a.js": "1", "sw.js": "1",
+             "manifest.webmanifest": "{}", "data/market.json": '{"viejo": 1}'}
+    for name, text in (files | extra).items():
+        (dist / name).parent.mkdir(parents=True, exist_ok=True)
+        (dist / name).write_text(text)
+    return dist
+
+
+def publish_web(tmp_path: Path, remote: Path, state: dict[str, Any], **extra: str) -> Any:
+    publish(tmp_path, tmp_path / "no-existe.git", crypto.encrypt({}, KEY))  # prepara lab/
+    (tmp_path / "lab" / "results" / "latest.json").write_text('{"funnel": []}')
+    (tmp_path / "data.enc.json").write_text(json.dumps(state))
+    return CliRunner().invoke(app, [
+        "deploy", "publish", "--state", str(tmp_path / "data.enc.json"), "--lab", str(tmp_path / "lab"),
+        "--app", str(built_app(tmp_path, **extra)), "--url", str(remote)])
+
+
+def test_web_has_the_app_the_encrypted_state_and_fresh_public_data(tmp_path: Path, remote: Path) -> None:
+    done = publish_web(tmp_path, remote, crypto.encrypt({"x": 1}, KEY))
+    assert done.exit_code == 0, done.output
+    names = git(remote, "ls-tree", "-r", "--name-only", outbox.WEB_BRANCH).split()
+    assert sorted(names) == [".nojekyll", "assets/a.js", "data.enc.json", "data/lab.json", "data/market.json",
+                             "data/tracking.json", "index.html", "manifest.webmanifest", "sw.js"]
+    assert json.loads(git(remote, "show", f"{outbox.WEB_BRANCH}:data/market.json")) == MARKET
+    assert outbox.WEB_BRANCH.startswith(branch.WRITABLE_PREFIXES)
+
+
+@pytest.mark.parametrize(("state", "extra"), [
+    ({"v": 2, "portfolio": {}}, {}),
+    (crypto.encrypt({}, KEY), {"cartera.json": "{}"}),
+    (crypto.encrypt({}, KEY), {"assets/extracto.csv": "x"}),
+])
+def test_web_problem_publishes_nothing_at_all(
+    tmp_path: Path, remote: Path, state: dict[str, Any], extra: dict[str, str]
+) -> None:
+    assert publish_web(tmp_path, remote, state, **extra).exit_code != 0
+    assert git(remote, "for-each-ref") == ""

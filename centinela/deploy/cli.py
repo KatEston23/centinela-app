@@ -147,18 +147,24 @@ def publish_outbox(
     state: Annotated[Path, typer.Option(help="Estado v2 cifrado")],
     url: Annotated[str, typer.Option(help="Repositorio público (dirección git)")],
     lab: Annotated[Path, typer.Option(help="Carpeta lab/ con los resultados públicos")] = LAB,
+    app_folder: Annotated[Path | None, typer.Option("--app", help="app/dist: publica también la web")] = None,
 ) -> None:
-    """Deja en el repositorio público el estado cifrado y los ficheros públicos, y nada más."""
+    """Deja en el repositorio público el estado cifrado, los ficheros públicos y la web, y nada más."""
     try:
         with tempfile.TemporaryDirectory() as temporary:
             folder, repo = Path(temporary) / "salida", Path(temporary) / "repo"
             outbox.collect(folder, state=state, lab=lab, now=datetime.now(UTC).isoformat(timespec="seconds"))
             outbox.check(folder)
+            targets = [(outbox.BRANCH, folder)]
+            if app_folder is not None:
+                outbox.web(folder, app=app_folder, lab=lab, out=Path(temporary) / "web")
+                targets.append((outbox.WEB_BRANCH, Path(temporary) / "web"))
             for command in (["git", "init", "-q", str(repo)], ["git", "-C", str(repo), "remote", "add", "origin", url]):
                 subprocess.run(command, check=True, capture_output=True)
-            branch.save(repo, outbox.BRANCH, folder, expected=branch.head(repo, outbox.BRANCH))
+            for name, content in targets:
+                branch.save(repo, name, content, expected=branch.head(repo, name))
     except outbox.OutboxError as error:
         raise fail(f"no se publica nada: {error}") from error
     except (OSError, subprocess.SubprocessError, branch.BranchError) as error:
         raise fail(f"no se pudo publicar ({type(error).__name__})") from None
-    typer.echo(f"publicado en {outbox.BRANCH}")
+    typer.echo("publicado en " + " y ".join(name for name, _ in targets))

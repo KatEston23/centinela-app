@@ -1,6 +1,6 @@
 # Plantilla para el repositorio PRIVADO. No se ejecuta mientras esté fuera de .github/workflows/.
 # Cada 2 horas: Drive, Revolut X, cartera, seguimiento y avisos. Sus registros solo los ves tú.
-# Al público solo salen el estado cifrado y los ficheros de mercado (rama v2-datos).
+# Al público solo salen el estado cifrado y los ficheros de mercado (rama v2-datos) y la web (rama v2-web).
 # __COMMIT__ es el commit de centinela-app cuyo código se ejecuta: nunca una rama.
 name: v2 privado
 
@@ -28,10 +28,6 @@ jobs:
       run:
         working-directory: app
     steps:
-      - uses: actions/checkout@v4
-        with:
-          path: privado
-
       - name: Código (commit fijado)
         uses: actions/checkout@v4
         with:
@@ -39,6 +35,22 @@ jobs:
           ref: __COMMIT__
           path: app
           persist-credentials: false
+
+      # La app se compila antes de que haya en la máquina ninguna clave ni el repositorio privado
+      - name: App ya compilada para este commit
+        id: web
+        uses: actions/cache@v4
+        with:
+          path: app/app/dist
+          key: app-__COMMIT__
+      - name: Compilar la app
+        if: steps.web.outputs.cache-hit != 'true'
+        working-directory: app/app
+        run: npm ci --ignore-scripts && npm run build
+
+      - uses: actions/checkout@v4
+        with:
+          path: privado
 
       - name: Datos públicos al día (noticias y laboratorio), sin código
         uses: actions/checkout@v4
@@ -150,7 +162,7 @@ jobs:
           printf '%s\n' "$APP_DEPLOY_KEY" > "$RUNNER_TEMP/app_key" && chmod 600 "$RUNNER_TEMP/app_key"
           export GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/app_key -o User=git -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"
           uv run --no-dev centinela deploy publish --state build/new/data.enc.json \
-            --url ssh://github.com/KatEston23/centinela-app.git
+            --app app/dist --url ssh://github.com/KatEston23/centinela-app.git
 
       - name: Limpiar claves
         if: always()
