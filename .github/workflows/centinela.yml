@@ -28,8 +28,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      PWA_KEY: ${{ secrets.PWA_KEY }}
-      PWA_KEY_NEW: ${{ secrets.PWA_KEY_NEW }}
+      # Cambio de clave (2026-12-26): abre con la anterior y cifra con CLAVE_NUEVA. Si faltara, sigue la anterior
+      PWA_KEY: ${{ secrets.PWA_KEY_NEW }}
+      PWA_KEY_NEW: ${{ secrets.CLAVE_NUEVA }}
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       VAPID_JWK: ${{ secrets.VAPID_JWK }}
       DISPATCH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
