@@ -1,0 +1,40 @@
+# Laboratorio v2: descarga datos públicos, pasa el embudo y guarda los resultados en la rama de trabajo.
+# Sin secretos. Se lanza al cambiar lab/request.json.
+name: v2 laboratorio
+
+on:
+  push:
+    branches: [claude/trusting-ptolemy-pt7jfo]
+    paths: [lab/request.json]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: v2-lab
+  cancel-in-progress: false
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Laboratorio
+        run: uv run --locked --no-dev centinela lab --fetch
+      - name: Guardar resultados
+        if: always()
+        run: |
+          git config user.name "centinela-bot"
+          git config user.email "centinela-bot@users.noreply.github.com"
+          for f in lab/results lab/registry.jsonl lab/partitions.json; do
+            [ -e "$f" ] && git add "$f"
+          done
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Laboratorio: resultados $(date -u +%F)"
+          for i in 1 2 3; do
+            git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "$GITHUB_REF_NAME" && exit 0
+            sleep 5
+          done
+          exit 1

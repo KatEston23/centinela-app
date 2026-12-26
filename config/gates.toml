@@ -1,0 +1,36 @@
+# Umbrales del laboratorio (PLAN.md, apartado 4). Solo los cambia una persona, nunca un modelo.
+
+[partitions]
+train = 0.60
+validation = 0.25
+holdout = 0.15
+windows = 5            # ventanas consecutivas dentro de la validación
+
+[f1]
+min_trades = 100
+min_profit_factor = 1.15
+
+[f2]
+min_trades = 40
+min_positive_windows = 0.60
+
+[f3]
+cost_factor = 2.0      # además, sin ninguna operación gratuita
+
+[f4]
+min_positive_variants = 0.70
+
+[f5]
+simulations = 1000
+max_p = 0.01
+min_dsr = 0.95
+seed = 19
+
+[f6]
+max_drawdown_ratio = 1.5
+
+[f8]
+min_weeks = 8
+min_trades = 30
+low_percentile = 5
+high_percentile = 95

@@ -1,0 +1,7 @@
+# Límites de riesgo sobre la cartera real (fracciones del patrimonio).
+risk_per_trade = 0.005
+max_daily_loss = 0.015
+max_position = 0.15
+max_crypto = 0.30
+max_open_positions = 6
+drawdown_brake = 0.10    # al saltar no se abren posiciones; siempre se puede salir
