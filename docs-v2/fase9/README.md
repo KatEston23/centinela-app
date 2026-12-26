@@ -44,9 +44,15 @@ sugieren vender o reducir, freno de la cartera, señales nuevas en seguimiento y
 3. Comprobar que la clave es larga: el estado cifrado es público y se puede atacar sin límite de intentos.
 
 ## Paso 1 · Ensayo de migración (no escribe nada)
-1. Copiar `workflows/v2-ensayo.yml` a `.github/workflows/` en `main`.
+Necesita el paso 0 hecho: el código de la v2 tiene que estar en `main`.
+
+1. Copiar `docs-v2/fase9/workflows/v2-ensayo.yml` a `.github/workflows/` en `main`.
 2. Actions → «v2 ensayo de migración» → *Run workflow*.
 3. Debe terminar con «ensayo correcto». Si falla, parar aquí.
+
+Comprueba que tu clave descifra el estado real, que encaja en el formato nuevo y que no se pierden movimientos,
+activos de Revolut X, vigilancia, posiciones manuales, tickers ni dispositivos con avisos. **No** comprueba que
+los importes y las posiciones calculadas coincidan: eso se mira en la app durante el paso 2.
 
 ## Paso 2 · Una semana en paralelo
 1. Settings → Pages → *Source*: **GitHub Actions**.
@@ -57,7 +63,7 @@ sugieren vender o reducir, freno de la cartera, señales nuevas en seguimiento y
    - `https://kateston23.github.io/centinela-app/v2/` → v2, con la misma clave.
 5. La primera vez guarda el estado de la v1 en la rama `backup/v1-estado-previo`, que no se vuelve a tocar.
 6. Durante la semana, comparar en la app: posiciones, valor total, valores sin precio y resultado realizado.
-   Si el workflow escribe un «aviso», v1 y v2 no coinciden.
+   Si el workflow escribe un «aviso», la v2 conserva un extracto de Drive distinto del de la v1.
 
 La v2 guarda su estado cifrado y el seguimiento de señales en la rama `v2-estado` (un solo commit).
 

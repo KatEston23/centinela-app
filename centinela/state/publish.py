@@ -27,6 +27,14 @@ def _decrypt(envelope: object, passphrase: Keys) -> object:
     raise failure
 
 
+def read_raw(path: Path, passphrase: Keys) -> object:
+    """El contenido descifrado tal cual, sin migrar (para comprobar la migración)."""
+    try:
+        return _decrypt(json.loads(path.read_text(encoding="utf-8")), passphrase)
+    except (OSError, ValueError, crypto.DecryptError) as error:
+        raise PublishError(f"no puedo leer el estado anterior ({error})") from error
+
+
 def read(path: Path, passphrase: Keys) -> State:
     """Lee un estado v2 o v1 (que migra al vuelo). Cualquier fallo es un error, nunca un estado vacío."""
     try:

@@ -1,5 +1,7 @@
 """Estado de la v2 mientras la v1 sigue siendo la fuente: v1 recién migrada más lo que solo sabe la v2."""
 
+from typing import Any
+
 from centinela.portfolio.holdings import holdings_from_ledger
 from centinela.portfolio.revolut_csv import rows_from_dicts
 from centinela.state.schema import Ledger, State
@@ -42,3 +44,24 @@ def compare(v1: State, v2: State) -> list[str]:
     if len((v1.crypto or {}).get("assets") or []) != len((v2.crypto or {}).get("assets") or []):
         differences.append("los activos de Revolut X de v1 y v2 no coinciden")
     return differences
+
+
+def lost_in_migration(old: dict[str, Any], new: State) -> list[str]:
+    """Compara el estado original de la v1 (sin tocar) con el migrado. Sin cifras ni símbolos."""
+    def rows(ledger: Any) -> list[tuple[Any, ...]]:
+        items = ledger.get("rows") if isinstance(ledger, dict) else None
+        return [(r.get("d"), r.get("t") or "", r.get("k"), r.get("q"), r.get("p"), r.get("tot")) for r in items or []]
+
+    def migrated(ledger: Ledger | None) -> list[tuple[Any, ...]]:
+        return [(r.d, r.t, r.k, r.q, r.p, r.tot) for r in ledger.rows] if ledger else []
+
+    checks = (
+        ("los movimientos de Invest", rows(old.get("ledger")), migrated(new.ledger)),
+        ("los movimientos del Robo-Advisor", rows((old.get("robot") or {}).get("ledger")), migrated(new.robot_ledger)),
+        ("los activos de Revolut X", old.get("crypto"), new.crypto),
+        ("la lista de vigilancia", old.get("watch") or [], new.watch),
+        ("las posiciones manuales", (old.get("positions") or {}).get("manual") or [], new.manual),
+        ("la correspondencia de tickers", (old.get("settings") or {}).get("map") or {}, new.ticker_map),
+        ("los dispositivos con avisos", old.get("push"), new.v1_extra.get("push")),
+    )
+    return [f"no se conservan {name}" for name, before, after in checks if before != after]

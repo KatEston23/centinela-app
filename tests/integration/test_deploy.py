@@ -251,3 +251,27 @@ def test_registration_code_never_goes_inside_a_shell_command() -> None:
 def test_only_production_writes_to_the_phones_of_v1() -> None:
     assert "--include-v1" not in (TEMPLATES / "v2-paralelo.yml").read_text()
     assert "--include-v1" in (TEMPLATES / "v2-produccion.yml").read_text()
+
+
+FULL_V1 = {
+    "at": "2026-12-01", "ledger": {"rows": [row("2026-01-05")]}, "robot": {"ledger": {"rows": [row("2026-01-06", "WRLD")]}},
+    "watch": [{"symbol": "NVDA"}], "positions": {"manual": [{"symbol": "ETH-EUR", "qty": 1, "avg": 2, "cur": "EUR"}]},
+    "crypto": {"assets": [{"asset": "BTC", "qty": 1}]}, "settings": {"map": {"AAA": "AAA.DE"}},
+    "push": {"subs": [{"endpoint": "https://push.example.com/1"}], "key": "K"},
+}
+
+
+def test_rehearsal_compares_the_original_v1_with_the_migrated_state() -> None:
+    migrated = migrate_v1.migrate(FULL_V1)
+    assert compose.lost_in_migration(FULL_V1, migrated) == []
+    damaged = {
+        "movimientos": migrated.model_copy(update={"ledger": None}),
+        "Robo-Advisor": migrated.model_copy(update={"robot_ledger": None}),
+        "Revolut X": migrated.model_copy(update={"crypto": None}),
+        "vigilancia": migrated.model_copy(update={"watch": []}),
+        "manuales": migrated.model_copy(update={"manual": []}),
+        "tickers": migrated.model_copy(update={"ticker_map": {}}),
+        "avisos": migrated.model_copy(update={"v1_extra": {}}),
+    }
+    for word, state in damaged.items():
+        assert any(word in text for text in compose.lost_in_migration(FULL_V1, state)), word

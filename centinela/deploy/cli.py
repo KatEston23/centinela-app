@@ -11,7 +11,7 @@ from centinela.deploy import branch, compose, news, site
 from centinela.paths import LAB, ROOT
 from centinela.private import KeyOption, NewKeyOption, fail, keys, quiet
 from centinela.signals.market import read_optional
-from centinela.state import migrate_v1, publish
+from centinela.state import publish
 
 app = typer.Typer(no_args_is_help=True, add_completion=False, pretty_exceptions_enable=False,
                   help="Cambio a producción. Ninguna orden escribe en main ni en gh-pages.")
@@ -24,12 +24,16 @@ def rehearse(
 ) -> None:
     """Ensayo de migración en memoria. No escribe nada ni enseña cifras."""
     with quiet():
-        old = publish.read(source, keys(key, new_key))
-        again = migrate_v1.migrate(old.model_dump())
-        differences = compose.compare(old, again)
-        if differences:
-            raise fail("; ".join(differences))
-        typer.echo("ensayo correcto: el estado de v1 se descifra, migra y conserva todo")
+        secret = keys(key, new_key)
+        original = publish.read_raw(source, secret)
+        migrated = publish.read(source, secret)
+        if not isinstance(original, dict):
+            raise fail("el estado de v1 no tiene la forma esperada")
+        lost = compose.lost_in_migration(original, migrated)
+        if lost:
+            raise fail("; ".join(lost))
+        typer.echo("ensayo correcto: el estado de v1 se descifra y migra sin perder movimientos, activos, "
+                   "vigilancia, posiciones manuales ni dispositivos con avisos")
 
 
 @app.command(name="compose")
