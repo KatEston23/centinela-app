@@ -1,6 +1,6 @@
 # Estado de Centinela v2
 
-**Fase actual:** 5 cerrada (riesgo y simulación).
+**Fase actual:** 6 cerrada (escáner y seguimiento).
 
 ## Qué funciona
 - Fase 0: paquete `centinela`, CI `v2-ci.yml` en verde, higiene del repo y v1 intacta.
@@ -9,6 +9,7 @@
 - Fase 3: motor A y motor B independiente (coinciden en 500 series), costes Revolut Metal en `config/costs.toml`, cartera con caja + posiciones = patrimonio, métricas.
 - Fase 4: embudo F0-F7, registro encadenado, `v2-lab.yml`. Primera ejecución real (47 símbolos, 2016-2026): 6 recetas, **0 supervivientes** (2 mueren en F1, 1 en F2, 3 en F5). Ver `lab/results/run-summary.md`.
 - Fase 5: tamaño por riesgo, límites y freno, divisas, simulación por bloques de 10.000 caminos.
+- Fase 6: `centinela scan` (tubería con motivo de cada bloqueo, simulación a 15 velas, régimen, agenda) y `centinela track` (señales de supervivientes en % y R, idempotente; enlace con compras reales y F8). Hoy no hay supervivientes: el seguimiento está vacío.
 
 ## Decisiones
 - «La v1 no cambia» se comprueba contra el punto en que la rama salió de `main` (`main` avanza solo).
@@ -27,3 +28,6 @@ uv run ruff check . && uv run mypy && uv run pytest
 - Las particiones quedan fijadas en `lab/partitions.json` (entrenamiento hasta 2022-12-24, validación hasta 2025-06-24).
 - 5 criptos quedaron fuera de la primera ejecución por velas imposibles o huecos en Yahoo (ADA, DOGE, AVAX, LTC, DOT). No se han relajado los controles.
 - El test de sobreajuste usa una ventaja que solo existe en el entrenamiento; una receta al azar sin parámetros moría en F5, no en F2/F4.
+- El plan y la v1 llaman al seguimiento «papel»; el paquete es `centinela/tracking/` (sin cuenta ficticia).
+- Escáner: stop a 2 ATR, objetivo a 2R, liquidez mínima 5 M (acciones) / 1 M (cripto) de media de 20 velas. Son detecciones, no estrategias validadas, y la app lo dice.
+- Una compra real se enlaza si cae en la fecha de entrada o hasta 2 días hábiles después; si encaja con varias señales (o hay compras en dos días), se pregunta.

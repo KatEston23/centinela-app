@@ -4,6 +4,7 @@ import json
 import os
 import subprocess
 import traceback
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Annotated, Any
 
@@ -16,7 +17,11 @@ from centinela.data.bars import Bars, DataError
 from centinela.lab import gates, report, run
 from centinela.lab.registry import Registry
 from centinela.paths import CACHE, LAB, ROOT, STRATEGIES
+from centinela.risk import limits as risk_limits
+from centinela.signals import market
 from centinela.strategy import schema
+from centinela.tracking import publish as tracking_publish
+from centinela.tracking import signals_log
 
 app = typer.Typer(no_args_is_help=True, add_completion=False)
 
@@ -88,3 +93,41 @@ def lab(
         )
         raise
     typer.echo((results_dir / "run-summary.md").read_text(encoding="utf-8"))
+
+
+@app.command()
+def scan(
+    output: Annotated[Path, typer.Option(help="Carpeta del laboratorio")] = LAB,
+    data: Annotated[Path, typer.Option(help="Caché de velas")] = CACHE,
+    fetch: Annotated[bool, typer.Option(help="Descargar datos de Yahoo")] = False,
+) -> None:
+    """Escáner diario: candidatas con su tubería, régimen y agenda."""
+    bars, info = load_universe(fetch, data)
+    document = market.build(
+        bars, limits=risk_limits.load(), costs=cost_config.load(), ai_folder=ROOT / "ai",
+        warnings=info["warnings"], today=datetime.now(UTC).date().isoformat(),
+    )
+    write_json(output / "results" / "market.json", document)
+    ready = [c["symbol"] for c in document["candidates"] if c["status"] == "ready"]
+    typer.echo(f"{len(document['candidates'])} candidatas, listas: {', '.join(ready) or 'ninguna'}")
+
+
+@app.command()
+def track(
+    output: Annotated[Path, typer.Option(help="Carpeta del laboratorio")] = LAB,
+    data: Annotated[Path, typer.Option(help="Caché de velas")] = CACHE,
+) -> None:
+    """Sigue en vivo las señales de las estrategias supervivientes (en % y R)."""
+    results = output / "results"
+    lab_report = json.loads((results / "latest.json").read_text(encoding="utf-8"))
+    bars, _ = load_universe(False, data)
+    recipes = schema.load_all(STRATEGIES)
+    followed = [r for r in recipes if r.id in lab_report["survivors"]]
+    path = output / "signals.json"
+    last = max(f"{b.frame.index[-1]:%Y-%m-%d}" for b in bars.values())
+    book = signals_log.load(path) if path.exists() else signals_log.Book(since=last)
+    events = signals_log.update(book, followed, bars, cost_config.load())
+    signals_log.save(book, path)
+    write_json(results / "tracking.json", tracking_publish.document(
+        book, recipes, bars, gates.load(), lab_report, today=datetime.now(UTC).date()))
+    typer.echo(f"{len(followed)} estrategias en seguimiento; {len(events)} novedades")

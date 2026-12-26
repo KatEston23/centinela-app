@@ -1,1 +1,0 @@
-"""Centinela v2."""

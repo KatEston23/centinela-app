@@ -121,7 +121,7 @@ Tamaño por riesgo, límites, freno y simulación por bloques (10.000 caminos) c
 
 ### Fase 6 · Escáner y seguimiento
 Escáner diario con la tubería, registro idempotente de señales en vivo, enlace con operaciones reales importadas y revisión.
-- [ ] Ejecutar dos veces el mismo día no duplica nada · [ ] día sin datos → se recupera al siguiente sin inventar precios · [ ] el seguimiento da lo mismo, en R, que el motor A sobre el mismo periodo · [ ] una operación real se enlaza con su señal por símbolo, sentido y fecha; las ambiguas quedan sin enlazar y se preguntan · [ ] sin cartera cargada no se inventa un capital: se muestra el tamaño en % · [ ] el registro público de señales no revela cuáles siguió el usuario ni importes · [ ] cada bloqueo lleva motivo · [ ] F8 no pasa antes de 8 semanas aunque gane
+- [x] Ejecutar dos veces el mismo día no duplica nada · [x] día sin datos → se recupera al siguiente sin inventar precios · [x] el seguimiento da lo mismo, en R, que el motor A sobre el mismo periodo · [x] una operación real se enlaza con su señal por símbolo, sentido y fecha; las ambiguas quedan sin enlazar y se preguntan · [x] sin cartera cargada no se inventa un capital: se muestra el tamaño en % · [x] el registro público de señales no revela cuáles siguió el usuario ni importes · [x] cada bloqueo lleva motivo · [x] F8 no pasa antes de 8 semanas aunque gane
 
 ### Fase 7 · Cartera, estado y migración
 Portar el lector de extractos de Revolut, Revolut X en lectura, Robo-Advisor y cifrado. Migrador de la v1.

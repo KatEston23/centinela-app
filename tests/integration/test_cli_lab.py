@@ -21,6 +21,14 @@ def test_lab_command_writes_public_results(tmp_path: Path) -> None:
     assert len(report["data"]["excluded"]) == len(universe.load()) - 6
     assert "Embudo" in (tmp_path / "lab" / "results" / "run-summary.md").read_text()
     assert Registry(tmp_path / "lab" / "registry.jsonl").entries()
+    common = ["--output", str(tmp_path / "lab"), "--data", str(data)]
+    for command in ("scan", "track", "track"):
+        ran = CliRunner().invoke(app, [command, *common])
+        assert ran.exit_code == 0, ran.output
+    scanned = json.loads((tmp_path / "lab" / "results" / "market.json").read_text())
+    assert scanned["scanned"] == 6 and scanned["data_date"]
+    tracked = json.loads((tmp_path / "lab" / "results" / "tracking.json").read_text())
+    assert tracked["since"] and isinstance(tracked["open"], list)
 
 
 def test_lab_failure_leaves_the_reason_on_disk(tmp_path: Path) -> None:
