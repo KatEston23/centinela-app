@@ -40,9 +40,9 @@ No he podido ver cuáles existen ya. GitHub nunca enseña el valor de un secreto
 | `VAPID_JWK` | El JSON original. Si no lo tienes, habrá que generar otro y **todos los móviles se dan de alta de nuevo** |
 | `REVX_API_KEY`, `REVX_PRIVATE_KEY` | Puedes crear una clave nueva en Revolut X, **solo de lectura** |
 | `DRIVE_BRIDGE_URL`, `DRIVE_BRIDGE_KEY` | Tu script de Apps Script |
-| `APP_DEPLOY_KEY` | `ssh-keygen -t ed25519`: la parte pública en `centinela-app` → Settings → Deploy keys (con escritura); la privada, aquí |
+| `APP_TOKEN` | Token de acceso *fine-grained* de GitHub: solo `centinela-app`, solo *Contents: Read and write*. Caduca (máximo un año): al renovarlo, se cambia aquí |
 
-La llave de despliegue puede escribir en **cualquier rama** de `centinela-app`; el código solo escribe en `v2-datos` y `v2-web`,
+El token puede escribir en **cualquier rama** de `centinela-app`; el código solo escribe en `v2-datos` y `v2-web`,
 pero conviene proteger `main`. No protejas `gh-pages`: la v1 la reescribe.
 
 Variable (no secreto) `SUSTITUYE_V1`: déjala sin crear hasta el paso 6.
@@ -71,7 +71,8 @@ GitHub Free incluye 2000 minutos al mes para repositorios privados, compartidos 
 cada job al minuto siguiente. No sé qué plan tienes.
 
 - 12 pasadas al día × 30 = **360 al mes**.
-- Estimación (la plantilla no se ha ejecutado): 2-3 minutos por pasada → **720-1080 min al mes**.
+- Medido el 26 de diciembre: 3 min 25 s con Revolut X (más de 2 min son suyos) → 1440 al mes. Con la v1 viva no se
+  lee Revolut X: unos 80 s → **unos 720 al mes**. Antes de sustituir la v1 conviene acelerar esa lectura.
   La referencia es la descarga de 47 símbolos en Actions, dentro de un paso que tardó 78 s en total.
 - La app se compila solo cuando cambia el commit; después sale de la caché.
 - Tope: cada pasada se corta a los 5 minutos → como mucho 1800.
@@ -96,5 +97,5 @@ posiciones. Al retirar la v1 habrá que apuntar la rutina a ese fichero; no la h
 ## Qué está probado y qué no
 - En local, con datos inventados y sin red: los pasos de la plantilla (dos pasadas contra repositorios de mentira),
   la guarda de publicación y la salida de todas las órdenes con datos privados, también al fallar.
-- **No probado:** la plantilla en GitHub Actions, la llave de despliegue, los secretos, Revolut X, el puente de
+- **No probado:** la plantilla en GitHub Actions, el token de publicación, los secretos, Revolut X, el puente de
   Drive, tu estado real con `build-state`, ningún móvil real y el consumo de minutos.

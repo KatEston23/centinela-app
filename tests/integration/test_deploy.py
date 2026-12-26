@@ -281,7 +281,7 @@ def test_secrets_are_given_only_to_the_steps_that_use_them() -> None:
     assert where["REVX_PRIVATE_KEY"] == {"Llaves de Revolut X"}
     assert where["DRIVE_BRIDGE_KEY"] == {"Drive (solo lectura)"}
     assert where["VAPID_JWK"] == {"Avisos"}
-    assert where["APP_DEPLOY_KEY"] == {"Publicar cifrado en el repositorio público"}
+    assert where["APP_TOKEN"] == {"Publicar cifrado en el repositorio público"}
     assert not any("secrets." in str(s.get("run", "")) or "inputs." in str(s.get("run", "")) for s in steps())
 
 

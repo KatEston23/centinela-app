@@ -94,8 +94,10 @@ jobs:
           REVX_API_KEY: ${{ secrets.REVX_API_KEY }}
           REVX_PRIVATE_KEY: ${{ secrets.REVX_PRIVATE_KEY }}
           REVOLUTX_CONFIG_DIR: /tmp/revolut-x
+          SUSTITUYE: ${{ vars.SUSTITUYE_V1 }}
         run: |
-          if [ -z "$REVX_API_KEY" ]; then exit 0; fi
+          # Con la v1 viva, los saldos ya vienen en su estado: leerlos otra vez cuesta más de 2 minutos por pasada
+          if [ -z "$REVX_API_KEY" ] || [ "$SUSTITUYE" != "true" ]; then exit 0; fi
           npm install -g --silent @revolut/revolut-x-cli@1.0.54
           mkdir -p "$REVOLUTX_CONFIG_DIR" && chmod 700 "$REVOLUTX_CONFIG_DIR"
           printf '%s\n' "$REVX_PRIVATE_KEY" > "$REVOLUTX_CONFIG_DIR/private.pem"
@@ -157,13 +159,18 @@ jobs:
 
       - name: Publicar cifrado en el repositorio público
         env:
-          APP_DEPLOY_KEY: ${{ secrets.APP_DEPLOY_KEY }}
+          APP_TOKEN: ${{ secrets.APP_TOKEN }}
         run: |
-          printf '%s\n' "$APP_DEPLOY_KEY" > "$RUNNER_TEMP/app_key" && chmod 600 "$RUNNER_TEMP/app_key"
-          export GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/app_key -o User=git -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"
+          if [ -z "$APP_TOKEN" ]; then echo "falta el secreto APP_TOKEN"; exit 1; fi
+          # El token va por entorno: ni en la dirección, ni en los argumentos, ni en disco
+          basic=$(printf 'x-access-token:%s' "$APP_TOKEN" | base64 -w0)
+          echo "::add-mask::$basic"
+          export GIT_TERMINAL_PROMPT=0 GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0="http.https://github.com/.extraheader"
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $basic"
           uv run --no-dev centinela deploy publish --state build/new/data.enc.json \
-            --app app/dist --url ssh://github.com/KatEston23/centinela-app.git
+            --app app/dist --url https://github.com/KatEston23/centinela-app.git
 
       - name: Limpiar claves
         if: always()
-        run: rm -rf /tmp/revolut-x "$RUNNER_TEMP/app_key"
+        run: rm -rf /tmp/revolut-x
