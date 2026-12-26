@@ -1,0 +1,35 @@
+# Plantilla: no se ejecuta mientras esté en docs-v2/. Da de alta (o de baja) un móvil para los avisos.
+# El código lo genera la app y va cifrado con tu clave, así que puede quedar en el registro público.
+name: v2 alta de avisos
+
+on:
+  workflow_dispatch:
+    inputs:
+      codigo:
+        description: "Código de alta que muestra la app"
+        required: true
+
+permissions:
+  contents: write # solo la rama v2-estado
+
+concurrency:
+  group: v2-publicar # no escribir a la vez que la publicación
+  cancel-in-progress: false
+
+jobs:
+  alta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CENTINELA_KEY: ${{ secrets.PWA_KEY }}
+      CENTINELA_KEY_NEW: ${{ secrets.PWA_KEY_NEW }}
+      PUSH_CODE: ${{ inputs.codigo }} # por variable, nunca dentro de una orden
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --locked --no-dev
+      - run: uv run --no-dev centinela deploy fetch --branch v2-estado --into build/prev --require
+      - run: |
+          mkdir -p build/new && cp build/prev/* build/new/
+          uv run --no-dev centinela push-add --state build/new/data.enc.json
+          uv run --no-dev centinela deploy save --branch v2-estado --from build/new --read-as build/prev

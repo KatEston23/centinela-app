@@ -1,0 +1,21 @@
+# Costes por operación. Plan Revolut Metal. Los marcados «por confirmar» son supuestos prudentes:
+# conviene revisarlos en la propia app de Revolut.
+
+# Tamaño de orden supuesto para pesar la comisión mínima (la app avisa en órdenes menores).
+reference_notional = 400.0
+
+[equity]                      # acciones y ETF (Revolut)
+free_orders_per_month = 10    # Metal: 10 operaciones sin comisión al mes
+commission_pct = 0.0025       # después, máx(1 €, 0,25 %)  · el 0,25 % POR CONFIRMAR
+min_commission = 1.0          # EUR · confirmado con extractos reales
+fx_weekend_pct = 0.01         # cambio de divisa: 0 % laborables, 1 % fin de semana · POR CONFIRMAR
+half_spread_pct = 0.0005      # horquilla (supuesto)
+slippage_pct = 0.0005         # deslizamiento (supuesto)
+
+[crypto]                      # Revolut X, pares en EUR
+free_orders_per_month = 0
+commission_pct = 0.0009       # 0,09 % taker (0 % maker)
+min_commission = 0.0
+fx_weekend_pct = 0.0
+half_spread_pct = 0.001       # supuesto
+slippage_pct = 0.001          # supuesto

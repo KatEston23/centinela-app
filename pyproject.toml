@@ -1,0 +1,60 @@
+[project]
+name = "centinela"
+version = "2.0.0"
+description = "Laboratorio de trading personal. Solo papel; nunca envía órdenes."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy",
+  "pandas",
+  "pyarrow",
+  "pydantic",
+  "pyyaml",
+  "httpx",
+  "cryptography",
+  "typer",
+]
+
+[project.scripts]
+centinela = "centinela.cli:app"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "hypothesis",
+    "ruff",
+    "mypy",
+    "pytest-cov",
+    "types-pyyaml",
+    "pandas-stubs",
+    "http-ece>=1.2.3",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["centinela"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+extend-exclude = [".claude", "engine", "web", "ai"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003", "E501"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["centinela", "tests"]
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = ["pyarrow.*", "http_ece"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"

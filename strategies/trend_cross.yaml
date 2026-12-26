@@ -1,0 +1,13 @@
+id: trend_cross
+name: Cruce de tendencia
+description: Entra cuando la media rápida cruza hacia arriba la lenta. Sale con stop dinámico.
+params:
+  fast: {value: 20, min: 10, max: 50, integer: true}
+  slow: {value: 100, min: 60, max: 200, integer: true}
+  stop_mult: {value: 2.5, min: 1.5, max: 4.0}
+  trail_mult: {value: 3.0, min: 2.0, max: 5.0}
+entry:
+  - {block: sma_cross_up, fast: $fast, slow: $slow}
+exit:
+  stop: {type: atr, n: 14, mult: $stop_mult}
+  trailing: {type: atr, n: 14, mult: $trail_mult}

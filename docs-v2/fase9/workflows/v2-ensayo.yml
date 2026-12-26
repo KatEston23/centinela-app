@@ -1,0 +1,23 @@
+# Plantilla: no se ejecuta mientras esté en docs-v2/. Paso 1 del cambio a producción.
+# Comprueba que el estado real de la v1 se descifra y migra. No escribe nada.
+name: v2 ensayo de migración
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ensayo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --locked --no-dev
+      - run: uv run --no-dev centinela deploy fetch --branch gh-pages --into build/v1 --require
+      - run: uv run --no-dev centinela deploy rehearse --input build/v1/data.enc.json
+        env: # la clave solo la ve este paso
+          CENTINELA_KEY: ${{ secrets.PWA_KEY }}
+          CENTINELA_KEY_NEW: ${{ secrets.PWA_KEY_NEW }}

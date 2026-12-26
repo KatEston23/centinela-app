@@ -1,6 +1,6 @@
 config.local.json
 out/
-data/
+/data/
 prompts/
 setup/
 pwa/
@@ -11,3 +11,20 @@ __pycache__/
 *.pyc
 ai/regime-cache/*
 !ai/regime-cache/dominance_history.json
+
+# Skills Day Trader: cartera, presupuesto y órdenes locales. NUNCA se suben (repo público)
+trader/
+.venv/
+web/dist/
+# v2
+app/dist/
+app/test-results/
+app/playwright-report/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+/build-state/
+app/public/data/
+/build/

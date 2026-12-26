@@ -1,0 +1,14 @@
+id: rsi2_trend
+name: RSI(2) en tendencia
+description: Sobreventa de muy corto plazo dentro de una tendencia alcista; salida por tiempo o stop amplio.
+params:
+  level: {value: 10, min: 5, max: 25}
+  stop_mult: {value: 3.0, min: 2.0, max: 5.0}
+  hold: {value: 5, min: 2, max: 10, integer: true}
+entry:
+  - {block: rsi_below, n: 2, level: $level}
+filters:
+  - {block: close_above_sma, n: 200}
+exit:
+  stop: {type: atr, n: 14, mult: $stop_mult}
+  max_bars: $hold

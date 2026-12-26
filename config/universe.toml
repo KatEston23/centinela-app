@@ -1,0 +1,17 @@
+# Universo del laboratorio. Sesgo de supervivencia: son empresas que existen hoy, así que los
+# resultados salen mejores de lo real. "core" = ETF amplios y cripto grandes, donde ese sesgo pesa menos.
+
+[equity]
+currency = "USD"
+core = ["SPY", "QQQ", "IWM", "EEM", "GLD", "SMH"]
+stocks = [
+  "AAPL", "MSFT", "GOOGL", "AMZN", "META", "NVDA", "TSLA", "AMD", "AVGO", "NFLX",
+  "JPM", "V", "UNH", "JNJ", "LLY", "XOM", "CVX", "CAT", "BA", "DIS",
+  "KO", "PEP", "COST", "WMT", "MCD", "NKE", "ORCL", "CRM", "INTC", "MU",
+  "ASML", "TSM", "NVO", "BABA", "SHOP", "PYPL",
+]
+
+[crypto]
+currency = "EUR"
+core = ["BTC-EUR", "ETH-EUR"]
+others = ["SOL-EUR", "XRP-EUR", "ADA-EUR", "DOGE-EUR", "AVAX-EUR", "LINK-EUR", "LTC-EUR", "DOT-EUR"]

@@ -1,0 +1,17 @@
+id: pullback_trend
+name: Retroceso en tendencia
+description: En tendencia alcista, compra cuando tras caer bajo su media corta vuelve a romper el máximo anterior.
+params:
+  n: {value: 20, min: 10, max: 30, integer: true}
+  stop_mult: {value: 2.0, min: 1.0, max: 4.0}
+  target_r: {value: 2.0, min: 1.0, max: 4.0}
+  hold: {value: 15, min: 5, max: 30, integer: true}
+entry:
+  - {block: pullback, n: $n}
+filters:
+  - {block: close_above_sma, n: 200}
+  - {block: sma_rising, n: 50, bars: 10}
+exit:
+  stop: {type: atr, n: 14, mult: $stop_mult}
+  target: {type: r_multiple, r: $target_r}
+  max_bars: $hold

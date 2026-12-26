@@ -1,0 +1,13 @@
+id: momentum_12_1
+name: Momento de 12-1 meses
+description: A principio de mes, compra lo que subió en los últimos 12 meses sin contar el último. Se revisa al mes. En cripto, que cotiza a diario, las mismas velas cubren unos 8 meses.
+params:
+  lookback: {value: 252, min: 120, max: 320, integer: true}
+  stop_mult: {value: 4.0, min: 2.0, max: 6.0}
+  hold: {value: 21, min: 10, max: 30, integer: true}
+entry:
+  - {block: month_start}
+  - {block: momentum_above, lookback: $lookback, skip: 21}
+exit:
+  stop: {type: atr, n: 20, mult: $stop_mult}
+  max_bars: $hold

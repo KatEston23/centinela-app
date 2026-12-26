@@ -1,0 +1,12 @@
+id: vol_squeeze
+name: Compresión de volatilidad
+description: Tras unas bandas de Bollinger muy estrechas, entra si el cierre rompe la banda alta.
+params:
+  pct: {value: 0.2, min: 0.05, max: 0.4}
+  stop_mult: {value: 2.0, min: 1.0, max: 4.0}
+  trail_mult: {value: 3.0, min: 2.0, max: 5.0}
+entry:
+  - {block: bb_squeeze_breakout, n: 20, k: 2.0, lookback: 120, pct: $pct}
+exit:
+  stop: {type: atr, n: 14, mult: $stop_mult}
+  trailing: {type: atr, n: 14, mult: $trail_mult}

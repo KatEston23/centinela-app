@@ -1,0 +1,14 @@
+id: donchian_20
+name: Ruptura Donchian de 20 días
+description: Cierre por encima del máximo de las 20 velas anteriores, con la media de 200 a favor.
+params:
+  n: {value: 20, min: 10, max: 60, integer: true}
+  stop_mult: {value: 2.0, min: 1.0, max: 4.0}
+  trail_mult: {value: 3.0, min: 2.0, max: 5.0}
+entry:
+  - {block: breakout_high, n: $n}
+filters:
+  - {block: close_above_sma, n: 200}
+exit:
+  stop: {type: atr, n: 14, mult: $stop_mult}
+  trailing: {type: atr, n: 14, mult: $trail_mult}
