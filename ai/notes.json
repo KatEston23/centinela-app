@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T13:35:36.799Z",
+ "at": "2027-01-01T21:35:14.000Z",
  "market": {
   "regime": "risk-off",
   "summary": "Wall Street cierra 2026 con su peor año desde 2022 según El Boletín y cuatro sesiones seguidas de pérdidas (FXEmpire), mientras el S&P 500 aún sube un 6 % en el año (CEO Economy). El mercado descuenta subidas de tipos de la Fed y el IPC de la eurozona sigue en el 3,7 %, lo que deja margen al BCE para subir. La ley de exportación de chips (331-0 en la Cámara) castiga a los semiconductores, y el bitcoin cae un 44 % en el año. Hoy 1-ene los mercados están cerrados. Trump descarta un ataque inminente contra Irán tras el hundimiento de Wall Street (fuente: titulares de la mañana), lo que frena el miedo geopolítico pero no el de los tipos.",
@@ -51,6 +51,18 @@
     "impact": "bajo",
     "affects": "Ciberseguridad (PANW, CRWD)",
     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOUxTNHZlR1ZOSEFNZC1DTHdrb2hpRXViVml5OEhkR0ZHc2p4UnRkWDlXV3VDMzhMLUxKZl92NjFRU3VseWR6QTM5UjhxRXJaSmNtaEQ2LXZ3a3hudHRtckFYY3ZFeGRzX18zTm1CR2tuSXgwUjBldy0xWVVnN2lNWUlZMldvR3dwTFhjU0p6eTV4THF0OEVXMDlobVdEZFVnbXFZZk40QQ?oc=5"
+   },
+   {
+    "t": "Los ETF de bitcoin de EE. UU. firman sus primeras salidas netas anuales: 7.300 M$ retirados (TradingView)",
+    "impact": "medio",
+    "affects": "Bitcoin, Ethereum, MSTR",
+    "u": null
+   },
+   {
+    "t": "El bitcoin cede los 47.000 euros en una corrección generalizada del mercado cripto (Las Provincias)",
+    "impact": "medio",
+    "affects": "Bitcoin, Ethereum y cripto",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdEVsTVBZV2RGTVVDQW9BZ0lZamYzUVZ2dWU2dHU2VGdxU3lTdVpRRm1QZERDeVdwLThmV2stVmZJSWhWRHR3OVJQbzNDcUZjQWVmazVzUkVJYmlBTHRyM3Frckc3b3Bral9Qd1lpZ0xuTFBLTnVRcGRfcWgzalY1eGdTRjIzUnlOamFzSG1tWWpMd9IBlwFBVV95cUxNbFV5Z21PcnV5V2E3YU5zVFZKZ1NSa05ZeWc0Q3JPUTY2SU5Kd1N1UnRYMWVYYVVUWnFrcjkydHdLeTRNUHJIUGdBNW54Nms5b25aQk9oc1B1MVhjTGhvYjFYc1RxaFRpd2ItNUFZX0lHazJBamR3a1AxbVM4bWtlTmRVb1A2end1QWpwMUg4R1d1ajVMYW9Z?oc=5"
    }
   ],
   "scenarios": [
@@ -85,7 +97,7 @@
   "ipos": []
  },
  "crypto": {
-  "summary": "El régimen cripto marca 13,5/100 (RISK_OFF): el bitcoin está bajo sus medias de 50 y 200 sesiones (5/100), solo el 5 % de 19 altcoins supera su media de 200 sesiones y únicamente el 20 % de 20 monedas sube a 30 días. El BTC toca brevemente 50.000 $ con la actualización cuántica (FXStreet), pero cae un 44 % en 2026 (DiarioBitcoin) y el rebote no cambia la postura defensiva."
+  "summary": "El régimen cripto marca 13,5/100 (RISK_OFF): el bitcoin está bajo sus medias de 50 y 200 sesiones (5/100), solo el 5 % de 19 altcoins supera su media de 200 sesiones y la dominancia baja (−3,3 puntos en 30 días). Los ETF de bitcoin de EE. UU. cierran 2026 con sus primeras salidas netas anuales (7.300 M$, TradingView) y el BTC cede los 47.000 € (Las Provincias) tras caer un 44 % en 2026 (DiarioBitcoin); las ballenas de Ethereum compran 27.563 ETH (Merca2) pero el interés abierto toca mínimos."
  },
  "notes": {
   "NVDA": {
@@ -460,8 +472,8 @@
    "entryConfidence": 60,
    "watchFor": "Que el régimen cripto supere 40/100 y el BTC recupere su media de 50 sesiones.",
    "title": "Bitcoin: régimen 13,5/100, rebote sin confirmar",
-   "reason": "Tendencia bajista (−43,7 % desde máximos, −2,9 % hoy a 46.735 €) y régimen de 13,5/100 (RISK_OFF): apila precio < media 50 < media 200. El rebote sobre los 50.000 $ no cambia la prudencia; quien lo tiene mantiene, quien no, espera.",
-   "news": "Bitcoin cayó un 44 % en 2026 mientras Wall Street cerraba con ganancias (DiarioBitcoin) y pierde el soporte diario con menor interés abierto (DiarioBitcoin).",
+   "reason": "Tendencia bajista (−45,2 % desde máximos, −2,8 % hoy a 45.538 €) y régimen de 13,5/100 (RISK_OFF): precio < media 50 < media 200. Los ETF de EE. UU. han sacado 7.300 M$ en 2026 y el rebote sobre los 50.000 $ no cambia la prudencia; quien lo tiene mantiene, quien no, espera.",
+   "news": "Los ETF de bitcoin de EE. UU. registran sus primeras salidas netas anuales, 7.300 M$ (TradingView); el BTC cede los 47.000 € en una corrección generalizada (Las Provincias) tras caer un 44 % en 2026 (DiarioBitcoin).",
    "risk": "Con el 5 % de altcoins sobre su media de 200 sesiones, otra pierna a la baja es posible.",
    "thesis": "Escasez y compras de grandes tenedores, con la seguridad cuántica como tema.",
    "breaks": "Que el BTC cierre semanas por debajo de los 40.000 $ o que la actualización cuántica falle.",
@@ -479,6 +491,10 @@
     {
      "t": "Bitcoin y Ethereum en enero de 2027: 4 fechas clave (BeInCrypto)",
      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLNGd3cHFJT292SVRxYTlkd0VSRmN6VnpDOUo5M3N3Qm9mV2RDVFZwSzNBdFhWM0NhV0F1aVBZdThocFpFZVlaSU5WQnRlU1V4NUV0cjV4MkNmdW5wNzVycFpXcUlWaUppTzdzblhR?oc=5"
+    },
+    {
+     "t": "Los ETF de bitcoin de EE. UU. registran sus primeras salidas netas anuales (TradingView)",
+     "u": null
     }
    ]
   },
@@ -489,8 +505,8 @@
    "entryConfidence": 60,
    "watchFor": "Que el régimen cripto supere 40/100 y el ETH deje atrás su media de 200 sesiones.",
    "title": "Ethereum: rebote en bajista, −47 % desde máximos",
-   "reason": "Rebote en tendencia bajista (+13 % en 30 días pero −47 % desde máximos, −2,3 % hoy a 1.515 €) con régimen cripto de 13,5/100. Es el tipo de rebote que peor acaba; quien lo tiene debería reducir parte.",
-   "news": "Ethereum bloqueará nuevos validadores 0x00 y 8.366 antiguos podrían perder acceso (Cointribune); la exposición abierta cae un 5,3 % medida en ETH (DiarioBitcoin).",
+   "reason": "Rebote en tendencia bajista (+11 % en 30 días pero −48 % desde máximos, −1,4 % hoy a 1.490 €) con régimen cripto de 13,5/100. Es el tipo de rebote que peor acaba; aunque las ballenas compran 27.563 ETH, el interés abierto toca mínimos: quien lo tiene debería reducir parte.",
+   "news": "Ballenas compran 27.563 ETH tras un 2026 con caída del 46 % y el interés abierto toca mínimos (Merca2); recupera su media de 50 días pero con volumen bajo su mediana (DiarioBitcoin).",
    "risk": "Mercado cripto sin amplitud: solo el 20 % de 20 monedas sube a 30 días.",
    "thesis": "Plataforma líder de contratos inteligentes y tokenización, con staking institucional.",
    "breaks": "Que el ETH pierda los 1.300 € o que las reducciones de exposición abierta continúen.",
@@ -508,6 +524,10 @@
     {
      "t": "Pronóstico de Ethereum: actividad en cadena estable y toma de ganancias (FXStreet)",
      "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSWRSUDMwZC1fVXRJNGVEOG9nNlFoV1ZuOTZjOEJ2SjhQb0Utc0NsUHFRSVZ3cS1IcUFwZ1oxSU1PajJRUXRzT2pyQ0dxclItLTBTSTJtUkpyc0IwYUJyTzdJekppNW1HUndMSzFDVERtRkRzMnVGZllCSWRFbWo5VVd4WTFBSGVzZGlWSXV4NHJFd1BSVF9uWl9hMXl6VUZ2M2gwNDA4NVpLRmxVazJBeWw2dVZPUm9YOG9oNzA1d2tMdjRWM3hQMndGSWh0T2E0amtVdkw4STBMamk0ZjRqdk5wczkwTkVjbTZaUXJMc3lmQ2FTZDFJdmlWVG5BdXg3UGc?oc=5"
+    },
+    {
+     "t": "Ballenas de Ethereum compran 27.563 ETH tras un 2026 con caída del 46 % (Merca2)",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHhWVGJrekNKU29yTm9GUDllSWM4cGN5TjFnR2VTNlpxVWloZXI2QVRXYW1hYjlYRXlyNC1acDh1T3BDTnc1OGg0aVdnVHNhOGlxcndKUkZhQlRjVHFLci1LRjdwTU9GZW5xdnFJYlFRU2syZjZpTnQyMFU0M2REZ1B1RQ?oc=5"
     }
    ]
   },
