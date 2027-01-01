@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T06:11:33.273901+00:00",
+ "at": "2027-01-01T06:10:31.651581+00:00",
  "score": 13.5,
  "zone": "RISK_OFF",
  "guidance": "Defensive market conditions observed; review existing risk controls",
@@ -11,12 +11,12 @@
   },
   "alt_breadth": {
    "score": 15,
-   "signal": "5% of 19 tracked alts above 200DMA (26% above 50DMA); short-term thrust (50DMA breadth leading)",
+   "signal": "5% of 19 tracked alts above 200DMA (21% above 50DMA); short-term thrust (50DMA breadth leading)",
    "ok": true
   },
   "dominance": {
    "score": 10,
-   "signal": "DE-RISKING (BTC down, dominance falling); dominance 55.0% (-2.8pts / 30d)",
+   "signal": "DE-RISKING (BTC down, dominance falling); dominance 54.4% (-3.3pts / 30d)",
    "ok": true
   },
   "funding": {
@@ -26,7 +26,7 @@
   },
   "drawdown_vol": {
    "score": 25,
-   "signal": "Drawdown 47.0% from 1y high; volatility elevated (top third of 1y range)",
+   "signal": "Drawdown 49.2% from 1y high; volatility elevated (top third of 1y range)",
    "ok": true
   },
   "momentum_thrust": {
