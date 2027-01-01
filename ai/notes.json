@@ -1,9 +1,21 @@
 {
- "at": "2027-01-01T07:37:01.000Z",
+ "at": "2027-01-01T13:35:36.799Z",
  "market": {
   "regime": "risk-off",
-  "summary": "Wall Street cierra 2026 con su peor año desde 2022 según El Boletín y cuatro sesiones seguidas de pérdidas (FXEmpire), mientras el S&P 500 aún sube un 6 % en el año (CEO Economy). El mercado descuenta subidas de tipos de la Fed y el IPC de la eurozona sigue en el 3,7 %, lo que deja margen al BCE para subir. La ley de exportación de chips (331-0 en la Cámara) castiga a los semiconductores, y el bitcoin cae un 44 % en el año. Hoy 1-ene los mercados están cerrados.",
+  "summary": "Wall Street cierra 2026 con su peor año desde 2022 según El Boletín y cuatro sesiones seguidas de pérdidas (FXEmpire), mientras el S&P 500 aún sube un 6 % en el año (CEO Economy). El mercado descuenta subidas de tipos de la Fed y el IPC de la eurozona sigue en el 3,7 %, lo que deja margen al BCE para subir. La ley de exportación de chips (331-0 en la Cámara) castiga a los semiconductores, y el bitcoin cae un 44 % en el año. Hoy 1-ene los mercados están cerrados. Trump descarta un ataque inminente contra Irán tras el hundimiento de Wall Street (fuente: titulares de la mañana), lo que frena el miedo geopolítico pero no el de los tipos.",
   "events": [
+   {
+    "t": "Trump descarta un ataque inminente contra Irán tras hundir Wall Street",
+    "impact": "alto",
+    "affects": "Petróleo, energía, renta variable de EE. UU.",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRkNMTUJwQ05Cb3NKMV9DQ3lsc2VXSndmdWhhbUw3TDlSOXFlZ0xHRTMzMHdYbjN3MmhreWdsc1Y4OG1ZdllsaWpuTHh2MHVDNE1LMF8wY1gwMEhoSlFFWUdlYTlSVHFzaW0zWkdpNVNrcWVPSEplZ3JxY0FBZ0F5MFdZWWRXR3RaYXk0WURaUmZaSHRPb3pkSlhKYllpa3M4REJoY3dxZThaSHFMOWFyT3ctelEtV3dyMEHSAb8BQVVfeXFMT2lLeEhpeGVRbDkxVVhoSl9xSEVXeVdVMzVVZ190Y0ItVjBaMGpsbFV4LXVyQ2Z5d2p6QmVLeGdIT0Vkc213MERCdTJxd0l1MXFLVm1JTU8zRXRpaDExeEdicmNkcVUwMjV6SmthZ3dNeC1tRzMyaGhiNHpQRTByLUNHQmhzTHhDdTNlTy16VE5XZnZBTVhOOXZlTzk3YUsweldBcDdOZGg4RnhkSGdDazgyekJlcmRWdVIwemZQYkE?oc=5"
+   },
+   {
+    "t": "Strategy pausa las compras de bitcoin y añade 1.500 BTC (TradingView)",
+    "impact": "medio",
+    "affects": "Bitcoin, MSTR",
+    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3ZXVuWnZOOXdHWFRvbmpLaThZT0hyNmNVNkhLandjandzVDdkUWFka05YeE1BWWVJbEJvMWJaMG1TSGVCcXl5RmY0VDMzZWxIaWgzQkhCVjJlRVFpdWNGMDBiak92SnhhY1QxOA?oc=5"
+   },
    {
     "t": "Wall Street firma su peor año desde 2022 pese a cuatro años de subidas (El Boletín)",
     "impact": "alto",
@@ -84,7 +96,7 @@
    "watchFor": "Que Trump firme o vete la ley de exportación de chips y la acción recupere los 150 $ (hoy 134,45 $) con ventas en China aclaradas.",
    "title": "Nvidia: barata en PER pero sin tendencia y con riesgo legal",
    "reason": "Fase de tendencia bajista (−43,8 % desde máximos, −14 % en 30 días) y la Cámara aprobó 331-0 una ley que prohíbe vender Blackwell a China; aún falta la firma de Trump. Pero el PER es 14,9 con ventas +93 % y margen neto del 62,5 %, así que quien la tiene no debería vender en mínimos por el titular legal.",
-   "news": "La Cámara aprobó el 21-dic la Ley de Modernización de Controles de Exportación (331-0) tras la del Senado; veta Blackwell a China y exige licencias y rastreo de chips (Al Jazeera, Boston Globe). Nvidia cierra 2026 en su peor año desde 2022 (BeInCrypto).",
+   "news": "La Cámara aprobó el 21-dic la Ley de Modernización de Controles de Exportación (331-0) tras la del Senado; veta Blackwell a China y exige licencias y rastreo de chips (Al Jazeera, Boston Globe). Nvidia cierra 2026 en su peor año desde 2022 (BeInCrypto). Las ventas suben un 103 %, pero su consejo investiga a Huang por informes de injerencia extranjera y EE. UU. indaga el presunto desvío de chips a China (TradingView, Finimize).",
    "risk": "Una firma de la ley sin exenciones y represalias de China podrían llevarla a los 118 $ (mínimo de 52 semanas).",
    "thesis": "Aceleradores de IA con ventas +93 % y margen neto del 62,5 %, PER de 14,9 muy inferior a su historia, y demanda de centros de datos que sigue superando oferta.",
    "breaks": "Que las ventas de centros de datos crezcan menos del 40 % interanual en sus próximos resultados, o que la ley elimine la venta de cualquier chip de IA a China.",
@@ -97,6 +109,10 @@
     }
    ],
    "sources": [
+    {
+     "t": "Las ventas de NVIDIA suben un 103 %; su consejo investiga a Huang (TradingView)",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83SzV5ZVRaVThib09lSUg4VW5PWGxhMVVjVkxycC1OMTczakJoXzhHZHZkdnpVOXF4Tms0V3JUaE9IUU4yMDBmTVJSV0tHNTI1TF9SaldwZEs5TEQ0bE1ZbDdBajJYU2Utb3pkLQ?oc=5"
+    },
     {
      "t": "Nvidia cae por restricciones a chips de IA y mayor riesgo crediticio (Benzinga España)",
      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEU3bXpoZWFPYnpsdUNiMnRsMGRDWkU5X3VvLTFNMDZka1V5QlpmR3hQNl9UcnVfZ040c2F1VFoxcjlCTU11d2JIRU5pWUpxMUxLZmNEVWxHdTctdS10WDh1UEFqdTU3aWlrWlFKcFdxMHBXNTlnRWhyaTBVTEw4ekJMMzRxTDNLZDk5RHRQNGtOWjEyaDF1YkVsREJveUZwenE0cGZR?oc=5"
@@ -185,8 +201,8 @@
    "watchFor": "Un retroceso de al menos un 15 % hacia los 230 $ o un margen neto que supere el 10 %.",
    "title": "CrowdStrike: ciberseguridad buena pero PER de 2.312",
    "reason": "Tendencia alcista (+15 % en 30 días, a un 3,7 % del máximo) con ventas +26 %, pero precio/ventas de 47 y margen neto del 2 %. Tras el −0,9 % de hoy y la rebaja de StoneX a su rival Palo Alto por valoración, añadir ahora es pagar mucho por el crecimiento.",
-   "news": "El sector sube con la previsión de Dan Ives de que los presupuestos de ciberseguridad se dupliquen en 2-3 años (TIKR); StoneX rebajó a Palo Alto por valoración el 30-dic.",
-   "risk": "Con beta 1,2 y valoración extrema, una rotación fuera de crecimiento la llevaría a los 200 $ rápidamente.",
+   "news": "Sigue pendiente la compra de Zscaler por unos 43.900 M$ en acciones (1,135 acciones de CrowdStrike por cada una de Zscaler, anunciada el 23-nov; cierre previsto en el segundo semestre del año fiscal 2028) (SecurityWeek). Además, Dan Ives prevé que los presupuestos de ciberseguridad se dupliquen (TIKR).",
+   "risk": "La mayor adquisición de la historia de la ciberseguridad añade dilución e integración; con beta 1,2 y valoración extrema, una rotación la llevaría a los 200 $.",
    "thesis": "Plataforma Falcon con ventas +26 %, ARR récord y venta cruzada que amplía el mercado.",
    "breaks": "Que las ventas crezcan menos del 20 % o que el margen neto no supere el 5 % en los resultados de febrero.",
    "valuation": "PER 2.312 y precio/ventas 47,2 (Palo Alto 33,5): el más caro de su grupo pese a ventas +26 %.",
@@ -198,6 +214,10 @@
     }
    ],
    "sources": [
+    {
+     "t": "CrowdStrike compra Zscaler en un acuerdo récord de 44.000 M$ (SecurityWeek)",
+     "u": "https://www.securityweek.com/crowdstrike-to-acquire-zscaler-in-43-9-billion-deal/amp/"
+    },
     {
      "t": "Los presupuestos de ciberseguridad «se duplicarán», según Dan Ives (TIKR.com)",
      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdnpkdVBUQVB5LUttRzBPZHhuYUM1SE44TXdORENEcFAzdlExZGwzTkNQMXN3WFBGZk1WbmxKWkNBSkotMFNkYUtyWDd3bGVYNHlMZUh6NW11aUViZ2JEV1lCTWoydHNwaEwwRWV0Z05zNFNmRkdQd1o0RFBhU2hCSUpiaHFZcjR0bnEwQU5CNkphM3ViSEdaeWpkWF9YSl8zalVSNDZBdmlXMkl5bGpCaWNleHNON05WckJPamNrQlJSMnFGZDBoYy1NaGs2dw?oc=5"
@@ -375,13 +395,21 @@
    "watchFor": "Que el precio recupere el máximo de 161,87 $ con aclaración del escándalo de privacidad, o un retroceso hacia 120 $.",
    "title": "Anthropic: −5,7 % por la polémica del escáner de Claude",
    "reason": "Sin historia suficiente para fase técnica; cae un 5,65 % hasta 143 $ y acumula +29 % en 30 días, con precio/ventas de 58 y margen neto de −343 %. La polémica por una prueba oculta en Claude Desktop (Umber Finch, retirada) y los titulares de pérdida de 144.000 M$ de capitalización aconsejan esperar.",
-   "news": "Una prueba oculta en Claude Desktop construía un perfil de 136 campos del equipo; Anthropic dice que era contra granjas de cuentas y que la desactivó (TIKR, BeInCrypto). Otros medios hablan de una caída del 6,22 % (DiarioBitcoin).",
-   "risk": "Cotiza sin historial y con precio/ventas de 58: la volatilidad es alta y el dato de ingresos aún no está en fundamentales.",
+   "news": "Dos usuarios han demandado a Anthropic por la prueba oculta de Claude Desktop que revisaba sus equipos (Infobae); la compañía planea auditorías y cayó más de un 7 % (TradingView). El bloqueo de 303 M de acciones termina el martes (FinanceFeeds), lo que puede aumentar la oferta.",
+   "risk": "Demandas abiertas y fin del bloqueo de 303 M de acciones el martes: presión vendedora posible sobre un valor con precio/ventas de 58.",
    "thesis": "Crecimiento por agentes de IA y demanda empresarial, con debut récord en bolsa.",
    "breaks": "Que se confirme que los chats de usuarios se usaron sin consentimiento o que los ingresos de 2026 crezcan menos del 100 %.",
    "valuation": "Sin PER ni crecimiento de ventas disponibles; precio/ventas 58, margen neto −343 %: valoración de pura expectativa.",
    "catalysts": [],
    "sources": [
+    {
+     "t": "Dos usuarios demandan a Anthropic por un programa oculto en Claude Desktop (Infobae)",
+     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjk2UVR1X2g0ZXlHYmlMOXpKVkgydUN4Q3poa2dZN2o1NWZ0UDBzZHIzU19JY2x6N2MtNXdiQmVpRElNTlNiaUxQcXI5X0lnNlBtS3dBel9ydFBkc1o3bnVBNFRCRVVpT0dDVHhQVkd2RnI5NlNlVEZWX0xOMDU1bF83V2NMSnRjNTZod3g1UDBLNjdYYXU3S1NULW1QS2d0V3piTldvd2RvbTlyZXJLTVZpUGsyM3dURDkzYnhPZ0s0aWk0YWRVLVBoQ3RPSVdQZHRVX1JNUWM2TVRwN2JYUThDVW9uaFRvZ3RsOXln0gGIAkFVX3lxTFBBTHVQaFdlMWhEbVlPZloyTmFJSVhzd1FNcDRGRi1BMTNjLTlMRGhpbDFCZUhqT19pYmZnemk5U09QQ1hWd19Cd2JiazFZTTN6U2QzV2Fnc2Y0Y1lqTzg3LVZZTUNkbHFSTGc1RUNWWnltZU5wNnlFRzZ5ZmhZb2xDVWdGbWJHR1ZOYkowSm9Id2pDUTlQYW53Mkd3am8yLXB0a0dkWnhBSDNOaUtFYm9RNlV3TGczZk0yYlpLbE5FX1BDOGlPcU14S21IMW9mQ0hUbTdUTjFaMnpNSVR3eHh4OWFac2JOWlo5cE92dlgtcm5GdXphZDJDSjgwQldxTjBRSkFQT3RrbQ?oc=5"
+    },
+    {
+     "t": "Acciones de Anthropic a 144,70 $: termina el bloqueo de 303 M de acciones (FinanceFeeds)",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUFB6aE1FdnJtNWFCRGdfcmJ5NDAxVHRONFRXaV90dUdCeTIwTXhPQ3B2TVlpRmFrQTJuSldsZ3VJQk1SYTdTNEd2UHkwRVVfZjBHMkh1WHk1Ull1NWM1QTRNNXNqZlVPcHA5ZlZLczA2cmJXMGVRejJ2REZ0WGRGaHJpU1VpdnY2V1E?oc=5"
+    },
     {
      "t": "¿Por qué se desploman las acciones de Anthropic este jueves? (Invezz)",
      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa1lDT3UtaDFkQnRucmxYbmtqNnZjNXpxVTEwQk5nR2xqMGUtZThzc0dPZkJzMnlkdHREZTY0WVRRanpvR2Z6TjBBbEdiQjZzYmU0RkVBMXFMZ0JjOGpMOXM2WlI1VnNUV2hVOFM4QmJmZXZURXZpZUF4dkc5T1pxNXpZQTlrdzhPY2VIRGw4ckFOdkQ1bnQ4dTBRb3c1VDlhcnU4?oc=5"
@@ -389,10 +417,6 @@
     {
      "t": "Acciones de Anthropic caen un 6,22 % mientras prioriza la seguridad (DiarioBitcoin)",
      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRnNEcDNFYjYwLUFWUVhGQmZIVGJWMlo1aHdHRGloNExMMmdraUpUd21Na01Vc09ZN0xMc3AyaDVGdDBGMDVXby15NDZuUnVLa2NtWE9vZERLbVNwMHlkdldxR3pyRDc4eUlCSUZzd1gyTzhrN0w2anRaeHhRdXhQbFJLZmVVckpibzV1YndNbmgzRlBNeTNhRW5fbFNwdW9teXZyaTlCeXUxN01kZlpYOWRNNGU1N0Q4UVN0akhiQQ?oc=5"
-    },
-    {
-     "t": "Claude Desktop: retiran la prueba oculta «Umber Finch» (FinanceFeeds)",
-     "u": "https://financefeeds.com/es/acciones-anthropic-cerca-159-prueba-umber-finch-retirada/"
     }
    ]
   },
@@ -404,13 +428,17 @@
    "watchFor": "Que el bitcoin recupere su media de 200 sesiones y Strategy retome compras de BTC sin emitir acciones.",
    "title": "Strategy: dilución y bitcoin en tendencia bajista",
    "reason": "Tendencia bajista (−67 % desde máximos) y +2,7 % hoy con el BTC rozando los 50.000 $. Emite acciones ordinarias para pagar dividendos de preferentes (≈2,7 M de acciones por 335 M$) y no compra BTC desde hace cuatro semanas; reducir exposición es lo prudente.",
-   "news": "Pasa a dividendos diarios de sus preferentes mientras sufre fuerte dilución (DiarioBitcoin, Yahoo); suben un 4,7 % con el BTC sobre 50.000 $ (FinanceFeeds).",
+   "news": "Strategy pausa las compras de bitcoin tras añadir 1.500 BTC y destinar el 7 % de las ventas a bitcoin (TradingView); pasa a dividendos diarios en STRF, STRK y STRD tras captar 1.610 M$ (Merca2).",
    "risk": "Obligaciones de STRC de 729 M$ anuales y posibles necesidades de liquidez de miles de millones en 2028; beta 3,8.",
    "thesis": "Vehículo apalancado de bitcoin con acumulación corporativa y acceso a capital vía preferentes.",
    "breaks": "Que el BTC cierre por debajo de 40.000 $ o que el precio/valor contable de 0,95 siga por debajo de 1 forzando más dilución.",
    "valuation": "Precio/valor contable 0,95 (cotiza bajo sus activos) y precio/ventas 53; sin PER por pérdidas. Depende del bitcoin.",
    "catalysts": [],
    "sources": [
+    {
+     "t": "Strategy pausa las compras de bitcoin, añade 1.500 BTC y destina el 7 % de las ventas a bitcoin (TradingView)",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3ZXVuWnZOOXdHWFRvbmpLaThZT0hyNmNVNkhLandjandzVDdkUWFka05YeE1BWWVJbEJvMWJaMG1TSGVCcXl5RmY0VDMzZWxIaWgzQkhCVjJlRVFpdWNGMDBiak92SnhhY1QxOA?oc=5"
+    },
     {
      "t": "Strategy cambia a dividendos diarios mientras MSTR enfrenta una fuerte dilución (DiarioBitcoin)",
      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWW1zNVpiejZDOXI1T1hobW9WMEhidUZhRzdKYmwtQ2dXSnpmSHkyWGg5WVA3dnRVa0JibFYyY2o2YkQwdDVSUElnSmxGWDlDRDM3c1pLUHdwdEdvc1JMVDEyaUlRUEhJMUdwWmhvb0JSV29YQUtILXl6Z1dONWdJRldjWlBKSEplcnJ6SHpLWVN2b2xvdkVZOVBZVERLSkVwOUpJTVdjX3NGa0ZBQkF1aFpZTk9uU0p1Um1NM2s5bFV4bUV5UnNfNGdsV1gyZmJreERVSHdKOG9vdw?oc=5"
